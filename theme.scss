@@ -129,11 +129,19 @@ figcaption,
   }
 }
 
-.sidebar-tools-main .quarto-color-scheme-toggle .bi::before {
-  width: 1.25rem;
-  height: 1.25rem;
-  background-size: 1.25rem 1.25rem;
+// Dark-mode toggle: a moon in light mode and a sun in dark mode, drawn
+// from the Bootstrap Icons font, in place of Quarto's switch graphic.
+.sidebar-navigation .sidebar-tools-main .quarto-color-scheme-toggle .bi::before {
+  width: auto;
+  height: auto;
+  background-image: none !important;
+  font-family: bootstrap-icons !important;
+  content: "\f497";
   vertical-align: middle;
+}
+
+.sidebar-navigation .sidebar-tools-main .quarto-color-scheme-toggle.alternate .bi::before {
+  content: "\f5a2";
 }
 
 // Language menu: a translate icon among the sidebar tools.
