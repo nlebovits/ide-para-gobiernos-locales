@@ -1,0 +1,15 @@
+<!--
+Home page of every edition. Quarto books need index.qmd at the
+project root, so this file pulls in the front matter of the language
+being rendered. Edit the text in <lang>/_index.qmd, not here.
+-->
+
+# {{< meta home-title >}} {.unnumbered}
+
+::: {.content-visible when-profile="es"}
+{{< include es/_index.qmd >}}
+:::
+
+::: {.content-visible when-profile="en"}
+{{< include en/_index.qmd >}}
+:::

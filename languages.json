@@ -1,0 +1,11 @@
+[
+  {
+    "code": "es",
+    "label": "Español"
+  },
+  {
+    "code": "en",
+    "label": "English",
+    "draft": true
+  }
+]

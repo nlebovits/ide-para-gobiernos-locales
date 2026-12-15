@@ -1,0 +1,52 @@
+<script>
+// Language switcher. Every edition uses the same file names
+// (es/02-gobernanza.qmd, en/02-gobernanza.qmd, ...), so the
+// switcher links to the same page in each language. Pages render to
+// <site>/<lang>/<lang>/<page>.html and the home page to
+// <site>/<lang>/index.html. The language list comes from
+// languages.json at the site root.
+(function () {
+  const parts = window.location.pathname.split("/");
+  const current = document.documentElement.lang.slice(0, 2);
+  let k = -1;
+  let double = false;
+  for (let j = parts.length - 2; j >= 0; j--) {
+    if (parts[j] === current) {
+      k = j;
+      double = parts[j - 1] === current;
+      if (double) k = j - 1;
+      break;
+    }
+  }
+  if (k < 0) return;
+  const root = parts.slice(0, k).join("/") + "/";
+  fetch(root + "languages.json")
+    .then((r) => r.json())
+    .then((langs) => {
+      const box = document.createElement("div");
+      box.className = "lang-switch sidebar-item px-3 py-2";
+      langs.forEach((l, n) => {
+        if (n > 0) box.append(" · ");
+        if (l.code === current) {
+          const b = document.createElement("strong");
+          b.textContent = l.label;
+          box.append(b);
+          return;
+        }
+        const p = parts.slice();
+        p[k] = l.code;
+        if (double) p[k + 1] = l.code;
+        const a = document.createElement("a");
+        a.textContent = l.label;
+        a.hreflang = l.code;
+        a.href = p.join("/");
+        box.append(a);
+      });
+      const host =
+        document.querySelector("#quarto-sidebar .sidebar-menu-container") ||
+        document.querySelector("#quarto-sidebar");
+      if (host) host.prepend(box);
+    })
+    .catch(() => {});
+})();
+</script>

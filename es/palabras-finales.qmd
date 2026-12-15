@@ -1,0 +1,32 @@
+# Palabras finales {.unnumbered}
+
+La IDE perfecta no existe. Detenerse en cada detalle hará que el proyecto se estanque, y
+por el contrario, presentar demasiado entusiasmo acelerando publicaciones de capas
+espaciales vacías de contenido bajará la calidad final de los datos porque no servirán
+para el propósito para el cual fueron concebidas. Una Infraestructura de Datos
+Espaciales municipal no es un producto estático que se entrega terminado; es un proceso
+vivo, imperfecto y evolutivo que se ajusta a medida que la organización madura.
+
+La hoja de ruta presentada en este documento propone una lógica, no un dogma. Si bien
+responde a una estructura de implementación probada por la experiencia, la realidad
+territorial también impone sus propias reglas. Los recursos disponibles, la urgencia
+política y la capacidad técnica de cada municipio determinarán qué pasos priorizar. Lo
+crucial no es seguir el temario a rajatabla, sino mantener la coherencia estratégica y
+un horizonte claro y realista.
+
+En la gestión pública local, la tentación de «reinventar la rueda» suele pagarse cara.
+Aunque muchas lecciones se asimilan inevitablemente por ensayo y error, contar con una
+guía basada en experiencias previas evita desgastar al equipo técnico en batallas
+institucionales y tecnológicas que otros ya libraron.
+
+La tecnología es indispensable, pero jamás suficiente. Disponer de la mejor arquitectura
+basada en software libre y abierto (FOSS) o bases de datos espaciales no garantiza nada
+si no existe un compromiso político explícito. La tecnología aporta la estructura
+operativa; la decisión política, la viabilidad y la permanencia.
+
+Por último, resta decir que implementar una IDE municipal es un camino complejo, pero
+profundamente transformador en lo personal y comunitario. Más allá de visores o
+servidores, constituir la infraestructura espacial del municipio es consolidar un activo
+público: una herramienta de transparencia y una herencia institucional para los
+ciudadanos y las futuras gestiones de gobierno. Éxitos y el mayor de los impulsos para
+cada equipo municipal que decide emprender este proceso.

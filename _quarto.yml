@@ -1,0 +1,41 @@
+# Shared settings for every language edition.
+# Each language lives in its own profile: _quarto-<lang>.yml.
+# Render one with `quarto render --profile <lang>`.
+project:
+  type: book
+  preview:
+    port: 4300
+    browser: false
+  resources:
+    - images/
+
+book:
+  author: "Federico Javier Gazaba"
+  date: "2026-11-19"
+  repo-url: https://github.com/nlebovits/ide-para-gobiernos-locales
+  repo-actions: [edit, issue]
+  sidebar:
+    style: docked
+    search: true
+    collapse-level: 1
+  page-footer:
+    center: '<a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>'
+
+bibliography: references.bib
+csl: apa.csl
+# List every work in the bibliography, cited in the text or not,
+# as the original book does.
+nocite: |
+  @*
+
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: darkly
+    css: styles.css
+    toc: true
+    number-sections: true
+    lightbox: auto
+    fig-align: center
+    include-after-body: lang-switch.html

@@ -1,0 +1,188 @@
+# Sostenibilidad institucional {#sec-sostenibilidad}
+
+## Articulación institucional
+
+Ningún gobierno local posee la capacidad operativa ni el presupuesto necesario para
+mapear y actualizar en soledad la totalidad de las variables de su territorio, al menos
+no en el corto y mediano plazo. Pretender que la oficina municipal de IDE sea la única
+fuente generadora del dato espacial es un error de diagnóstico que conduce
+indefectiblemente al agotamiento técnico. La construcción de una infraestructura
+sostenible exige trascender los límites de la burocracia comunal mediante el
+establecimiento de convenios estratégicos con actores locales y de superior jerarquía
+territorial.
+
+En el plano local, la integración de cooperativas o empresas privadas concesionarias de
+servicios públicos resulta indispensable para incorporar las capas de redes de agua,
+cloacas, electricidad o gas que condicionan el desarrollo y crecimiento urbano. También,
+dependiendo de la realidad de cada gobierno local, hay empresas o cooperativas de
+servicios que proveen la recolección de residuos urbanos, el transporte público, las
+redes de internet o telefonía fija y móvil, y todas ellas son parte del entramado de
+calidad de vida de los ciudadanos.
+
+![Imagen ilustrativa de los servicios públicos existentes en un municipio que se transforman en datos espaciales. Fuente: elaboración propia con asistencia de inteligencia artificial generativa (Google).](/images/fig-5-1.png){#fig-5-1}
+
+Asimismo, la vinculación formal con colegios profesionales, como agrimensores,
+arquitectos y escribanos, permite canalizar las mensuras, proyectos edilicios y
+transferencias dominiales hacia el sistema municipal, transformando el ejercicio
+profesional privado en un insumo continuo de actualización cartográfica. En la escala
+regional y nacional, la articulación con organismos técnicos e institutos de
+estadística, como institutos agropecuarios e industriales, aporta capas de contexto de
+alta precisión, evitando la duplicación inútil de recursos en tareas que la comuna no
+puede abordar de forma autónoma.
+
+Por otro lado, la apertura de la IDE hacia el sistema educativo representa una
+estrategia eficiente para dar a conocer el trabajo cotidiano con los datos geográficos
+publicados de forma abierta y gratuita. Salir de la oficina pública hacia universidades,
+profesorados e instituciones secundarias con carreras o asignaturas vinculadas al
+territorio no debe encararse como un mero acto de difusión institucional, sino como una
+alianza operativa de mutuo beneficio. Posicionar la plataforma municipal como recurso
+didáctico para la enseñanza de la geografía local e insumo para investigaciones
+académicas convierte a estudiantes y docentes en usuarios y evaluadores continuos del
+sistema. Asimismo, la planificación conjunta de proyectos de mapeo colaborativo sobre
+temáticas específicas, como la cobertura de equipamiento comunitario, la accesibilidad
+urbana o el estado del arbolado, permite nutrir la base de datos municipal con
+relevamientos de campo estructurados y validados, multiplicando la capacidad de captura
+del municipio mientras se genera legitimidad social sobre el uso del dato público.
+
+![Instituciones y organismos con los que se pueden generar acuerdos institucionales para la producción y utilización de datos espaciales. Imágenes de [SVGRepo](https://www.svgrepo.com/collection/responsive-flat-icons/).](/images/fig-5-2.png){#fig-5-2}
+
+## Consolidación de una IDE
+
+El proceso de consolidación de una Infraestructura de Datos Espaciales no concluye con
+la puesta en marcha de los servidores ni con la primera publicación de capas. La
+supervivencia de la plataforma en el entorno municipal depende de su capacidad para
+blindarse normativamente y construir legitimidad política y social. La historia de la
+administración local registra numerosas iniciativas técnicas valiosas que desaparecieron
+tras una alternancia de gobierno o un cambio de gabinete debido a la falta de sustento
+institucional y visibilidad pública. Una IDE está consolidada cuando trasciende a los
+agentes municipales que la gestaron, como también al gobierno de turno que la promovió
+desde sus inicios.
+
+### Consolidación legal
+
+En primera instancia, la formalización normativa debe responder a un principio de
+oportunidad estratégica. Un error recurrente en la gestión consiste en impulsar
+ordenanzas municipales de manera prematura, cuando la plataforma es todavía un proyecto
+teórico. Legislar sobre una estructura inexistente genera normas vacías que no
+garantizan la operatividad del sistema.
+
+La sanción de una ordenanza de consolidación en el Concejo Deliberante, acompañada de su
+decreto reglamentario, *resulta eficaz únicamente cuando la IDE ya demuestra
+funcionamiento práctico, datos validados y flujos de trabajo interdepartamentales en
+marcha*. En esa instancia, el instrumento legal cumple la función de blindar lo
+conquistado: establece la obligatoriedad del intercambio de datos entre secretarías,
+define las responsabilidades formales de custodia y protege la continuidad de la
+infraestructura frente a los vaivenes políticos.
+
+Como instrumento de consolidación normativa, resulta estratégicamente preferible una
+ordenanza municipal consensuada entre los diversos bloques del Concejo Deliberante
+(poder legislativo local) e impulsada por el Departamento Ejecutivo. A diferencia de un
+decreto ejecutivo, cuya vulnerabilidad radica en la facilidad con la que puede ser
+modificado o derogado por una gestión entrante, la ordenanza democratiza y blinda la
+institucionalización de la IDE. Mientras que el decreto refleja una decisión unilateral
+del gobierno de turno, la ordenanza construye el consenso político necesario para
+transformar la infraestructura espacial en una verdadera política de Estado local.
+
+### Lo que no se muestra, no existe
+
+En segunda instancia, la permanencia del sistema exige aplicar la máxima de «publicar o
+perecer»[^1]. Una infraestructura retenida exclusivamente para uso interno de la
+burocracia se vuelve invisible para las autoridades decisoras y prescindible ante
+eventuales recortes de presupuesto. Desarrollar una agenda activa de comunicación en
+redes sociales, blogs institucionales, participación en jornadas y publicación de
+material académico y/o educativo mediante la difusión de mapas temáticos, visores de
+obras públicas, servicios urbanos y datos abiertos transforma el insumo técnico en un
+activo de cara a la comunidad. Para ello una estrategia interesante que suele funcionar
+es la de asociarse con otras áreas municipales u organismos al momento de publicar y
+comunicar, y de esta manera las participaciones compartidas poseen mayor legitimidad
+institucional.
+
+Cuando los vecinos, la prensa, los profesionales y las instituciones locales incorporan
+la IDE a sus dinámicas cotidianas, la plataforma adquiere una legitimidad social que se
+convierte en la defensa más sólida ante cualquier situación de desmantelamiento
+institucional, evitando caer en el olvido por falta de uso: «Lo que no se muestra, no
+existe». Definir estrategias de comunicación en redes sociales, gacetillas, o boletines
+internos permite exponer las tareas cotidianas que ocupan a una oficina IDE, mostrarlo
+puede ser una fuente de oportunidades, un puente que une interlocutores.
+
+![La metáfora del Iceberg sirve para este ejemplo: la labor diaria ocupa el 100%, sin embargo solo una parte es visible. Fuente: elaboración propia con asistencia de inteligencia artificial generativa (Google).](/images/fig-5-3.png){#fig-5-3}
+
+### De la IDE al Conocimiento Geoespacial
+
+El avance de lo que se conoce como Cuarta Revolución Industrial[^2], en particular de
+los modelos de inteligencia artificial, la automatización y los protocolos de contexto
+para modelos de lenguaje
+([MCP](https://es.wikipedia.org/wiki/Protocolo_de_Contexto_de_Modelo)), ha impulsado un
+nuevo concepto que combina estas herramientas con grandes conjuntos de datos, denominado
+Infraestructuras de Conocimiento Geoespacial (GKI)[^3]. La GKI propone trasladar el foco
+desde la mera provisión y visualización de capas de datos (enfoque tradicional de las
+IDE) hacia la entrega de *conocimiento contextualizado a demanda*, procesable tanto por
+operadores humanos como por agentes informáticos.
+
+Por un lado, las Infraestructuras de Datos Espaciales organizan y proveen datos
+interoperables mediante estándares, servicios y metadatos; por otro, las
+Infraestructuras de Conocimiento Geoespacial se construyen sobre esta base, integrando
+dicha información con semántica[^4], modelos y procesos automáticos para transformar el
+dato en decisiones contextualizadas. Desde esta nueva perspectiva
+filosófico-tecnológica, el dato espacial se transforma en información en una IDE, pero
+al contextualizarlo e integrarlo con otras herramientas evoluciona hacia una
+infraestructura de conocimiento que permite tomar mejores decisiones.
+
+![«Pirámide Cognitiva de Gestión del Conocimiento». Representa la evolución de los datos hacia la sabiduría. Fuente: elaboración propia con asistencia de inteligencia artificial generativa (OpenIA).](/images/fig-5-4.png){#fig-5-4}
+
+Tiene sentido que esta visión emerja en un escenario saturado de sensores e información
+en tiempo real, donde la capacidad humana para interpretar volúmenes masivos de datos
+resulta insuficiente. Sin embargo, la GKI debe entenderse como un marco emergente,
+conceptual y en pleno proceso de construcción, no como un producto cerrado o una receta
+de aplicación inmediata.
+
+Conceptualmente se destaca por el abandono de los visores estáticos para pasar a un
+esquema dinámico, centrado en el análisis predictivo, la automatización de flujos de
+datos mediante APIs, el uso de la web semántica y la capacidad de responder a consultas
+en lenguaje natural. En términos de gobernanza, la GKI no busca inventar la rueda: se
+apoya directamente sobre las 9 Vías Estratégicas del Marco Integrado de Información
+Geoespacial de las Naciones Unidas
+([UN-IGIF](https://www.cepal.org/sites/default/files/presentations/igif-vias-estrategicas-cuba_cepal-abr2024.pdf)).
+Por ello, es absolutamente imposible pensar en una GKI sin la existencia previa de una
+IDE sólida. Pretender dar el salto hacia la inteligencia artificial o el consumo
+automatizado de contexto sin contar antes con bases de datos relacionales normalizadas,
+catálogos de objetos vigentes y acuerdos institucionales de custodia es una ilusión
+tecnocrática.
+
+![Rompecabezas de las «9 Vías Estratégicas» del UN-IGIF. Fuente: traducción propia a partir de [Marco UN-IGIF](https://ggim.un.org/UN-IGIF/documents/IGIF-SP_PARTE%201_ESTRATEGIA%20GLOBAL_SecundaEdicion_FINAL.pdf) con asistencia de inteligencia artificial generativa (OpenIA).](/images/fig-5-5.png){#fig-5-5}
+
+Por último, el horizonte de la GKI habilita la consolidación de entornos más avanzados
+como los Gemelos Digitales[^5] y la integración BIM[^6]. Aunque estas herramientas
+exceden el alcance inicial de una gestión local en sus primeras etapas, constituyen el
+punto de convergencia natural hacia el cual la IDE municipal podría terminar
+evolucionando una vez alcanzada la madurez técnica e institucional.
+
+[^1]: La expresión proviene del ámbito académico anglosajón: «Publish or perish» y se
+    popularizó a mediados del siglo XX para describir la presión que sufren los
+    investigadores científicos para publicar trabajos de forma continua si quieren
+    conservar sus puestos, financiamiento y relevancia.
+
+[^2]: También conocido como [Industria
+    4.0](https://es.wikipedia.org/wiki/Cuarta_Revoluci%C3%B3n_Industrial) es una
+    propuesta que permite explicar una nueva etapa de industrialización impulsada
+    principalmente por las tecnologías informáticas.
+
+[^3]: Véase el siguiente artículo (en inglés) [Geospatial Knowledge
+    Infrastructure](https://geospatialworld.net/gki/) para entender con mayor detalle
+    sus características.
+
+[^4]: Es una propuesta de la W3C cuyo objetivo es que la información sea fácil de
+    interpretar y procesar por las máquinas, y no solo por los seres humanos. Véase [Web
+    semántica](https://es.wikipedia.org/wiki/Web_sem%C3%A1ntica).
+
+[^5]: Es una representación o réplica virtual estructurada de elementos,
+    infraestructuras y procesos del mundo real diseñada para simular y comprender su
+    comportamiento. Véase [Gemelo
+    Digital](https://es.wikipedia.org/wiki/Gemelo_digital).
+
+[^6]: Es una metodología de trabajo colaborativo para la creación y gestión digitalizada
+    de un proyecto de edificación u obra de infraestructura a lo largo de todo su ciclo
+    de vida. A diferencia de un dibujo en CAD o un modelo 3D convencional, un objeto BIM
+    es paramétrico, donde cada elemento del edificio contiene información física,
+    técnica, económica y de mantenimiento integrada. Véase
+    [BIM](https://es.wikipedia.org/wiki/Modelado_de_informaci%C3%B3n_de_construcci%C3%B3n).

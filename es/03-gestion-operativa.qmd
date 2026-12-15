@@ -1,0 +1,337 @@
+# La gestión operativa {#sec-gestion-operativa}
+
+Una vez definido el modelo de gobernanza y resuelta la estructura organizativa, el
+desafío de la IDE municipal se desplaza indefectiblemente al terreno operativo, es
+decir, la administración cotidiana de la información geográfica. Definir el esquema
+institucional carece de impacto real si, en la práctica cotidiana, el dato no se
+produce, normaliza y actualiza bajo criterios metodológicos compartidos.
+
+Este capítulo aborda la gestión operativa de la IDE local. Se centra en los mecanismos
+necesarios para transformar datos municipales dispersos, heterogéneos y habitualmente
+desarticulados en información espacial estandarizada, confiable e interoperable. A
+través de la dimensión institucional de la normalización, los canales de comunicación
+entre secretarías y la organización sistematizada del trabajo SIG diario, se examinan
+las prácticas indispensables para garantizar que la información territorial se mantenga
+actualizada y sea verdaderamente útil para la toma de decisiones públicas.
+
+A diferencia de los manuales tradicionales que anteponen la adquisición de tecnología a
+la organización de los procesos, en este capítulo abordaremos de manera prioritaria la
+dimensión geográfico-estructural, la gobernanza del dato y los acuerdos
+interdepartamentales.
+
+## Marco legal, consensos y capacitación
+
+### Normas y acuerdos
+
+Será necesario generar reuniones periódicas con cada área del municipio donde se
+establezca una normativa de generación de datos, donde se puedan fijar con precisión las
+competencias de custodia sobre cada capa de datos, los plazos obligatorios de
+actualización y la validez legal del dato digital frente al expediente analógico en
+papel. Sea cual sea el modelo de organización elegido será necesario establecer también
+un responsable en cada área, que sea el referente de comunicación.
+
+Las áreas técnicas retienen la información cuando perciben que compartirla implica
+perder cuota de poder o visibilidad. La gestión política exige demostrar retornos
+operativos inmediatos: el área que abre sus datos debe recibir a cambio capas procesadas
+por otras dependencias que faciliten su trabajo diario. Es decir, la implementación debe
+dejar en claro mecanismos de «ida y vuelta» de información entre áreas que demuestren
+una real participación en el proyecto. El incentivo clave para consolidar la carga de
+datos radica en la utilidad directa, donde cada secretaría pueda comprobar que el
+esfuerzo invertido en georreferenciar su información simplifica y potencia su propio
+trabajo diario y que no se perciba como una mera exigencia administrativa.
+
+### Roles, usuarios y capacitación
+
+Una IDE es, fundamentalmente, una red socio-técnica. Por lo tanto sin una definición
+clara de los actores que la sostienen, la infraestructura se degrada. Entonces se puede
+pensar en roles con responsabilidades diferenciadas:
+
+1. Coordinador/Administrador IDE: Responsable de velar por los estándares, administrar
+   la plataforma IDE[^1] y articular entre secretarías.
+
+2. Nodos editores: Técnicos en cada secretaría encargados de la carga y actualización
+   directa de sus propios datos en origen.
+
+3. Usuarios de consulta interna: Agentes y funcionarios que consumen la información para
+   la toma de decisiones diarias.
+
+![Engranajes operativos de una IDE. Fuente: elaboración propia con asistencia de inteligencia artificial generativa (OpenIA).](/images/fig-3-1.png){#fig-3-1}
+
+Es necesario advertir al lector que no es realista pretender la contratación masiva de
+perfiles especializados para la fiscalidad municipal, por tanto la estrategia realista
+radica en reconvertir y capacitar de forma continua a los cuadros técnicos y
+administrativos que ya conocen la lógica interna de la administración. La inversión en
+formación técnica no es un gasto accesorio, sino la única garantía contra la dependencia
+externa. En este sentido una buena práctica puede ser la capacitación de personal que
+luego pueda generar la transposición de estos conocimientos a otros funcionarios
+municipales. La elección de este primer grupo es más que importante, ya que dependerá de
+ellos que se produzca la capacitación «en cascada».
+
+También es necesario pensar en la proyección de la IDE hacia afuera de la burocracia
+municipal. Debe contemplar capas de acceso público para profesionales (agrimensores,
+arquitectos), instituciones científicas y la ciudadanía en general, fomentando la
+transparencia, la rendición de cuentas y el desarrollo socioeconómico local.
+
+### Aprendizaje colaborativo y redes de práctica
+
+La adopción de buenas prácticas, la estandarización de procesos y la actualización
+normativa no ocurren en el aislamiento institucional. Para un municipio, acelerar la
+curva de aprendizaje exige integrarse activamente en redes de conocimiento entre pares,
+tanto en el ámbito formal como en el informal.
+
+En el plano institucional, resulta estratégico adherir a los organismos de articulación
+provincial y nacional[^2]. La integración en los grupos de trabajo técnicos de estas
+organizaciones permite acceder a estándares vigentes y contrastar la gestión propia con
+soluciones ya probadas por otros municipios. Asimismo, la asistencia continua a jornadas
+de IDE cumple un doble propósito: en la etapa inicial funciona como un canal de
+capacitación y transferencia directa hacia el propio gobierno local, donde todo o casi
+todo es puro aprendizaje; y a medida que la IDE local se consolida, la participación se
+transforma en la plataforma para visibilizar los avances propios y formar a nuevos
+actores que comienzan a transitar el camino de implementación de sus propias IDE
+locales.
+
+En paralelo al circuito institucional, las comunidades abiertas e informales, como los
+colectivos de [Geoinquietos](https://geoinquietos.org/) o los foros de software libre y
+abierto (FOSS) geoespacial, constituyen un recurso sumamente ágil para resolver
+problemáticas técnicas cotidianas mediante la consulta entre pares. A esto se suma el
+ecosistema de mapeo colaborativo impulsado por comunidades de voluntarios, cuyo máximo
+exponente es el proyecto OpenStreetMap (OSM)[^3], que ofrece una fuente viva de
+información espacial y soporte metodológico para la gestión local.
+
+## Identificación y taxonomía de los datos territoriales
+
+Antes de encarar la captura o normalización técnica de capas, la administración
+municipal debe realizar un relevamiento pragmático para determinar qué datos existen,
+qué áreas los producen y cuáles poseen un componente territorial directo o indirecto.
+Aunque la demanda de información varía según la urgencia de cada secretaría, establecer
+una clasificación temática ordenada permite estructurar las competencias locales en ejes
+de gestión claros.
+
+A continuación, se presenta una taxonomía de referencia dividida en ocho ejes o
+categorías fundamentales para el ámbito local, que bien podrían no ser únicos ni darse
+en este orden u organización, pero que se entiende que pueden ser parte de cualquier
+gobierno local:
+
+**Planeamiento urbano y servicios públicos:** Representa la estructura base del
+municipio. Incluye la gestión del parcelamiento urbano y cualquier otra organización
+catastral, edificaciones, zonificación y códigos urbanos, gestión de material de
+calzada, redes de infraestructura (saneamiento, desagües pluviales, red eléctrica), así
+como la administración del arbolado urbano y los espacios verdes públicos.
+
+**Salud y desarrollo social:** Mapea la infraestructura sanitaria pública y privada
+(hospitales, centros de atención primaria, clínicas, farmacias), centros de contención
+comunitaria, áreas programáticas de cobertura sanitaria y la delimitación de barrios
+informales o zonas de vulnerabilidad social.
+
+**Educación y cultura:** Abarca la oferta educativa formal e informal (escuelas,
+institutos, centros de formación en oficios) junto con el equipamiento cultural
+(teatros, museos, bibliotecas y anfiteatros).
+
+**Seguridad y gestión del riesgo:** Comprende la localización de dependencias
+policiales, cuarteles de bomberos, bases de emergencias médicas y defensa civil, además
+de la cartografía de riesgo frente a amenazas meteorológicas, hídricas o geológicas.
+
+**Producción y hacienda:** Reúne la información fiscal y tributaria de rentas, el
+registro de comercios e industrias y, en municipios con interfaz periurbana o rural, la
+delimitación de la producción agropecuaria y usos del suelo. En este apartado también se
+pueden incluir datos espaciales de turismo en tanto que se consideren como parte
+productiva de la gestión.
+
+**Geografía y ambiente:** Integra la base físico-natural del territorio: relieve (curvas
+de nivel, puntos de nivelación), suelo, clima, estaciones meteorológicas, monitoreo de
+gestión ambiental y cuerpos de agua (arroyos, lagunas, ríos o frente marítimo).
+
+**Movilidad y transporte:** Clasifica las rutas de transporte público urbano y las
+paradas de bus, callejero urbano, rutas y caminos rurales, taxis, infraestructura
+ferroviaria, señalización vial, semaforización, sentidos de circulación y restricciones
+de tránsito.
+
+**Población y demografía:** Estructura la información estadística georreferenciada
+proveniente de censos, encuestas de hogares y proyecciones de crecimiento demográfico.
+
+![Posibles ejes/categorías para una IDE local. Fuente: elaboración propia con asistencia de inteligencia artificial generativa (Google).](/images/fig-3-2.png){#fig-3-2}
+
+Ante todo, es necesario entender que abarcar todo a la vez es el camino más directo al
+colapso operativo. Presentar este catálogo no implica que la administración municipal
+deba, ni pueda, encarar la digitalización y normalización de todos los ejes/categorías
+de forma simultánea. Intentar cubrir la totalidad de las dependencias desde el día uno
+dispersa los escasos recursos humanos, agota al equipo técnico y conduce a proyectos
+truncos que se abandonan por falta de resultados inmediatos.
+
+### Los primeros datos
+
+La metodología impone una gradualidad priorizada: la capa matriz e indispensable la
+constituyen el Planeamiento Urbano y el Catastro, cuyos componentes forman los Datos
+Básicos y Fundamentales[^4]. El parcelario y la trama vial funcionan como el «esqueleto
+geográfico» del municipio; sin esta base geométrica sólida y actualizada, resulta
+imposible vincular con precisión las capas de salud, desarrollo social, hacienda o
+servicios públicos. La regla de gestión es taxativa: consolidar primero el núcleo
+catastral-urbano y, sobre esa estructura, integrar progresivamente las demás categorías
+según la capacidad real de custodia de cada área.
+
+Para determinar qué información municipal posee dimensión espacial, la administración
+debe realizar un relevamiento inicial adaptado a sus urgencias concretas, comprendiendo
+que los ejes temáticos tradicionales, tales como el planeamiento y catastro, la salud
+pública, la educación, la seguridad, la hacienda, el medio ambiente, la movilidad o la
+demografía, constituyen meros ejemplos ilustrativos para orientar el arranque y no un
+catálogo cerrado ni exhaustivo.
+
+![Una posible forma de organizar los primeros datos, priorizando la base territorial para que el resto de los datos espaciales tenga mayor precisión geográfica. Fuente: Elaboración propia con íconos de [SVGRepo](https://www.svgrepo.com/collection/lightning-standart-design-icons/).](/images/fig-3-3.png){#fig-3-3}
+
+La clave operativa consiste en adoptar una gradualidad estratégica que consolide primero
+el núcleo catastral y vial como matriz de soporte. En este camino, el municipio no debe
+reinventar la rueda ni asumir que se parte desde cero: la aceleración del proyecto pasa
+por aprovechar datos preexistentes, como la cartografía colaborativa de
+OpenStreetMap[^5] o los registros vectoriales provinciales y estatales, para construir
+de inmediato una base funcional sobre el cual volcar progresivamente la información
+propia del municipio.
+
+Independientemente del modelo organizativo adoptado y de las necesidades de priorizar un
+dato por sobre otros, la realidad municipal demuestra que la madurez técnica y la
+predisposición política no son homogéneas entre secretarías, y por tanto la estrategia
+pragmática exige también iniciar la implementación con aquellas dependencias que posean
+mayor capacidad operativa y mejor predisposición para estructurar sus datos
+territoriales; avanzar con estas «aliadas estratégicas» permite generar victorias
+tempranas, demostrar utilidad práctica y consolidar la etapa inicial de la IDE sin
+empantanarse en las inercias o resistencias de las áreas más reacias.
+
+### Catálogo de Objetos Geográficos (COG)
+
+Una vez identificados los datos prioritarios, la administración enfrenta el desafío de
+estructurarlos bajo reglas comunes para evitar que la base de datos geográfica se
+convierta en una acumulación caótica de capas con nombres arbitrarios y atributos
+crípticos. Para resolver esto se recurre al *Catálogo de Objetos Geográficos* y
+diccionario de datos geoespaciales: documentos normativos que actúan como manuales de
+estilo y diccionarios técnicos para definir, nombrar y estructurar homogéneamente cada
+elemento del territorio (tipo de geometría, denominación de la capa, campos de atributos
+y dominios de valores).
+
+Sin embargo, en la escala local es crucial evitar la «parálisis por el análisis».
+Embarcarse de entrada en la redacción de un catálogo exhaustivo y con pretensiones
+académicas es también una trampa metodológica que insume mucho tiempo de trabajo y puede
+llegar a paralizar la publicación de datos reales. Para un municipio que da sus primeros
+pasos, la definición de este marco normativo debe encararse como una función
+centralizada bajo la responsabilidad del Coordinador de la IDE, quien asumirá la tarea
+de velar por la coherencia estructural sin asfixiar a los nodos editores de cada
+secretaría.
+
+La estrategia operativa eficiente exige aprovechar lo existente antes que inventar la
+rueda: el municipio debe tomar como referencia catálogos ya consolidados, como el
+[Catálogo de Objetos Geográficos de
+IDERA](https://www.idera.gob.ar/index.php/recursos/catalogo-de-og-y-dbyf) (Argentina) o
+de la IDE provincial correspondiente al municipio, y adaptarlos a su realidad local en
+el caso de que no se ajuste a sus necesidades territoriales[^6]. Para ilustrar cómo los
+distintos tipos de geometría se ordenan bajo esta misma jerarquía normativa:
+
+  | Nombre del Objeto              | Código IDERA | Clase                    | Subclase            | Geometría | Definición Resumida                                                                                           |
+  | ---                            | ---          | ---                      | ---                 | ---       | ---                                                                                                           |
+  | Alumbrado Público / Luminarias | 202          | INFRAESTRUCTURA          | EQUIPAMIENTO        | Punto     | Dispositivo de iluminación en la vía pública.                                                                 |
+  | Eje de Calle / Callejero       | 303          | TRANSPORTE               | VIAL                | Línea     | Tramo lineal que representa el eje de circulación.                                                            |
+  | Radio censal                   | 1201         | UNIDADES GEOESTADÍSTICAS | DIVISIONES CENSALES | Polígono  | Delimitación de la menor unidad geoestadística para relevar censos de población, hogares y viviendas (INDEC). |
+
+  : Posible ficha técnica de objetos geográficos basada en IDERA (ISO 19110). {#tbl-3-1}
+
+Asimismo, para cada objeto geográfico se debe tener una ficha propia que permita
+entender cada uno de sus atributos. En particular, para «Alumbrado Público /
+Luminarias», se podría registrar la siguiente tabla descripción:
+
+- Objeto: Alumbrado Público / Luminarias
+
+- Código del objeto: 202
+
+- Clase: INFRAESTRUCTURA
+
+- Subclase: EQUIPAMIENTO
+
+- Definición resumida: Dispositivo de iluminación en la vía pública.
+
+- Definición ampliada: Elemento físico compuesto por un punto de soporte, brazo y
+  luminaria destinado a la iluminación artificial de la vía pública o espacios verdes.
+
+- Geometría: Punto
+
+| Atributo     | Tipo de Dato | Dominio / Valores Permitidos                                                              | Unidad | Descripción                                           |
+| ---          | ---          | ---                                                                                       | ---    | ---                                                   |
+| tipo_lampara | Texto        | LED, Sodio, Haluro metálico, Mercurio, Ninguno                                            | N/A    | Tecnología de emisión lumínica.                       |
+| altura_poste | Real         | Rango: 2.00 a 30.00                                                                       | Metros | Altura medida desde la base hasta la luminaria.       |
+| clase_altura | Texto        | Extra baja, Baja, Media, Alta, Muy alta.                                                  | N/A    | Categoría coloquial de la luminaria según su altura   |
+| soporte      | Texto        | Poste de madera, Poste de hormigón, Poste metálico, Pared, Cable                          | N/A    | Tipo de soporte o artefacto que sostiene la luminaria |
+| brazo        | Texto        | Brazo adosado simple, Brazo adosado doble, Brazo adosado triple, Brazo soldado, Sin brazo | N/A    | Detalle del brazo de soporte.                         |
+| estado_op    | Texto        | Operativo, En mantenimiento, Fuera de servicio                                            | N/A    | Condición de funcionamiento actual.                   |
+| id_calle     | Entero       | Vínculo con tabla vial_eje_calle                                                          | N/A    | Código de la arteria sobre la que se ubica.           |
+| potencia     | Real         | Rango: 30.00 a 3000                                                                       | Watts  | Potencia nominal de la lámpara.                       |
+
+: Posible ficha propia de atributos objeto geográfico. {#tbl-3-2}
+
+Documentar formalmente esta estructura desde el inicio no constituye un mero trámite
+burocrático, sino una inversión operativa decisiva, ya que elimina la ambigüedad en la
+carga de datos y evita que distintas secretarías nombren de forma diferente un mismo
+atributo. Por ejemplo, para el caso de luminarias distintas áreas podrían utilizar el
+atributo «Apagada» o «Fuera de servicio» de forma indistinta, sin embargo el atributo
+correcto es el segundo. Asimismo, se simplifica la generación de metadatos al contar con
+un diccionario estructurado debido a que las subsiguientes actualizaciones de la capa se
+convierten en un proceso casi automático sin ambigüedades.
+
+Con esta metodología de trabajo se asegura la continuidad institucional porque se
+garantiza que cualquier técnico, funcionario o ciudadano que consuma la información
+comprenda de inmediato el significado exacto de cada campo, independientemente de si el
+agente que creó la capa sigue o no en la administración municipal.
+
+### Control de calidad de los datos
+
+Otro punto importante a tener en cuenta en la digitalización y estructuración del dato
+es el control de calidad del dato, que debe incorporarse como mecanismo o procedimiento
+obligatorio del dato. El control antes de la publicación o liberación del dato permite
+minimizar errores geométricos, topológicos y tabulares:
+
+- Archivos con polígonos superpuestos,
+
+- líneas desconectadas por falta de ajuste (snapping),
+
+- nodos duplicados o geometrías inválidas,
+
+- datos tabulares incompletos o desactualizados
+
+Si la IDE publica capas con inconsistencias geométricas, el cálculo de superficies
+tributarias se distorsiona, los análisis de cobertura fallan y la plataforma pierde
+credibilidad tanto ante instituciones externas que utilizan el dato como por las áreas
+técnicas del propio municipio. Existe una frase en el mundo del análisis de datos que se
+resume en esta idea: «Peor que no tener un dato es tener un mal dato».
+
+La calidad del dato espacial no se logra mediante revisiones artesanales sobre la
+pantalla, sino mediante el establecimiento de rutinas de auditoría automatizadas. Antes
+de promover una capa desde el entorno de trabajo o borrador hacia la base de datos de
+producción, el equipo técnico debe aplicar reglas de validación lógica utilizando las
+herramientas nativas del cliente SIG o del motor de base de datos.
+
+![Ilustración de errores frecuentes en la generación de datos espaciales. Fuente: elaboración propia con asistencia de inteligencia artificial generativa (Google).](/images/fig-3-4.png){#fig-3-4}
+
+La auditoría técnica no es un evento aislado que se realiza una sola vez al inicio del
+proyecto, sino un procedimiento operativo estándar de mantenimiento. Asignar la
+responsabilidad formal de control de calidad al Coordinador de la IDE, fijando que
+ninguna capa se publica sin un reporte previo de validación topológica, garantiza que la
+información territorial conserve su precisión técnica y su valor jurídico a lo largo del
+tiempo. En tal caso, si se detectan problemas de este tipo, el dato debe volver al
+productor para que revise el dato y lo procese.
+
+[^1]: Entendido como soporte técnico de frontend, backend y tareas propias de sysadmin
+    en general.
+
+[^2]: En Argentina, IDEBA en la provincia de Buenos Aires o IDERA a nivel federal, por
+    poner un ejemplo.
+
+[^3]: Véase [OpenStreetMap](https://www.openstreetmap.org), proyecto al cual se le
+    dedica una sección ([-@sec-osm]) en este libro.
+
+[^4]: Véase [DByF
+    IDERA](https://www.idera.gob.ar/images/stories/downloads/catalogo/Descripci%C3%B3n_DByF_IDERA_V2.1.pdf).
+
+[^5]: Como señalamos previamente, en la sección «[OpenStreetMap como base de datos para
+    una IDE](04-tecnologia.qmd#sec-osm)» se detalla cómo utilizar esta fuente de datos
+    abiertos como insumo, y también sobre cómo involucrarse para aportar en este
+    proyecto de mapa colaborativo.
+
+[^6]: En el caso de Argentina, se está trabajando desde IDERA en la actualización del
+    catálogo para que se ajuste a los objetos territoriales de nivel municipal. Sin
+    embargo, a la fecha de salida de este libro, el catálago ampliado no estaba
+    publicado.
