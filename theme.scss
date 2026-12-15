@@ -41,6 +41,11 @@ $line-height-base: 1.6 !default;
   letter-spacing: -0.01em;
 }
 
+.quarto-title:has(.subtitle) h1.title {
+  font-size: 2rem;
+  line-height: 1.3;
+}
+
 .sidebar-title {
   font-size: 0.95rem;
   line-height: 1.4;
@@ -154,9 +159,29 @@ figcaption,
   margin-bottom: 1.5rem;
 }
 
-.quarto-cover-image {
+// The cover sits on its own line, centered, instead of floating beside
+// the summary, so the summary reads as one even column.
+img.quarto-cover-image {
+  float: none;
+  display: block;
+  width: 15rem;
+  max-width: 60%;
+  margin: 0.5rem auto 2.5rem;
   border-radius: 4px;
   box-shadow: 0 2px 14px rgba(29, 42, 63, 0.25);
+}
+
+// Even line lengths in titles; no single-word last lines in paragraphs.
+h1,
+h2,
+h3,
+.subtitle {
+  text-wrap: balance;
+}
+
+p,
+li {
+  text-wrap: pretty;
 }
 
 // Tables: tinted header row.
