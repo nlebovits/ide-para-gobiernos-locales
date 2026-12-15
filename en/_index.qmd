@@ -1,15 +1,15 @@
 *A roadmap for getting a municipal SDI off the ground.*
 
-I wrote this book as a roadmap to help local governments organize the work of building a
-spatial data infrastructure (SDI) and gain control over their own territorial data.
-Drawing on my experience in municipal administration, I examine how municipalities can
-put such a platform in place without a prohibitive technology budget. It takes clear
-workflows, early adoption of standards that ensure interoperability, and an established
-culture of using and sharing spatial information throughout the administration. By
-walking through how geoprocessing works in planning, cadastral parcel mapping, and the
-study of population change, I show how to bring scattered, disparate databases together
-and put them to work in analysis, strategic decision-making, and municipal land use
-planning.
+I wrote this book as a roadmap to help local governments plan and organize the work of
+building a spatial data infrastructure (SDI) and, in doing so, gain control over their
+own territorial data. Drawing on my experience in municipal administration, I show how
+municipalities can put such a platform in place without a prohibitive technology budget.
+It takes clear workflows, early adoption of standards that ensure interoperability, and
+an established culture of using and sharing spatial information throughout the
+administration. By walking through geoprocessing operations used in planning, cadastral
+parcel mapping, and the study of population change, I show how to bring scattered,
+disparate databases together and put them to work in analysis, strategic
+decision-making, and municipal land use planning.
 
 ## Acknowledgments {.unnumbered}
 
@@ -26,8 +26,8 @@ with me so I could write this book.
 
 ## Reviewers {.unnumbered}
 
-The following members of the “Geoinquietos” reviewed the draft and offered corrections
-and ideas. My warm thanks to them all.
+The following members of Geoinquietos reviewed the draft and offered corrections and
+ideas. My warm thanks to them all.
 
 - Nissim Lebovits
 - Daniel Bellomo
@@ -45,8 +45,8 @@ infrastructure ([IDE Pergamino](http://ide.pergamino.gob.ar)).
 I got my start in the “geospatial world” around 2013, when I came across version 2 of
 *QGIS*. I’ve been learning about spatial data and remote sensing ever since, guided by
 the philosophy of open source. I love being part of a community, so I’m active in
-“[Geoinquietos de Argentina](https://t.me/geoinquietosar),” the “[QGIS
-Argentina](https://t.me/QgisArgentina)” user group, and the [OpenStreetMap
+[Geoinquietos de Argentina](https://t.me/geoinquietosar), the [QGIS
+Argentina](https://t.me/QgisArgentina) user group, and the [OpenStreetMap
 Argentina](https://t.me/osm_ar) collaborative mapping community. I believe knowledge
 should be free, and above all that its real value comes from sharing it.
 

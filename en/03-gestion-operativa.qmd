@@ -1,16 +1,17 @@
 # Day-to-day operations {#sec-gestion-operativa}
 
 Once the governance model and organizational structure are in place, the challenge for a
-municipal spatial data infrastructure (SDI) shifts to the day-to-day work of managing
-geographic information. The institutional arrangements make a difference only if staff
-follow agreed methods to produce, standardize, and update their data.
+municipal spatial data infrastructure (SDI) inevitably shifts to the day-to-day work of
+managing geographic information. The institutional arrangements make a difference only
+if staff follow agreed methods to produce, standardize, and update their data.
 
-This chapter looks at how to run a local SDI day to day. The aim is to turn municipal
-data that are scattered, inconsistent, and often disconnected into standardized,
-reliable, interoperable spatial information. We’ll look at how to set standards across
-the organization, how departments communicate, and how to organize daily geographic
-information system (GIS) work. These practices keep information about the municipality
-current and useful for public decision-making.
+This chapter looks at how to run a local SDI day to day. The aim is to turn scattered
+municipal data that come in different forms and are often disconnected into
+standardized, reliable, interoperable spatial information. We’ll look at how to set
+standards across the organization, how departments communicate, and how to organize
+day-to-day work with a geographic information system (GIS). These practices are
+essential to keeping information about the municipality current and useful for public
+decision-making.
 
 Traditional manuals put technology purchases ahead of the way the work is organized. In
 this chapter, we’ll start with how to structure spatial data, how to govern it, and what
@@ -20,20 +21,20 @@ agreements departments need to make.
 
 ### Rules and agreements
 
-Meet regularly with each municipal department to set rules for producing data. Specify
-who has custody of each data layer, when updates are due, and what legal standing
-digital data have relative to the paper case file. Whatever organizational model you
-choose, name a designated point of contact in each department.
+Meet regularly with each municipal department to set rules for producing data. Spell out
+who has custody of each data layer, set mandatory deadlines for updates, and establish
+what legal standing digital data have relative to the paper case file. Whatever
+organizational model you choose, name a designated point of contact in each department.
 
 Technical teams hold on to information when they think sharing it will cost them
 influence or visibility. Municipal leadership needs to show an immediate benefit to
-day-to-day work. When a department opens up its data, it should get back layers that
-other offices have processed and that make its own work easier. Set up two-way data
-sharing so that departments can see they’re taking an active part in the project. The
-strongest incentive to keep entering data is seeing a direct benefit. Each department
-needs to see how the effort it puts into georeferencing its data makes its own work
-easier and more effective. Otherwise, staff may see it as just another administrative
-requirement.
+day-to-day work. When a department opens up its data, it must get back layers that other
+offices have processed and that make its own work easier. Put clear procedures in place
+for two-way data sharing so departments can show that they’re genuinely contributing to
+the project. The strongest incentive to keep entering data is seeing a direct benefit.
+Each department needs to see how the effort it puts into georeferencing its data makes
+its own work easier and more effective. Otherwise, staff may see it as just another
+administrative requirement.
 
 ### Roles, users, and training
 
@@ -41,8 +42,8 @@ An SDI is fundamentally a sociotechnical network. Without clear roles for the pe
 sustain it, the infrastructure deteriorates. One way to assign responsibilities is as
 follows.
 
-1. SDI coordinator/administrator: Upholds standards, administers the SDI platform[^1],
-   and coordinates across departments.
+1. SDI coordinator/administrator: Makes sure standards are followed, administers the SDI
+   platform[^1], and coordinates across departments.
 
 2. Editing nodes: Technical staff in each department who enter and update their own data
    at the source.
@@ -58,13 +59,13 @@ The text in this figure is in Spanish.
 
 Municipal budgets can’t realistically support hiring specialists in large numbers. The
 practical strategy is to retrain the technical and administrative staff who already know
-how the municipality works and give them ongoing training. Technical training is
-essential spending. It’s the only way to guarantee the municipality can work without
-depending on outside help. One approach is to train staff who can pass on what they’ve
-learned to other municipal officials. Choose that first group carefully, because they
-determine whether “cascade training” actually happens.
+how the municipality works and give them ongoing training. Investing in technical
+training is essential. It’s the only guarantee against dependence on outside help. One
+approach is to train staff who can pass on what they’ve learned to other municipal
+officials. Choose that first group carefully, because they determine whether “cascade
+training” actually happens.
 
-The SDI also needs to reach beyond the municipal administration. It should include
+The SDI also needs to reach beyond the municipal administration. It must include
 publicly accessible layers for professionals such as land surveyors and architects,
 scientific institutions, and the general public. This promotes transparency,
 accountability, and local socioeconomic development.
@@ -79,66 +80,65 @@ It makes sense to join the organizations that coordinate SDI work at the provinc
 national levels[^2]. By joining their technical working groups, municipalities gain
 access to current standards and can compare their own practices with solutions other
 municipalities have already tested. Attending SDI events regularly serves two purposes.
-At first, practically everything is a chance to learn, and staff can bring the training
-and know-how straight back to their own local government. As the local SDI takes hold,
-those events give the municipality a place to show its progress and train people who are
-just starting to build local SDIs of their own.
+Early on, it’s almost all learning. The local government gets training and know-how
+directly from these events. As the local SDI becomes established, those events give the
+municipality a place to show its progress and train people who are just starting to
+build local SDIs of their own.
 
 Alongside those formal networks, open, informal communities such as local
-[Geoinquietos](https://geoinquietos.org/) groups and forums for free and open-source
-software (FOSS) for geospatial work give staff a quick way to get help from peers with
-everyday technical problems. Volunteer communities also support an entire ecosystem of
+[Geoinquietos](https://geoinquietos.org/) groups and geospatial forums for free and
+open-source software (FOSS) give staff a quick way to get help from peers with everyday
+technical problems. Volunteer communities also support an entire ecosystem of
 collaborative mapping. Its best-known example, OpenStreetMap (OSM)[^3], provides a
-living source of spatial information and helps local governments develop their own
-methods.
+living source of spatial information and practical guidance for municipal data work.
 
 ## Identifying and classifying municipal spatial data
 
-Before capturing data or standardizing layers, the municipal administration should take
-a practical inventory. Find out what data already exist, which departments produce them,
-and which have a direct or indirect spatial component. Departments have different
-priorities, but sorting the data by theme helps organize municipal responsibilities into
-clear areas of work.
+Before capturing data or standardizing layers, the municipal administration needs to
+take a practical inventory. Find out what data already exist, which departments produce
+them, and which datasets have a direct or indirect spatial component. The demand for
+information depends on what’s most urgent for each department, but sorting the data by
+theme helps organize municipal responsibilities into clear areas of work.
 
 Here are eight basic categories that can apply to any local government. You can add
 others, put them in a different order, or group them differently.
 
-**Urban planning and public services:** This category covers the municipality’s basic
-physical structure. It covers urban parcel layouts and other cadastral arrangements,
-buildings, zoning and planning codes, management of road surface materials, and
-infrastructure networks (sanitation, stormwater drainage, and electricity). It also
-covers the management of urban trees and public green spaces.
+**Urban planning and public services:** This category describes the municipality’s basic
+physical structure. It covers buildings, zoning and planning codes, and sewer,
+stormwater drainage, and power networks. It also covers how the municipality manages
+urban parcel layouts and other cadastral arrangements, road surface materials, urban
+trees, and public green spaces.
 
-**Health and social development:** Map public and private health care infrastructure
-(hospitals, primary care centers, clinics, and pharmacies), community support centers,
-and the areas served by health programs. This category also maps the boundaries of
+**Health and social development:** This category maps public and private health care
+infrastructure (hospitals, primary care centers, clinics, and pharmacies), community
+support centers, and the areas served by health programs. It also maps the boundaries of
 informal settlements and areas of social vulnerability.
 
-**Education and culture:** Include formal and informal education (schools, institutes,
-and vocational training centers) and cultural facilities (theaters, museums, libraries,
-and amphitheaters).
+**Education and culture:** The data cover formal and informal educational offerings
+(schools, institutes, and vocational training centers) and cultural facilities
+(theaters, museums, libraries, and amphitheaters).
 
-**Public safety and risk management:** Locate police facilities, fire stations, and
-emergency medical and civil defense bases. Map risks from weather, water-related, or
-geological hazards.
+**Public safety and risk management:** The maps show the locations of police facilities,
+fire stations, and emergency medical and civil defense bases. They also show risks from
+weather, water-related, or geological hazards.
 
-**Economic activity and finance:** Bring together fiscal and tax data from the revenue
-office and registers of commercial and industrial businesses. In municipalities with a
-peri-urban or rural fringe, map where farming and livestock production take place and
-how the land is used. You can also include spatial data on tourism if it falls under the
-municipality’s work on economic activity.
+**Economic activity and finance:** This category brings together fiscal and tax data
+from the revenue office and registers of commercial and industrial businesses. In
+municipalities with a peri-urban or rural fringe, it also maps where farming and
+livestock production take place and how the land is used. You can also include spatial
+data on tourism if it falls under the municipality’s work on economic activity.
 
-**Geography and environment:** Cover the municipality’s physical environment, including
-terrain (contour lines and elevation benchmarks), soils, climate, weather stations,
-monitoring of environmental management, and bodies of water (streams, lagoons, rivers,
-or coastline).
+**Geography and environment:** This category covers the municipality’s physical
+environment, including terrain (contour lines and elevation benchmarks), soils, climate,
+weather stations, monitoring for environmental management, and water features such as
+streams, lagoons, rivers, and the coastline.
 
-**Mobility and transportation:** Include urban public transit routes and bus stops,
-urban street maps, highways and rural roads, taxis, rail infrastructure, road signs and
-markings, traffic signals, directions of travel, and traffic restrictions.
+**Mobility and transportation:** The data cover urban public transit routes and bus
+stops, urban street maps, highways and rural roads, taxis, rail infrastructure, road
+signs and markings, traffic signals, directions of travel, and traffic restrictions.
 
-**Population and demographics:** Organize georeferenced statistics from censuses,
-household surveys, and population growth projections.
+**Population and demographics:** This brings together georeferenced statistics from
+censuses, household surveys, and population growth projections.
 
 ![Possible categories for a local SDI. Source: Created by the author with generative AI assistance (Google).](/images/fig-3-2.png){#fig-3-2}
 
@@ -146,12 +146,12 @@ household surveys, and population growth projections.
 The text in this figure is in Spanish.
 :::
 
-Trying to do everything at once is the quickest way to bring the work to a halt. Treat
-this list as a reference. A municipal administration shouldn’t try to digitize and
-standardize every category at once, and it can’t realistically do so. Trying to cover
-every department from day one spreads scarce staff too thin, burns out the technical
-team, and leaves projects half-finished and abandoned because they failed to produce
-immediate results.
+Trying to do everything at once is the quickest way to bring the work to a halt. This
+list is a guide. It would be a mistake to assume that a municipal administration should,
+or even could, digitize and standardize every category at once. Trying to cover every
+department from day one spreads scarce staff too thin, burns out the technical team, and
+leaves projects half-finished and abandoned because they failed to produce immediate
+results.
 
 ### Which data to start with
 
@@ -161,13 +161,14 @@ geospatial data (DByF)[^4]. The cadastral parcel layer and street network are th
 municipality’s “geographic backbone.” Linking health, social development, finance, or
 public services layers accurately depends on that geometry being sound and up to date.
 The rule is firm: get the cadastral and urban base in order first, then add the other
-categories as each department has the capacity to take care of its data.
+categories in stages, based on what each department can realistically take
+responsibility for as a data custodian.
 
 To see which municipal information has a spatial dimension, start with an inventory
-tailored to the municipality’s most pressing needs. Use familiar themes such as planning
-and the cadastre, public health, education, public safety, finance, the environment,
-mobility, and demographics as examples to get started. Other themes can also belong in
-that inventory.
+tailored to the municipality’s most pressing needs. Use familiar themes such as urban
+planning and the cadastre, public health, education, public safety, finance, the
+environment, mobility, and demographics as examples to get started. You can adapt or
+expand this list of themes.
 
 ![One way to organize the first datasets. Establishing the spatial base first improves the geographic accuracy of the other spatial data. Source: Created by the author using icons from [SVG Repo](https://www.svgrepo.com/collection/lightning-standart-design-icons/).](/images/fig-3-3.png){#fig-3-3}
 
@@ -183,10 +184,10 @@ the municipality’s own information over time.
 
 Whatever organizational model and data priorities you choose, technical maturity and
 political buy-in will vary from department to department. Start with the offices that
-have the most capacity and are most willing to structure their spatial data. Working
-with these “strategic allies” produces early wins, demonstrates practical benefits, and
-puts the SDI on firmer footing in its early stages without getting bogged down in the
-inertia or resistance of more reluctant departments.
+have the greatest operational capacity and are most willing to structure their spatial
+data. Working with these “strategic allies” produces early wins, demonstrates practical
+benefits, and puts the SDI on firmer footing in its early stages without getting bogged
+down in the inertia or resistance of more reluctant departments.
 
 ### Feature catalog
 
@@ -200,12 +201,13 @@ domains.
 
 Municipalities need to watch out for “analysis paralysis.” Trying to write an
 exhaustive, scholarly catalog right from the start takes a great deal of time and can
-stall the publication of actual data. When a municipality is just starting out, put the
-SDI coordinator in charge of setting these common rules. The coordinator keeps the
-structure consistent without overburdening the editing nodes in each department.
+stall the publication of actual data. When a municipality is just starting out,
+centralize the work of setting these common rules under the SDI coordinator. The
+coordinator keeps the structure consistent without overburdening the editing nodes in
+each department.
 
-Build on what already exists. Use established catalogs as references, such as the
-[feature catalog from Argentina’s Spatial Data Infrastructure
+There’s no need to reinvent the wheel. Use established catalogs as references, such as
+the [feature catalog from Argentina’s Spatial Data Infrastructure
 (IDERA)](https://www.idera.gob.ar/index.php/recursos/catalogo-de-og-y-dbyf) or the
 catalog of the relevant provincial SDI. Adapt them where they fall short of local
 needs[^6]. The table shows how different geometry types fit into the same classification
@@ -213,7 +215,7 @@ system.
 
   | Feature name                       | IDERA code | Class                | Subclass         | Geometry | Short definition                                                                                                                                             |
   | ---                                | ---        | ---                  | ---              | ---      | ---                                                                                                                                                          |
-  | Street lighting / light fixtures   | 202        | INFRASTRUCTURE       | EQUIPMENT        | Point    | Device for lighting a public street.                                                                                                                         |
+  | Street lighting / light fixtures   | 202        | INFRASTRUCTURE       | EQUIPMENT        | Point    | Device for lighting the public right-of-way.                                                                                                                 |
   | Street centerline / street network | 303        | TRANSPORTATION       | ROADS            | Line     | Line segment representing the centerline of a roadway.                                                                                                       |
   | Census area (radio censal)         | 1201       | GEOSTATISTICAL UNITS | CENSUS DIVISIONS | Polygon  | Boundary of the smallest geostatistical unit the National Institute of Statistics and Censuses (INDEC) uses for population, household, and housing censuses. |
 
@@ -230,10 +232,11 @@ for “Street lighting / light fixtures.”
 
 - Subclass: EQUIPMENT
 
-- Short definition: Device for lighting a public street.
+- Short definition: Device for lighting the public right-of-way.
 
 - Full definition: A physical assembly consisting of a mounting point, an arm, and a
-  light fixture that provides artificial lighting for a public street or green space.
+  light fixture that provides artificial lighting for the public right-of-way or a green
+  space.
 
 - Geometry: Point
 
@@ -245,21 +248,22 @@ for “Street lighting / light fixtures.”
 | soporte      | Text      | Wood pole, Concrete pole, Metal pole, Wall, Cable                                 | N/A    | Type of structure or device supporting the light fixture. |
 | brazo        | Text      | Single attached arm, Double attached arm, Triple attached arm, Welded arm, No arm | N/A    | Description of the support arm.                           |
 | estado_op    | Text      | Operational, Under maintenance, Out of service                                    | N/A    | Current operating status.                                 |
-| id_calle     | Integer   | Link to table vial_eje_calle                                                      | N/A    | Code for the street where the light fixture is located.   |
+| id_calle     | Integer   | Link to table vial_eje_calle                                                      | N/A    | Street code for the light fixture’s location.             |
 | potencia     | Real      | Range: 30.00 to 3000                                                              | Watts  | Rated wattage of the lamp.                                |
 
 : Example of an attribute specification for a geographic feature. {#tbl-3-2}
 
-Documenting this structure from the start pays off in day-to-day operations. It makes
-data entry unambiguous and keeps departments from using different labels for the same
-attribute or value. For example, different offices might use “Off” and “Out of service”
-interchangeably for a light fixture. The correct value is “Out of service.” A structured
-data dictionary also makes metadata easier to create. Subsequent layer updates become
-almost automatic because there’s no ambiguity about the data.
+Formally documenting this structure from the start might look like routine paperwork,
+but it’s a crucial investment in day-to-day operations. It makes data entry unambiguous
+and keeps departments from using different labels for the same attribute or value. For
+example, different offices might use “Off” and “Out of service” interchangeably for a
+light fixture. The correct value is “Out of service.” A structured data dictionary also
+makes metadata easier to create. Subsequent layer updates become almost automatic
+because there’s no ambiguity about the data.
 
-This approach gives the institution continuity. Any technician, official, or member of
-the public who uses the information can immediately tell exactly what each field means,
-even after the employee who created the layer leaves the municipal administration.
+This approach ensures continuity. Any technician, official, or member of the public who
+uses the information can immediately tell exactly what each field means, even after the
+employee who created the layer leaves the municipal administration.
 
 ### Data quality control
 
@@ -267,24 +271,23 @@ Make quality control a mandatory part of digitizing and structuring data. Checki
 before you publish or release them helps minimize geometric, topological, and tabular
 errors such as these.
 
-- Files with overlapping polygons,
+- Files with overlapping polygons
 
-- disconnected lines caused by a lack of snapping,
+- Disconnected lines caused by a lack of snapping
 
-- duplicate nodes or invalid geometries,
+- Duplicate nodes or invalid geometries
 
-- incomplete or outdated tabular data
+- Incomplete or outdated tabular data
 
 If the SDI publishes layers with inconsistent geometries, calculations of taxable areas
 are distorted, coverage analyses fail, and the platform loses credibility with both
-external institutions that use the data and the municipality’s own technical teams.
-There’s a saying in data analysis that sums it up. “The only thing worse than no data is
-bad data.”
+external institutions that use the data and the municipality’s own technical teams. As a
+saying in data analysis puts it, “The only thing worse than no data is bad data.”
 
-Spatial data quality depends on automated audits. Checking the data by eye on a screen
-won’t do it. Before promoting a layer from a working or draft environment to the
-production database, the technical team must apply logical validation rules using the
-GIS client’s or database engine’s built-in tools.
+Spatial data quality depends on automated audits. Manual checks on a screen aren’t
+enough. Before promoting a layer from a working or draft environment to the production
+database, the technical team must apply logical validation rules using the GIS client’s
+or database engine’s built-in tools.
 
 ![Common errors in spatial data production. Source: Created by the author with generative AI assistance (Google).](/images/fig-3-4.png){#fig-3-4}
 
@@ -292,15 +295,15 @@ GIS client’s or database engine’s built-in tools.
 The text in this figure is in Spanish.
 :::
 
-Technical audits are a standard maintenance procedure, from the start of the project
-onward. Make the SDI coordinator formally responsible for quality control and require a
-topology validation report before any layer is published. This keeps the information
-about the municipality technically accurate and preserves its legal value over time. If
-the checks turn up problems, the data must go back to the producer for review and
-reprocessing.
+Technical audits are a standard part of maintenance and need to recur throughout the
+life of the SDI. Make the SDI coordinator formally responsible for quality control and
+require a topology validation report before any layer is published. This keeps the
+information about the municipality technically accurate and preserves its legal value
+over time. If the checks turn up problems, the data must go back to the producer for
+review and reprocessing.
 
-[^1]: This includes technical support for the frontend and backend and general system
-    administration tasks.
+[^1]: Administering the platform includes technical support for the frontend and
+    backend, as well as general system administration tasks.
 
 [^2]: In Argentina, for example, there’s Buenos Aires Province’s Spatial Data
     Infrastructure (IDEBA) at the provincial level and Argentina’s Spatial Data
@@ -313,8 +316,8 @@ reprocessing.
     DByF](https://www.idera.gob.ar/images/stories/downloads/catalogo/Descripci%C3%B3n_DByF_IDERA_V2.1.pdf).
 
 [^5]: As we noted earlier, “[OpenStreetMap as a database for an
-    SDI](04-tecnologia.qmd#sec-osm)” explains how to use this source of open data as an
-    input and how to contribute to the collaborative mapping project.
+    SDI](04-tecnologia.qmd#sec-osm)” explains how to use this open data in your own work
+    and how to contribute to the collaborative mapping project.
 
 [^6]: In Argentina, IDERA is updating its catalog to cover geographic features at the
     municipal level. The expanded catalog had yet to be published when this book came

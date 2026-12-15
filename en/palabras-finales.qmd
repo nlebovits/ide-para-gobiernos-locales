@@ -3,27 +3,29 @@
 There’s no such thing as a perfect spatial data infrastructure (SDI). Getting hung up on
 every detail will stall the project. Get carried away and rush to publish empty spatial
 layers, and the quality of the final data will suffer because those layers won’t do what
-you designed them to do. Delivering a platform is one step in a living, imperfect
-process that keeps evolving as the municipality matures.
+you designed them to do. A municipal SDI is a living, imperfect process that keeps
+evolving as the organization matures. You can’t hand it over as a finished product.
 
 This roadmap offers a way to think through the work and leaves room for judgment.
 Experience has shown that the approach works, and local realities will set their own
 rules. The resources, political urgency, and technical capacity in each municipality
-will determine which steps come first. Use the roadmap as a guide and focus on keeping
-your strategy coherent and your goals clear and realistic.
+will determine which steps come first. What matters is keeping your strategy coherent
+and your goals clear and realistic, even if you depart from the roadmap.
 
-In local government, the temptation to “reinvent the wheel” often comes at a cost.
-You’ll inevitably learn many lessons by trial and error. A guide based on others’
+In local government, the temptation to “reinvent the wheel” often comes at a steep cost.
+You’ll inevitably learn many lessons by trial and error. A guide based on past
 experience can spare your technical team the strain of fighting institutional and
 technological battles that others have already fought.
 
-Technology is indispensable. Even the best architecture built on free and open-source
-software (FOSS) or spatial databases guarantees nothing without an explicit political
-commitment. Technology provides the structure to run the system. The political decision
-to back it makes it viable and gives it staying power.
+Technology is indispensable. On its own, it will never be enough. Even the best
+architecture built on free and open-source software (FOSS) or spatial databases
+guarantees nothing without an explicit political commitment. Technology provides the
+structure to run the system. The political decision to back it makes it viable and gives
+it staying power.
 
-Finally, setting up a municipal SDI is a complicated undertaking, but it can change
-people and their communities profoundly. Beyond the map viewers and servers, building
-the municipality’s spatial infrastructure establishes a public asset. It’s a tool for
-transparency and a legacy for residents and future administrations. I wish each
-municipal team that takes this on every success and the energy to keep going.
+Finally, setting up a municipal SDI is a complicated undertaking. It changes both the
+people who do the work and their communities in profound ways. Beyond the map viewers
+and servers, building the municipality’s spatial infrastructure establishes a public
+asset. It’s a tool for transparency and an institutional legacy for residents and future
+administrations. I wish each municipal team that takes this on every success and the
+energy to keep going.

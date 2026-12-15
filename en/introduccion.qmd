@@ -5,23 +5,23 @@ help municipalities take the first steps toward building a spatial data infrastr
 (SDI). It comes directly from my experience running an SDI in local government.
 
 Over the years, I’ve fielded countless questions from local government representatives
-at presentations and forums I attend, both online and in person. The same questions
+at presentations and forums I attend, both online and in person. Here are some that
 often come up. How do we get started? What skills do we need on staff, and how much
-should we budget? What technology or “hardware” do we need? What workflows should we put
-in place? How do we collect and update data from day to day? Do municipal departments
+should we budget? What IT infrastructure or “hardware” do we need? What workflows should
+we put in place? How do we collect and update data day to day? Do municipal departments
 actually pitch in with data entry? And what do we use an SDI for, anyway?
 
 The questions are varied, but the answers often overlap. I decided to put what I’ve
 learned in practice into a guide grounded in the relevant regulations and standards. You
-can read it straight through or consult individual chapters, depending on how much work
-your administration has already done.
+can read it straight through or consult individual sections as needed, since some
+administrations already have a head start.
 
-I firmly believe every municipality should manage its spatial information with a
+I firmly believe every municipality needs to manage its spatial information with a
 geographic information system (GIS). Once a municipality reaches a certain size or level
 of urban complexity, its government needs to go further and establish its own SDI.
-Today, we expect public institutions to be transparent and provide open data. An SDI
-fulfills that democratic mandate for spatial datasets by structuring them according to
-rules and standards that make them interoperable.
+Today, we demand transparency and open data from public institutions. An SDI fulfills
+that democratic mandate for spatial datasets by structuring them according to rules and
+standards that make them interoperable.
 
 What prompts a municipality to build an SDI? What’s really driving it? This book works
 through those questions in a way that policymakers and officials with a technical role
@@ -29,11 +29,12 @@ can both use. It covers the basic concepts, choices about governance and institu
 arrangements, day-to-day operations, software selection, and how to establish a platform
 that will last.
 
-This book is meant to complement the existing academic literature and offer guidance
-while leaving room for local choices about technical implementation. I’ve distilled what
-I’ve learned so far from work that’s ongoing and always open to improvement. This
-account is richer for the exchanges I’ve had with colleagues who paved the way. If these
-pages help guide a municipality’s decision or spare it an operational setback, they’ll
-have done their job. With that in mind, I’ll close with a recommendation about where to
-put your effort. Technology alone can’t make an SDI succeed. Ultimately, what matters is
+This book is neither a substitute for the existing academic literature nor a
+prescriptive technical manual for setting up an SDI. I make no claim that it’s
+exhaustive or infallible. I’ve distilled what I’ve learned from running an SDI, work
+that’s still ongoing and always open to improvement. This account is richer for the
+exchanges I’ve had with colleagues who paved the way. If these pages help guide a
+municipality’s decision or spare it an operational setback, they’ll have done their job.
+With that in mind, I’ll close with a recommendation about where to put your effort.
+Ultimately, the technology doesn’t determine whether an SDI succeeds. Success depends on
 persistence, training, and political commitment. All three are nonnegotiable.

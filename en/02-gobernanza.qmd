@@ -54,39 +54,39 @@ The other departments serve only as providers of raw data, meaning alphanumeric 
 associated with spatial data. For example, when a new land survey in the municipality is
 registered, the Cadastral Office sends the records to the SDI office through established
 channels. The central office processes and standardizes the records and updates the
-underlying map data in the map viewer so that Public Works and other offices can use it.
+underlying map data for Public Works and other offices to use in the map viewer.
 
 This model makes the best use of the few technical specialists available and keeps tight
 control over the quality and standardization of the database. It also puts a heavy load
-on the central team, which limits how much the SDI can grow and risks creating
+on the central team, which limits how far this model can scale and risks creating
 bottlenecks if internal communication breaks down. Centralization meets a practical need
-early on. Once the SDI is established and resources go toward training departmental
-staff, the municipality needs to shift to a decentralized model in which each department
-produces, updates, and maintains its own data layers.
+early on. As the SDI becomes established and the municipality sets aside resources to
+train departmental staff, this setup needs to give way to a decentralized model in which
+each department produces, updates, and maintains its own data layers.
 
 ### The decentralized model
 
 Municipalities with larger budgets, more resources, and enough institutional maturity
-often choose the *decentralized* model. The central SDI office becomes a coordination
-team and delegates map production and editing to each department’s technical division.
-Trained staff in each department edit their own data layers independently with local
-geographic information system (GIS) tools.
+often choose the *decentralized* model. The central SDI office is pared down to a core
+coordination team, and each department’s technical division takes over map production
+and editing. Trained staff in each department edit their own data layers independently
+with local geographic information system (GIS) tools.
 
 The central SDI office provides strategic support within the administration. Its main
 jobs are to provide ongoing technical training to municipal employees, audit compliance
 with standards[^3], and run the web infrastructure for publishing standardized services.
 This arrangement takes pressure off the SDI coordination office and fosters a genuine
 “culture of using and sharing spatial information” throughout the administration. It
-takes strong backing from senior management to keep departments from turning into data
-fiefdoms that disregard shared standards and isolate municipal information all over
-again.
+takes exceptionally strong backing from senior management to keep departments from
+turning into data fiefdoms that disregard shared standards and isolate municipal
+information all over again.
 
 ## Choosing a model
 
 A municipality may choose a model after careful planning. More often, it responds to the
 circumstances at hand. When local administrations start building an SDI, they rarely
-have a clear enough picture to weigh what they want to achieve against what they can
-actually do.
+have a clear enough picture to weigh their ambitions against their actual operational
+capacity.
 
 In practice, the initiative usually starts in one of two places in the organization[^4].
 
@@ -108,27 +108,28 @@ In municipal government, a few common circumstances shape that choice.
 
 - Availability and experience of specialist staff. Smaller municipalities and those with
   tight budgets often have so few specialists that they have to start with a centralized
-  model. A typical team consists of one or two GIS technicians, a system administrator
-  to run the infrastructure, and a coordinator who works across the institution. The
-  same people often handle both operations and communication. It often takes several
-  years to develop the system, train staff, and establish new practices across the
-  administration. Updating and publishing data through the SDI requires the coordination
-  office and municipal departments to set up well-organized, standardized channels for
-  communicating with each other.
+  model. These setups typically run with a bare-bones team of one or two GIS
+  technicians, a system administrator to run the infrastructure, and a coordinator who
+  works across the institution. The same people often handle both operations and
+  communication. Getting a model like this to work often takes several years. The
+  municipality needs time to develop the SDI, train staff, and establish internal
+  practices that will last. Updating and publishing data through the SDI requires the
+  coordination office and municipal departments to set up well-organized, standardized
+  channels for communicating with each other.
 
 - Institutional structure and autonomy. A decentralized model makes sense when the local
   administration is divided into distinct departments that have their own technical
-  capabilities and take initiative. When municipal leaders back that structure by giving
-  each department dedicated resources, those departments can manage their own spatial
-  data in a desktop GIS or web-based GIS. The central SDI team runs platforms for
-  catalogs and geospatial web services, such as GeoNode[^5]. It manages roles and access
-  permissions and sets policies on who can see what. Each department runs its own
+  capacity and take initiative, especially when political backing from municipal leaders
+  brings dedicated resources to each department. The departments then manage their own
+  spatial data in a desktop GIS or web-based GIS. The central SDI team runs platforms
+  for catalogs and geospatial web services, such as GeoNode[^5]. It manages roles and
+  access permissions and sets policies on who can see what. Each department runs its own
   operations and decides how and when to publish its data.
 
-- An opportunity to build on existing GIS data and skills. Some offices, like urban
-  planning or the Cadastral Office, build GIS capabilities in isolation to meet their
-  own needs. They start out with no plan to publish the data they produce. A classic
-  example is the Cadastral Office digitizing the municipality’s cadastral parcel layer
+- An opportunity to build on existing GIS data and skills. Offices such as urban
+  planning or the Cadastral Office often build GIS capabilities in isolation to meet
+  their own needs. They start out with no plan to publish the data they produce. A
+  classic example is the Cadastral Office digitizing the municipality’s parcel map
   solely for tax purposes and land use planning. It’s valuable technical work done for
   internal use, yet the rest of the administration needs that layer as its basemap.
 
@@ -138,7 +139,7 @@ responsibility for running the municipal SDI under a centralized model.
 
 A decentralized, federated model is the standard recommendation of international
 geospatial governance bodies[^6]. The guiding principle is that the institution or
-department that produces the data should manage it. Municipalities can work toward this
+department that produces the data must manage it. Municipalities can work toward this
 over time. A municipality may need to start with a centralized setup for practical
 reasons and can shift gradually to a decentralized model as local teams build their
 technical capacity.
@@ -151,10 +152,10 @@ determine whether an SDI succeeds or is abandoned.
 
 An SDI can fail when a political initiative has no roots in the municipality’s technical
 work. Plenty of local SDIs have had strong launches thanks to the backing of a mayor or
-head of the municipal government, only to fade out when that official’s term ends. If
+head of the municipal government, only to die out when that official’s term ends. If
 leaders fail to turn that commitment into cross-departmental agreements and bring the
 municipality’s technical and administrative offices on board, a change of administration
-can bring the work to a halt and leave the project forgotten.
+brings the work to a halt and leaves the project forgotten.
 
 A purely technical effort can also go only so far. Some worthwhile initiatives start
 with an enthusiastic office or department that tries to lead “as best it can.” Without
@@ -170,13 +171,13 @@ proprietary software or free and open-source software (FOSS)[^8]. If the people 
 an SDI never make its own standards part of their work, the result is a flashy online
 map viewer with outdated data that’s useless for making decisions.
 
-The way the municipality is organized at the outset sets the starting point. How it
-governs the SDI should evolve as the SDI matures. That often means moving gradually from
-a centralized model to a decentralized or federated one as departments become more
-technically independent.
+The municipality’s existing structure shapes how it starts. Its governance model must be
+able to change as the SDI matures. That often means moving gradually from a centralized
+model to a decentralized or federated one as departments become more technically
+independent.
 
-Finally, before borrowing a model, look closely at how other municipalities got where
-they are. A wholly urban district’s SDI would be impractical and inefficient to
+Finally, before borrowing a model, take a critical look at how other municipalities got
+where they are. A wholly urban district’s SDI would be unworkable and inefficient to
 replicate in a municipality that is rural or has a mix of urban and rural areas. The
 information priorities, land management needs, and scale of public works are completely
 different.
@@ -200,11 +201,11 @@ different.
 [^6]: The Integrated Geospatial Information Framework
     ([UN-IGIF](https://www.un.org/globalgeospatial/en/united-nations-integrated-geospatial-information-framework-un-igif)),
     developed by the United Nations Committee of Experts on Global Geospatial
-    Information Management (UN-GGIM, 2018), takes distributed, federated governance as a
-    structural principle. Under this model, the institution that serves as custodian at
-    the source should produce and maintain the information directly. That keeps the data
-    ecosystem interoperable and sustainable over the long term. In Argentina, IDERA has
-    a section called [Integrated Geospatial Information Framework
+    Information Management (UN-GGIM, 2018), establishes distributed, federated
+    governance as a structural principle. Under this model, the institution that serves
+    as custodian at the source should produce and maintain the information directly.
+    That keeps the data ecosystem interoperable and sustainable over the long term. In
+    Argentina, IDERA has a section called [Integrated Geospatial Information Framework
     (IGIF)](https://www.idera.gob.ar/index.php/implementacion-de-una-ide/marco-integrado-de-informacion-geoespacial-igif)
     that explains the initiative and describes each of its parts (in Spanish). This book
     draws on those guidelines and applies them at a practical level for local
