@@ -6,8 +6,6 @@ project:
   preview:
     port: 4300
     browser: false
-  resources:
-    - images/
 
 book:
   author: "Federico Javier Gazaba"
