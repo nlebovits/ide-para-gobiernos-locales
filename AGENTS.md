@@ -12,9 +12,10 @@ original; every other language is a translation of it.
   figure and table IDs, image paths, cross-references, citation keys, and
   link URLs identical across languages. `python3 scripts/check-structure.py`
   enforces this.
-- English translation follows `translation/style-guide-en.md` and uses the
-  terms in `translation/glossary-es-en.md`. Add new terms to the glossary
-  instead of choosing a rendering in one chapter only.
+- Each translation follows `translation/style-guide-<lang>.md` and uses
+  the terms in `translation/glossary-es-<lang>.md` (English: `en`,
+  Brazilian Portuguese: `pt`). Translate from the Spanish. Add new terms
+  to the glossary instead of choosing a rendering in one chapter only.
 - Figures whose images contain Spanish text get a
   `::: {.figure-lang-note}` block in non-Spanish editions. The list is in
   `translation/figures-with-spanish-text.md`.
