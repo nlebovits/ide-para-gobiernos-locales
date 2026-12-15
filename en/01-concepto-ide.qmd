@@ -8,10 +8,10 @@ municipality’s spatial data infrastructure” or just “I work with digital m
 only tells part of the story, but it gives people a first glimpse of the day-to-day work
 with spatial data. How do you explain an SDI to someone who’s never seen one? What if
 they’ve never seen a spatial data portal or a web map, or worked with local spatial data
-in a geographic information system (GIS) like QGIS[^1]?
+in a geographic information system (GIS) like QGIS[^c1-1]?
 
-Argentina’s Spatial Data Infrastructure (IDERA[^2]) gives this formal definition of an
-SDI.
+Argentina’s Spatial Data Infrastructure (IDERA[^c1-2]) gives this formal definition of
+an SDI.
 
 *“A coordinated set of technologies, policies, institutional agreements, resources, and
 standardized work procedures whose main goal is to ensure that different institutions
@@ -50,13 +50,13 @@ clear about how the work will be organized. The technical recommendation is to a
 established international or national regulations and standards up front and avoid
 improvising as you go. Plan how information will flow, standardize the data layers, and
 decide how to structure the metadata. At this stage, it’s crucial to choose a management
-and governance model for the municipal SDI[^3].
+and governance model for the municipal SDI[^c1-3].
 
 **Goal.** The goal sets the direction of the SDI. The institution needs to state its
 *mission, vision, and objectives* clearly, generally in line with established SDI rules
-and regulations[^4]. You can adapt the goal to fit the circumstances that led the local
-administration to start the SDI. Two questions matter here. Why does the municipality
-need an SDI? What does it need it for?
+and regulations[^c1-4]. You can adapt the goal to fit the circumstances that led the
+local administration to start the SDI. Two questions matter here. Why does the
+municipality need an SDI? What does it need it for?
 
 **Accessible.** The very purpose of an SDI is to give the people and institutions
 involved access to geospatial information according to their roles and permissions. Data
@@ -189,13 +189,13 @@ administration.
 Political scientists and public administration scholars have written extensively about
 this behavior.
 
-- Bureaucratic secrecy (*Dienstwissen*). Max Weber[^5] warned that bureaucracies have an
-  inherent tendency to protect their authority through professional or bureaucratic
+- Bureaucratic secrecy (*Dienstwissen*). Max Weber[^c1-5] warned that bureaucracies have
+  an inherent tendency to protect their authority through professional or bureaucratic
   secrecy. Keeping technical knowledge to themselves lets them evade outside scrutiny.
 
-- “Information feudalism.” Scholars of public policy and the ownership of knowledge[^6]
-  coined this term for the tendency of certain actors or agencies to hoard data as if it
-  were their private domain.
+- “Information feudalism.” Scholars of public policy and the ownership of
+  knowledge[^c1-6] coined this term for the tendency of certain actors or agencies to
+  hoard data as if it were their private domain.
 
 How does data gatekeeping play out? It gets in the way of residents and of officials
 trying to get things done inside their own institutions.
@@ -243,16 +243,16 @@ mask institutional inertia, fear of revealing how out of date the department’s
 are, or a desire to keep a monopoly on the data within the municipal administration.
 
 Withholding data causes serious problems in day-to-day operations. Say Water and Sewer
-Services[^7] needs to dig at a street corner to repair or extend a water line. The team
-has to go through a formal process on paper or make inquiries in person just to find out
-where the underground cables run. Where regulations restrict access, the SDI can limit
-what the general public sees. The municipality’s technical teams must still have full
-access to the data in a form they can use across systems. Once the power network layer
-is available in a GIS, Water and Sewer Services can see any underground utility
-conflicts right away from the office and plan “work that avoids existing utilities.”
-That prevents accidental damage, cost overruns, and unnecessary delays. The municipality
-can also release the nonsensitive portion through a web map viewer where the public can
-access it online.
+Services[^c1-7] needs to dig at a street corner to repair or extend a water line. The
+team has to go through a formal process on paper or make inquiries in person just to
+find out where the underground cables run. Where regulations restrict access, the SDI
+can limit what the general public sees. The municipality’s technical teams must still
+have full access to the data in a form they can use across systems. Once the power
+network layer is available in a GIS, Water and Sewer Services can see any underground
+utility conflicts right away from the office and plan “work that avoids existing
+utilities.” That prevents accidental damage, cost overruns, and unnecessary delays. The
+municipality can also release the nonsensitive portion through a web map viewer where
+the public can access it online.
 
 ![Cartoon of the water line example. An official tries to repair a leak “blind,” with buried power lines running through the site. Source: Created by the author with generative AI assistance (Google and OpenAI).](/images/fig-1-5.png){#fig-1-5}
 
@@ -296,26 +296,26 @@ next chapter, we’ll look at different ways to set up an SDI, from *top-down* a
 framework will help you decide what organizational structure makes the most sense at
 each stage of municipal management.
 
-[^1]: See [QGIS](https://www.qgis.org). This book discusses GIS in section
+[^c1-1]: See [QGIS](https://www.qgis.org). This book discusses GIS in section
     [-@sec-sig-escritorio].
 
-[^2]: See
+[^c1-2]: See
     [IDERA](https://www.idera.gob.ar/index.php/implementacion-de-una-ide/introduccion-a-las-ide).
 
-[^3]: See [Governance model](02-gobernanza.qmd).
+[^c1-3]: See [Governance model](02-gobernanza.qmd).
 
-[^4]: In particular, this means following the approach taken by SDIs at higher levels in
-    the hierarchy, such as provincial, national, and regional SDIs.
+[^c1-4]: In particular, this means following the approach taken by SDIs at higher levels
+    in the hierarchy, such as provincial, national, and regional SDIs.
 
-[^5]: Max Weber (1922) defines “official secrecy” (Dienstwissen) as the mechanism by
+[^c1-5]: Max Weber (1922) defines “official secrecy” (Dienstwissen) as the mechanism by
     which a bureaucracy monopolizes technical knowledge to evade outside scrutiny and
     preserve its authority. See Weber, M. (1944), Economía y sociedad, Fondo de Cultura
     Económica, ch. IX, § 2.
 
-[^6]: Peter Drahos and John Braithwaite (2002) developed the concept of “information
+[^c1-6]: Peter Drahos and John Braithwaite (2002) developed the concept of “information
     feudalism” to explain how certain actors restrict public and democratic access to
     information by appropriating, hoarding, and fragmenting knowledge. See Drahos, P.
     and Braithwaite, J. (2002), Information Feudalism, Earthscan, ch. 1.
 
-[^7]: The department may also be called Water and Sewer Works or Water and Sewer
+[^c1-7]: The department may also be called Water and Sewer Works or Water and Sewer
     Networks. It runs the municipal water and sewer networks.

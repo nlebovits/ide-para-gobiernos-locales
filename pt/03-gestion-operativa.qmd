@@ -47,7 +47,7 @@ sustenta, a infraestrutura se degrada. Podemos, então, pensar em papéis com
 responsabilidades distintas:
 
 1. Coordenador/administrador da IDE: responsável por zelar pelos padrões, administrar a
-   plataforma da IDE[^1] e articular o trabalho entre secretarias.
+   plataforma da IDE[^c3-1] e articular o trabalho entre secretarias.
 
 2. Nós editores: técnicos de cada secretaria encarregados de inserir e atualizar seus
    próprios dados diretamente na origem.
@@ -83,10 +83,10 @@ ativamente de redes de troca de conhecimento entre pares, tanto formais quanto
 informais.
 
 No plano institucional, é estratégico aderir às entidades que promovem a articulação nas
-províncias e no âmbito nacional[^2]. Participar dos grupos de trabalho técnicos dessas
-organizações dá acesso aos padrões vigentes e permite comparar a própria gestão com
-soluções que outros municípios já testaram. A participação regular em encontros de IDE
-tem duas funções. No início, serve para capacitar a equipe e levar conhecimento
+províncias e no âmbito nacional[^c3-2]. Participar dos grupos de trabalho técnicos
+dessas organizações dá acesso aos padrões vigentes e permite comparar a própria gestão
+com soluções que outros municípios já testaram. A participação regular em encontros de
+IDE tem duas funções. No início, serve para capacitar a equipe e levar conhecimento
 diretamente ao governo local, para o qual tudo, ou quase tudo, é aprendizado. Conforme a
 IDE local se consolida, esses encontros viram um espaço para divulgar os avanços do
 próprio município e formar outros participantes que começam a implantar suas IDEs
@@ -97,7 +97,7 @@ coletivos do [Geoinquietos](https://geoinquietos.org/) e os fóruns de software
 geoespacial livre e de código aberto (FOSS), são um meio muito ágil de resolver
 problemas técnicos do dia a dia consultando colegas da área. Soma-se a isso o
 ecossistema de mapeamento colaborativo que as comunidades de voluntários impulsionam.
-Seu principal representante é o projeto OpenStreetMap (OSM)[^3], uma fonte viva de
+Seu principal representante é o projeto OpenStreetMap (OSM)[^c3-3], uma fonte viva de
 informação espacial que também oferece apoio metodológico à gestão local.
 
 ## Como identificar e classificar os dados sobre o território
@@ -171,13 +171,13 @@ resultados imediatos.
 
 O método exige avançar por etapas, com prioridades bem definidas. Os dados de
 Planejamento Urbano e do Cadastro formam a camada de base indispensável. São eles que
-compõem os dados básicos e fundamentais (DByF)[^4]. A malha cadastral e a malha viária
-funcionam como o “esqueleto geográfico” do município. Sem essa base geométrica sólida e
-atualizada, é impossível vincular com precisão as camadas de saúde, desenvolvimento
-social, finanças municipais ou serviços públicos. A regra de gestão é taxativa.
-Primeiro, é preciso consolidar o núcleo de dados cadastrais e urbanos. É sobre essa base
-que se integram aos poucos as demais categorias, de acordo com a capacidade real de cada
-área de responder pela custódia dos dados.
+compõem os dados básicos e fundamentais (DByF)[^c3-4]. A malha cadastral e a malha
+viária funcionam como o “esqueleto geográfico” do município. Sem essa base geométrica
+sólida e atualizada, é impossível vincular com precisão as camadas de saúde,
+desenvolvimento social, finanças municipais ou serviços públicos. A regra de gestão é
+taxativa. Primeiro, é preciso consolidar o núcleo de dados cadastrais e urbanos. É sobre
+essa base que se integram aos poucos as demais categorias, de acordo com a capacidade
+real de cada área de responder pela custódia dos dados.
 
 As demandas mais urgentes do município devem orientar o inventário inicial das
 informações com dimensão espacial. Os eixos temáticos tradicionais, como planejamento e
@@ -194,7 +194,7 @@ O texto desta figura está em espanhol.
 Na prática, o primeiro passo é consolidar os dados cadastrais e viários que darão
 suporte às demais camadas. Nesse percurso, o município não deve reinventar a roda nem
 supor que parte do zero. Aproveitar dados que já existem, como a cartografia
-colaborativa do OpenStreetMap[^5] ou os registros vetoriais provinciais e nacionais,
+colaborativa do OpenStreetMap[^c3-5] ou os registros vetoriais provinciais e nacionais,
 acelera o projeto. Assim, o município pode montar de imediato uma base funcional à qual
 incorporará aos poucos suas próprias informações.
 
@@ -230,8 +230,8 @@ reinventar a roda. O município deve tomar como referência catálogos consolida
 [catálogo de objetos geográficos da Infraestrutura de Dados Espaciais da República
 Argentina (IDERA)](https://www.idera.gob.ar/index.php/recursos/catalogo-de-og-y-dbyf) ou
 o da IDE da sua província, e adaptá-los à realidade local se não atenderem às
-necessidades do território[^6]. A tabela a seguir ilustra como essa mesma hierarquia de
-classificação organiza objetos com diferentes tipos de geometria.
+necessidades do território[^c3-6]. A tabela a seguir ilustra como essa mesma hierarquia
+de classificação organiza objetos com diferentes tipos de geometria.
 
   | Nome do objeto                            | Código IDERA | Classe                   | Subclasse            | Geometria | Definição resumida                                                                                                                                                                          |
   | ---                                       | ---          | ---                      | ---                  | ---       | ---                                                                                                                                                                                         |
@@ -327,22 +327,22 @@ garante que a informação sobre o território mantenha sua precisão técnica e
 jurídico ao longo do tempo. Se forem detectados problemas desse tipo, os dados devem
 voltar ao produtor para que ele os revise e processe.
 
-[^1]: Aqui a administração da plataforma compreende o suporte técnico ao frontend e ao
-    backend e, de modo geral, as tarefas de administrador de sistemas.
+[^c3-1]: Aqui a administração da plataforma compreende o suporte técnico ao frontend e
+    ao backend e, de modo geral, as tarefas de administrador de sistemas.
 
-[^2]: Na Argentina, dois exemplos são a Infraestrutura de Dados Espaciais da Província
-    de Buenos Aires (IDEBA) e, no âmbito federal, a IDERA.
+[^c3-2]: Na Argentina, dois exemplos são a Infraestrutura de Dados Espaciais da
+    Província de Buenos Aires (IDEBA) e, no âmbito federal, a IDERA.
 
-[^3]: Veja [OpenStreetMap](https://www.openstreetmap.org), projeto ao qual este livro
+[^c3-3]: Veja [OpenStreetMap](https://www.openstreetmap.org), projeto ao qual este livro
     dedica uma seção ([-@sec-osm]).
 
-[^4]: Veja [DByF da
+[^c3-4]: Veja [DByF da
     IDERA](https://www.idera.gob.ar/images/stories/downloads/catalogo/Descripci%C3%B3n_DByF_IDERA_V2.1.pdf).
 
-[^5]: Na seção “[OpenStreetMap como banco de dados para uma
+[^c3-5]: Na seção “[OpenStreetMap como banco de dados para uma
     IDE](04-tecnologia.qmd#sec-osm)”, vamos detalhar como usar essa fonte de dados
     abertos como insumo e como contribuir para esse projeto de mapa colaborativo.
 
-[^6]: Na Argentina, a IDERA trabalha na atualização do catálogo para que ele contemple
-    os objetos territoriais de âmbito municipal. Na data de publicação deste livro,
-    porém, o catálogo ampliado ainda não havia sido publicado.
+[^c3-6]: Na Argentina, a IDERA trabalha na atualização do catálogo para que ele
+    contemple os objetos territoriais de âmbito municipal. Na data de publicação deste
+    livro, porém, o catálogo ampliado ainda não havia sido publicado.

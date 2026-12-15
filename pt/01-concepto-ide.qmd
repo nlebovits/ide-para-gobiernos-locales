@@ -9,9 +9,9 @@ digitais”. A resposta é incompleta, mas já dá uma ideia do trabalho que faz
 dia com o território. É difícil explicar o que é uma IDE a quem nunca viu uma. Como
 apresentar esse conceito a quem não conhece um portal de dados espaciais, um mapa web ou
 o trabalho com dados sobre o território em um sistema de informações geográficas (SIG)
-como o QGIS[^1]?
+como o QGIS[^c1-1]?
 
-A Infraestrutura de Dados Espaciais da República Argentina (IDERA)[^2] apresenta a
+A Infraestrutura de Dados Espaciais da República Argentina (IDERA)[^c1-2] apresenta a
 seguinte definição formal de IDE.
 
 *“Um conjunto articulado de tecnologias, políticas, acordos institucionais, recursos e
@@ -54,11 +54,11 @@ indispensável se organizar antes. Para evitar improvisos, a recomendação téc
 adotar normas e padrões nacionais ou internacionais já consolidados. Isso implica
 planejar a organização dos fluxos de informação, padronizar as camadas de dados e
 estruturar os metadados. Nessa etapa, é fundamental definir que modelo de gestão e
-governança a IDE municipal vai adotar[^3].
+governança a IDE municipal vai adotar[^c1-3].
 
 **Meta.** É o rumo estratégico da infraestrutura. A instituição deve formular com
 clareza sua *missão, visão e objetivos*, em geral seguindo as regras e a regulamentação
-das IDEs já consolidadas[^4]. Essa meta pode ser ajustada conforme o que motivou a
+das IDEs já consolidadas[^c1-4]. Essa meta pode ser ajustada conforme o que motivou a
 iniciativa na gestão local. Duas perguntas essenciais orientam esse ajuste. Por que o
 município precisa de uma IDE? Para que precisa dela?
 
@@ -199,14 +199,14 @@ serviço da gestão pública.
 Esse comportamento já é tema de ampla discussão teórica na ciência política e na
 administração pública.
 
-- O segredo burocrático (*Dienstwissen*). Max Weber[^5] já alertava que é próprio das
+- O segredo burocrático (*Dienstwissen*). Max Weber[^c1-5] já alertava que é próprio das
   burocracias tentar preservar sua autoridade por meio do segredo profissional ou
   burocrático. Para escapar ao controle externo, elas fazem do conhecimento técnico que
   só elas detêm uma barreira opaca.
 
 - O “feudalismo da informação”. O termo surgiu na literatura sobre políticas públicas e
-  propriedade do conhecimento[^6] para descrever a tendência de certos atores ou órgãos
-  a guardar os dados para si como se fossem feudos privados.
+  propriedade do conhecimento[^c1-6] para descrever a tendência de certos atores ou
+  órgãos a guardar os dados para si como se fossem feudos privados.
 
 Na prática, tanto os integrantes da administração que tomam a iniciativa dentro das
 próprias instituições quanto a população em geral sofrem com comportamentos como estes.
@@ -258,7 +258,7 @@ institucional, o receio de expor que os próprios registros estão desatualizado
 vontade de manter o monopólio dos dados perante o restante da prefeitura.
 
 Essa retenção atrapalha seriamente o trabalho. Se, por exemplo, o setor de Serviços de
-Saneamento[^7] precisar escavar uma esquina para reparar ou ampliar uma rede de água,
+Saneamento[^c1-7] precisar escavar uma esquina para reparar ou ampliar uma rede de água,
 terá de abrir um processo burocrático em papel ou fazer consultas presenciais para
 descobrir por onde passam os cabos subterrâneos. Na lógica de uma IDE, se houver
 restrições previstas nas normas, o acesso amplo do público a esse dado é dispensável.
@@ -313,27 +313,27 @@ diferentes caminhos para a implantação, das abordagens *top-down* e *bottom-up
 escolha entre modelos centralizados e descentralizados. A análise dá critérios para
 definir a estrutura organizacional mais adequada a cada etapa da gestão municipal.
 
-[^1]: Veja [QGIS](https://www.qgis.org). O livro trata de SIG na seção
+[^c1-1]: Veja [QGIS](https://www.qgis.org). O livro trata de SIG na seção
     [-@sec-sig-escritorio].
 
-[^2]: Veja
+[^c1-2]: Veja
     [IDERA](https://www.idera.gob.ar/index.php/implementacion-de-una-ide/introduccion-a-las-ide).
 
-[^3]: Veja [Modelo de governança](02-gobernanza.qmd).
+[^c1-3]: Veja [Modelo de governança](02-gobernanza.qmd).
 
-[^4]: Sobretudo na mesma linha de atuação das IDEs de níveis hierárquicos superiores,
+[^c1-4]: Sobretudo na mesma linha de atuação das IDEs de níveis hierárquicos superiores,
     como as provinciais, nacionais e regionais, entre outras.
 
-[^5]: Max Weber (1922) define o “segredo do serviço” (Dienstwissen) como o mecanismo
+[^c1-5]: Max Weber (1922) define o “segredo do serviço” (Dienstwissen) como o mecanismo
     pelo qual a burocracia transforma o saber técnico em um monopólio fechado para
     escapar do controle externo e preservar sua posição de autoridade. Veja Weber, M.
     (1944), Economía y sociedad, Fondo de Cultura Económica, cap. IX, § 2.
 
-[^6]: Peter Drahos e John Braithwaite (2002) desenvolveram o conceito de “feudalismo da
-    informação” (information feudalism) para explicar como a apropriação, a concentração
-    e a fragmentação do conhecimento por certos atores restringem o acesso público e
-    democrático à informação. Veja Drahos, P. e Braithwaite, J. (2002), Information
-    Feudalism, Earthscan, cap. 1.
+[^c1-6]: Peter Drahos e John Braithwaite (2002) desenvolveram o conceito de “feudalismo
+    da informação” (information feudalism) para explicar como a apropriação, a
+    concentração e a fragmentação do conhecimento por certos atores restringem o acesso
+    público e democrático à informação. Veja Drahos, P. e Braithwaite, J. (2002),
+    Information Feudalism, Earthscan, cap. 1.
 
-[^7]: O setor também é chamado de Obras de Saneamento ou Redes de Saneamento. É
+[^c1-7]: O setor também é chamado de Obras de Saneamento ou Redes de Saneamento. É
     responsável por administrar os serviços das redes de água encanada e de esgoto.

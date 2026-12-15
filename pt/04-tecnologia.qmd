@@ -17,9 +17,9 @@ utilidade para a operação.
 Este capítulo é um guia prático de implantação que orienta a escolha e a integração do
 conjunto de tecnologias (stack tecnológico). Vamos examinar o valor do software livre e
 de código aberto (FOSS) para garantir a soberania tecnológica municipal, a adoção
-obrigatória dos padrões de interoperabilidade do Open Geospatial Consortium (OGC)[^1], o
-dimensionamento realista da infraestrutura de servidores e o roteiro para colocar o
-geoportal em operação aos poucos.
+obrigatória dos padrões de interoperabilidade do Open Geospatial Consortium
+(OGC)[^c4-1], o dimensionamento realista da infraestrutura de servidores e o roteiro
+para colocar o geoportal em operação aos poucos.
 
 ## Como gerenciar a informação geoespacial
 
@@ -31,12 +31,12 @@ informações geográficas (SIG).
 
 ### SIGs de desktop {#sec-sig-escritorio}
 
-Para o trabalho técnico no desktop, o QGIS[^2] se consolidou como a opção insubstituível
-na gestão pública local. A recomendação se deve a razões estratégicas de soberania e
-independência tecnológica. Uma preferência de mercado, por si só, não explica essa
-escolha. A ausência de barreiras orçamentárias[^3] elimina os custos recorrentes de
-licenças comerciais e evita que as unidades administrativas usem software sem
-autorização, uma prática arriscada e ilegal.
+Para o trabalho técnico no desktop, o QGIS[^c4-2] se consolidou como a opção
+insubstituível na gestão pública local. A recomendação se deve a razões estratégicas de
+soberania e independência tecnológica. Uma preferência de mercado, por si só, não
+explica essa escolha. A ausência de barreiras orçamentárias[^c4-3] elimina os custos
+recorrentes de licenças comerciais e evita que as unidades administrativas usem software
+sem autorização, uma prática arriscada e ilegal.
 
 Por ser aberto e desenvolvido pela comunidade, o QGIS tem suporte nativo aos padrões do
 OGC. Isso garante que o programa possa ler e editar diretamente bancos de dados
@@ -46,7 +46,7 @@ catálogo de complementos (plugins) em constante desenvolvimento. Eles resolvem 
 concretos de todo tipo, da estruturação dos dados cadastrais ao download de cartografia
 colaborativa.
 
-O “código aberto”[^4] é outro pilar do QGIS. Desde o início, uma grande comunidade de
+O “código aberto”[^c4-4] é outro pilar do QGIS. Desde o início, uma grande comunidade de
 programadores e profissionais de informática do mundo todo desenvolve o programa nesse
 modelo. Isso dá agilidade ao desenvolvimento, mantém o programa atualizado e permite
 lançar versões estáveis regularmente. Outro grande acerto foi adotar Python, linguagem
@@ -58,11 +58,11 @@ muito usada no mundo “geo” para desenvolver ferramentas de análise espacial
 O texto desta figura está em espanhol.
 :::
 
-Há alternativas livres que também funcionam bem, como o gvSIG[^5], com características
-semelhantes às do QGIS. O GeoLibre[^6] chegou há pouco ao cenário mundial dos SIGs e vem
-ganhando novas versões em ritmo acelerado. Do mesmo desenvolvedor, o RustGIS[^7] promete
-ser uma ótima ferramenta geoespacial, moderna e com forte integração com assistentes de
-inteligência artificial (IA).
+Há alternativas livres que também funcionam bem, como o gvSIG[^c4-5], com
+características semelhantes às do QGIS. O GeoLibre[^c4-6] chegou há pouco ao cenário
+mundial dos SIGs e vem ganhando novas versões em ritmo acelerado. Do mesmo
+desenvolvedor, o RustGIS[^c4-7] promete ser uma ótima ferramenta geoespacial, moderna e
+com forte integração com assistentes de inteligência artificial (IA).
 
 ::: {#fig-4-2 layout-ncol=3}
 ![](/images/fig-4-2a.png)
@@ -108,7 +108,7 @@ Nas áreas responsáveis por obras particulares, onde se conferem e aprovam plan
 edificações, a ferramenta mais usada costuma ser o desenho assistido por computador
 (CAD), com programas como o AutoCAD ou o recém-lançado [Open CAD
 Studio](https://www.opencadstudio.com/es-ES/). Isso ocorre porque as plantas digitais
-geralmente são entregues em formatos vetoriais editáveis, como DWG ou DXF[^8]. O CAD
+geralmente são entregues em formatos vetoriais editáveis, como DWG ou DXF[^c4-8]. O CAD
 pode ajudar a digitalizar algumas camadas que exigem extrema precisão, mas não é um SIG
 e tampouco pode servir de banco de dados para uma IDE.
 
@@ -196,7 +196,7 @@ de fato da cartografia digital e ainda é usado em alguns setores de SIG. Seu us
 gestão pública moderna, porém, é uma prática obsoleta que traz problemas técnicos
 sérios. Entre os principais estão a fragmentação dos dados em vários arquivos avulsos, o
 limite arbitrário de dez caracteres nos nomes dos atributos e a frequente corrupção de
-caracteres especiais em idiomas locais[^9], como acentos e letras ñ.
+caracteres especiais em idiomas locais[^c4-9], como acentos e letras ñ.
 
 Para superar essas limitações, recomenda-se que a administração municipal adote o padrão
 aberto GeoPackage. O formato é, claro, 100% compatível com o QGIS, usa um contêiner
@@ -250,7 +250,7 @@ informação.
 
 Um ponto decisivo que se costuma subestimar na gestão local é a adoção explícita de um
 único “sistema de referência de coordenadas (SRC)”, conforme as normas estabelecidas
-pelos órgãos geográficos do país. Um referencial geodésico[^10] é a representação do
+pelos órgãos geográficos do país. Um referencial geodésico[^c4-10] é a representação do
 modelo matemático que define a posição exata dos objetos na superfície terrestre. Para
 fins práticos, sem entrar em detalhes técnicos, digamos que o setor de Cadastro de um
 município desenhe as parcelas em uma projeção plana local, enquanto a área de Meio
@@ -262,7 +262,7 @@ fazem parte do seu trabalho de campo.
 
 Uma estratégia de armazenamento só é válida se os dados estiverem no sistema oficial de
 coordenadas da jurisdição. Na Argentina, é obrigatório adotar o referencial geodésico
-POSGAR 2007[^11] para evitar a proliferação de camadas salvas em coordenadas locais
+POSGAR 2007[^c4-11] para evitar a proliferação de camadas salvas em coordenadas locais
 arbitrárias ou em projeções globais que distorcem as medições locais. Os governos locais
 não precisam inventar nada mirabolante. As instituições nacionais de geodésia já definem
 esses referenciais, e basta conhecer as normas aplicáveis.
@@ -280,7 +280,7 @@ documentam quem, o quê, quando, onde, como e por quê.
 “Os metadados espaciais podem ser definidos como um conjunto estruturado de informações
 que descreve e documenta as características, a origem, a qualidade, a condição e a
 localização dos dados geográficos ou dos serviços de um sistema de informações
-geográficas.”[^12]
+geográficas.”[^c4-12]
 
 A importância de conhecer os metadados fica clara quando a secretaria de Obras Públicas
 recebe um arquivo digital com o traçado da rede de água. Sem metadados, é impossível
@@ -294,7 +294,7 @@ quando se tenta reproduzir as exigências dos órgãos nacionais sem avaliar a c
 real da equipe local. Para um município que implanta sua infraestrutura com uma suíte
 como o GeoNode, as ferramentas nativas da plataforma dão conta, com folga, da edição, da
 catalogação e da busca. Um exemplo de gerenciador de metadados independente e complexo é
-o GeoNetwork[^13].
+o GeoNetwork[^c4-13].
 
 Na fase inicial de uma IDE local, se lançar à instalação e à manutenção de um sistema
 desses é complicar o trabalho sem necessidade. Integrar esse tipo de software
@@ -416,8 +416,8 @@ da camada. Registrar no catálogo de metadados se a camada é de “Acesso públ
 interno municipal” ou “Confidencial/restrito” garante que qualquer usuário do sistema
 saiba de imediato quais são os limites legais para consultar, redistribuir e manter sob
 custódia as informações sobre o território. É fundamental que o setor de coordenação da
-IDE peça à área responsável, por via formal[^14], autorização para publicar ou retirar
-do ar uma camada de dados que pertence a essa área.
+IDE peça à área responsável, por via formal[^c4-14], autorização para publicar ou
+retirar do ar uma camada de dados que pertence a essa área.
 
 ### Licenças consolidadas
 
@@ -436,14 +436,14 @@ O texto desta figura está em espanhol.
 As licenças [Creative Commons](https://creativecommons.org/) surgiram voltadas para a
 propriedade intelectual e os conteúdos criativos, mas se tornaram o padrão mundial da
 gestão pública. A opção mais aberta é a *CC0* (domínio público), que libera a informação
-de toda restrição legal à modificação e à redistribuição. Para os governos locais[^15],
-porém, a recomendação mais comum é adotar a licença Creative Commons Atribuição 4.0
-Internacional (*CC BY 4.0*). Ela dá liberdade total para compartilhar, adaptar e
-explorar os dados, inclusive para fins comerciais. A única condição, razoável do ponto
-de vista institucional, é dar crédito explícito à fonte municipal e indicar se houve
-alterações. Se o município quiser garantir que os produtos derivados mantenham o mesmo
-grau de abertura, a variante *CC BY-SA* (CompartilhaIgual) exige que qualquer produto
-feito a partir da camada original seja publicado sob uma licença idêntica.
+de toda restrição legal à modificação e à redistribuição. Para os governos
+locais[^c4-15], porém, a recomendação mais comum é adotar a licença Creative Commons
+Atribuição 4.0 Internacional (*CC BY 4.0*). Ela dá liberdade total para compartilhar,
+adaptar e explorar os dados, inclusive para fins comerciais. A única condição, razoável
+do ponto de vista institucional, é dar crédito explícito à fonte municipal e indicar se
+houve alterações. Se o município quiser garantir que os produtos derivados mantenham o
+mesmo grau de abertura, a variante *CC BY-SA* (CompartilhaIgual) exige que qualquer
+produto feito a partir da camada original seja publicado sob uma licença idêntica.
 
 **Open Data Commons**
 
@@ -451,7 +451,8 @@ As licenças [Open Data Commons](https://opendatacommons.org/) foram criadas
 especificamente para proteger a estrutura dos bancos de dados. Entre elas, destacam-se a
 Dedicação e Licença de Domínio Público (PDDL), equivalente ao domínio público, a
 *ODC-BY* (Atribuição) e a Open Database License (*ODbL*). A última é especialmente
-relevante por ser a licença que rege o projeto OpenStreetMap (OSM,\ [-@sec-osm]).[^16]
+relevante por ser a licença que rege o projeto OpenStreetMap
+(OSM,\ [-@sec-osm]).[^c4-16]
 
 **Licença sob medida**
 
@@ -483,10 +484,10 @@ termos legais pode usá-la.
 
 Para consolidar uma IDE municipal, é preciso montar a infraestrutura de servidores que
 permitirá publicar e usar as informações sobre o território pela rede. Nessa etapa, o
-stack tecnológico[^17] deve garantir que os dados guardados nos repositórios centrais se
-transformem em serviços web dinâmicos, acessíveis tanto à administração municipal quanto
-à população. Para que as informações circulem com fluidez, recomenda-se organizar a
-infraestrutura de acordo com os padrões internacionais definidos pelo
+stack tecnológico[^c4-17] deve garantir que os dados guardados nos repositórios centrais
+se transformem em serviços web dinâmicos, acessíveis tanto à administração municipal
+quanto à população. Para que as informações circulem com fluidez, recomenda-se organizar
+a infraestrutura de acordo com os padrões internacionais definidos pelo
 [OGC](https://www.ogc.org/). Adotar os padrões do OGC é um dos pilares da geomática
 moderna, pois eles evitam o isolamento tecnológico e impedem que o município fique refém
 de um fornecedor de tecnologia específico.
@@ -606,8 +607,8 @@ designar os servidores municipais que serão os custodiantes desses conhecimento
 Mais recentemente, vem surgindo uma arquitetura baseada em dados geoespaciais nativos da
 nuvem (Cloud-Native Geospatial). Ela usa arquivos em formatos otimizados como
 [GeoParquet](https://geoparquet.org/) ou PMTiles, mantidos em armazenamento estático de
-baixo custo[^18]. É uma alternativa prática para municípios sem orçamento para a IDE e
-com pouca ou nenhuma capacidade técnica. Ela dispensa servidores ativos de bancos de
+baixo custo[^c4-18]. É uma alternativa prática para municípios sem orçamento para a IDE
+e com pouca ou nenhuma capacidade técnica. Ela dispensa servidores ativos de bancos de
 dados ou de mapas, o que reduz ao mínimo os custos operacionais, e oferece uma
 velocidade de leitura surpreendente em clientes como o QGIS ou em visualizadores web,
 sobretudo quando os dados a publicar são relativamente estáticos.
@@ -736,7 +737,7 @@ temáticas produzidas pela administração municipal. Vale lembrar que o projeto
 os dados espaciais com regras e formatos próprios, tanto para catalogar as etiquetas
 quanto para definir como os objetos vetoriais se relacionam. Por isso, só é possível
 seguir os padrões do OGC se houver uma camada de compatibilidade concebida com cuidado
-para esse fim[^19].
+para esse fim[^c4-19].
 
 ## Tecnologias de coleta de dados
 
@@ -759,8 +760,8 @@ O ecossistema de software livre oferece várias ferramentas para que fiscais e s
 municipais usem celulares e tablets na coleta semiautomática de dados georreferenciados.
 Entre elas estão plataformas centradas em formulários alfanuméricos, como [Open Data
 Kit](https://opendatakit.org/) (ODK) e [KoboToolbox](https://www.kobotoolbox.org/). São
-ideais para trabalhos em que predomina o preenchimento de campos condicionais[^20], como
-censos socioeconômicos, pesquisas domiciliares ou levantamentos de equipamentos.
+ideais para trabalhos em que predomina o preenchimento de campos condicionais[^c4-20],
+como censos socioeconômicos, pesquisas domiciliares ou levantamentos de equipamentos.
 
 ::: {#fig-4-21 layout-ncol=2}
 ![](/images/fig-4-21a.png)
@@ -774,7 +775,7 @@ ODK. Fonte: capturas de tela dos dois sites.
 
 Já os aplicativos voltados especificamente para dados geográficos, como
 [QField](https://qfield.org/) e [Mergin Maps](https://es.merginmaps.com/), permitem
-levar diretamente para o campo as camadas vetoriais criadas no QGIS[^21]. Assim, é
+levar diretamente para o campo as camadas vetoriais criadas no QGIS[^c4-21]. Assim, é
 possível editar geometrias, ajustar vértices de parcelas e atualizar atributos sem
 perder a estrutura do projeto original.
 
@@ -820,72 +821,72 @@ fechados em si mesmos. A estratégia prudente, portanto, é adotar as soluções
 o ecossistema geoespacial livre aperfeiçoa e testa há anos. Assim se garante a
 compatibilidade nativa com os padrões da infraestrutura municipal.
 
-[^1]: Veja [OGC](https://es.wikipedia.org/wiki/Open_Geospatial_Consortium).
+[^c4-1]: Veja [OGC](https://es.wikipedia.org/wiki/Open_Geospatial_Consortium).
 
-[^2]: Veja [QGIS](https://qgis.org/). No site
+[^c4-2]: Veja [QGIS](https://qgis.org/). No site
     [archive](https://archive.org/details/introduccion-qgis) há uma cópia de um livro
     meu de introdução aos SIGs com QGIS.
 
-[^3]: O QGIS é gratuito para qualquer pessoa, organização governamental ou empresa.
+[^c4-3]: O QGIS é gratuito para qualquer pessoa, organização governamental ou empresa.
 
-[^4]: A licença é GNU GPL v2. Veja [licença](https://qgis.org/license/).
+[^c4-4]: A licença é GNU GPL v2. Veja [licença](https://qgis.org/license/).
 
-[^5]: Veja [gvSIG](https://www.gvsig-services.com/productos/gvsig-desktop).
+[^c4-5]: Veja [gvSIG](https://www.gvsig-services.com/productos/gvsig-desktop).
 
-[^6]: Um SIG que roda nativamente em navegadores web. Veja
+[^c4-6]: Um SIG que roda nativamente em navegadores web. Veja
     [GeoLibre](https://geolibre.app/).
 
-[^7]: Desenvolvido em Rust, parece ser um SIG robusto. Veja
+[^c4-7]: Desenvolvido em Rust, parece ser um SIG robusto. Veja
     [RustGIS](https://rustgis.app/).
 
-[^8]: Veja o artigo sobre [DWG](https://es.wikipedia.org/wiki/DWG) na Wikipédia para
+[^c4-8]: Veja o artigo sobre [DWG](https://es.wikipedia.org/wiki/DWG) na Wikipédia para
     entender melhor a definição desse formato.
 
-[^9]: O exemplo é o espanhol, mas, de modo geral, vale para qualquer idioma que não seja
-    o inglês.
+[^c4-9]: O exemplo é o espanhol, mas, de modo geral, vale para qualquer idioma que não
+    seja o inglês.
 
-[^10]: Veja [Referenciais geodésicos: o suporte invisível da precisão na
+[^c4-10]: Veja [Referenciais geodésicos: o suporte invisível da precisão na
     Argentina](https://www.ign.gob.ar/odc-14-Carbonetti).
 
-[^11]: Veja a [disposição
+[^c4-11]: Veja a [disposição
     oficial](https://www.ign.gob.ar/NuestrasActividades/Geodesia/Posgar/faq) do
     Instituto Geográfico Nacional da Argentina (IGN).
 
-[^12]: Veja [Perfil de metadados da Infraestrutura de Dados Espaciais da República
+[^c4-12]: Veja [Perfil de metadados da Infraestrutura de Dados Espaciais da República
     Argentina (IDERA)](https://www.idera.gob.ar/index.php/recursos/perfil-de-metadatos).
 
-[^13]: Veja [GeoNetwork](https://geonetwork-opensource.org/).
+[^c4-13]: Veja [GeoNetwork](https://geonetwork-opensource.org/).
 
-[^14]: Pode ser um ofício impresso com assinatura de próprio punho, um ofício digital
+[^c4-14]: Pode ser um ofício impresso com assinatura de próprio punho, um ofício digital
     com a assinatura correspondente ou um e-mail institucional.
 
-[^15]: A recomendação está de acordo com os guias oficiais de abertura de dados
+[^c4-15]: A recomendação está de acordo com os guias oficiais de abertura de dados
     públicos, pelo menos na
     [Argentina](https://www.argentina.gob.ar/paquete-de-apertura/guia-para-la-apertura-de-datos-en-gobiernos-provinciales-y-locales/que-son-los).
 
-[^16]: Ao integrar a IDE municipal ao OSM, a equipe técnica deve prestar atenção
+[^c4-16]: Ao integrar a IDE municipal ao OSM, a equipe técnica deve prestar atenção
     especial às regras de compatibilidade. Pela natureza “viral” e recíproca da ODbL, se
     o município incorporar à sua plataforma dados extraídos do OSM ou compartilhar
     camadas locais com a comunidade global, deve haver uma autorização explícita e
     coerente que evite conflitos de relicenciamento entre as duas estruturas.
 
-[^17]: Conjunto de linguagens de programação, frameworks, bibliotecas, bancos de dados,
-    servidores e ferramentas que se combinam para desenvolver e executar uma aplicação
-    ou sistema computacional.
+[^c4-17]: Conjunto de linguagens de programação, frameworks, bibliotecas, bancos de
+    dados, servidores e ferramentas que se combinam para desenvolver e executar uma
+    aplicação ou sistema computacional.
 
-[^18]: No desenvolvimento desse tipo de arquitetura, destacam-se iniciativas como o
+[^c4-18]: No desenvolvimento desse tipo de arquitetura, destacam-se iniciativas como o
     [Portolan](https://www.portolan-sdi.org/es).
 
-[^19]: Só para dar um exemplo, no OSM o nome de uma rua é armazenado como “name:Ovidio
-    Lagos” e, para um município, poderia ser “NAM=Ovidio Lagos”. Em servidores externos
-    como o [Overpass](https://overpass-api.de/api/), consulta-se esse atributo de um
-    objeto por meio de uma interface de programação de aplicações (API) própria. É bem
-    diferente da consulta a um serviço WFS de um servidor de mapas tradicional, como o
-    GeoServer, que segue os padrões do OGC.
+[^c4-19]: Só para dar um exemplo, no OSM o nome de uma rua é armazenado como
+    “name:Ovidio Lagos” e, para um município, poderia ser “NAM=Ovidio Lagos”. Em
+    servidores externos como o [Overpass](https://overpass-api.de/api/), consulta-se
+    esse atributo de um objeto por meio de uma interface de programação de aplicações
+    (API) própria. É bem diferente da consulta a um serviço WFS de um servidor de mapas
+    tradicional, como o GeoServer, que segue os padrões do OGC.
 
-[^20]: Esses aplicativos seguem o padrão OpenRosa / XForms para criar formulários. É o
-    que permite usar condições lógicas (pular perguntas), validações, restrições e
+[^c4-20]: Esses aplicativos seguem o padrão OpenRosa / XForms para criar formulários. É
+    o que permite usar condições lógicas (pular perguntas), validações, restrições e
     cálculos automáticos nos aplicativos.
 
-[^21]: Outras suítes, como o gvSIG, têm ferramentas semelhantes para coletar dados “geo”
-    em dispositivos móveis.
+[^c4-21]: Outras suítes, como o gvSIG, têm ferramentas semelhantes para coletar dados
+    “geo” em dispositivos móveis.

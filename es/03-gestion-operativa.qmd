@@ -47,7 +47,7 @@ clara de los actores que la sostienen, la infraestructura se degrada. Entonces s
 pensar en roles con responsabilidades diferenciadas:
 
 1. Coordinador/Administrador IDE: Responsable de velar por los estándares, administrar
-   la plataforma IDE[^1] y articular entre secretarías.
+   la plataforma IDE[^c3-1] y articular entre secretarías.
 
 2. Nodos editores: Técnicos en cada secretaría encargados de la carga y actualización
    directa de sus propios datos en origen.
@@ -80,7 +80,7 @@ curva de aprendizaje exige integrarse activamente en redes de conocimiento entre
 tanto en el ámbito formal como en el informal.
 
 En el plano institucional, resulta estratégico adherir a los organismos de articulación
-provincial y nacional[^2]. La integración en los grupos de trabajo técnicos de estas
+provincial y nacional[^c3-2]. La integración en los grupos de trabajo técnicos de estas
 organizaciones permite acceder a estándares vigentes y contrastar la gestión propia con
 soluciones ya probadas por otros municipios. Asimismo, la asistencia continua a jornadas
 de IDE cumple un doble propósito: en la etapa inicial funciona como un canal de
@@ -95,7 +95,7 @@ colectivos de [Geoinquietos](https://geoinquietos.org/) o los foros de software 
 abierto (FOSS) geoespacial, constituyen un recurso sumamente ágil para resolver
 problemáticas técnicas cotidianas mediante la consulta entre pares. A esto se suma el
 ecosistema de mapeo colaborativo impulsado por comunidades de voluntarios, cuyo máximo
-exponente es el proyecto OpenStreetMap (OSM)[^3], que ofrece una fuente viva de
+exponente es el proyecto OpenStreetMap (OSM)[^c3-3], que ofrece una fuente viva de
 información espacial y soporte metodológico para la gestión local.
 
 ## Identificación y taxonomía de los datos territoriales
@@ -162,10 +162,10 @@ truncos que se abandonan por falta de resultados inmediatos.
 
 La metodología impone una gradualidad priorizada: la capa matriz e indispensable la
 constituyen el Planeamiento Urbano y el Catastro, cuyos componentes forman los Datos
-Básicos y Fundamentales[^4]. El parcelario y la trama vial funcionan como el «esqueleto
-geográfico» del municipio; sin esta base geométrica sólida y actualizada, resulta
-imposible vincular con precisión las capas de salud, desarrollo social, hacienda o
-servicios públicos. La regla de gestión es taxativa: consolidar primero el núcleo
+Básicos y Fundamentales[^c3-4]. El parcelario y la trama vial funcionan como el
+«esqueleto geográfico» del municipio; sin esta base geométrica sólida y actualizada,
+resulta imposible vincular con precisión las capas de salud, desarrollo social, hacienda
+o servicios públicos. La regla de gestión es taxativa: consolidar primero el núcleo
 catastral-urbano y, sobre esa estructura, integrar progresivamente las demás categorías
 según la capacidad real de custodia de cada área.
 
@@ -182,9 +182,9 @@ La clave operativa consiste en adoptar una gradualidad estratégica que consolid
 el núcleo catastral y vial como matriz de soporte. En este camino, el municipio no debe
 reinventar la rueda ni asumir que se parte desde cero: la aceleración del proyecto pasa
 por aprovechar datos preexistentes, como la cartografía colaborativa de
-OpenStreetMap[^5] o los registros vectoriales provinciales y estatales, para construir
-de inmediato una base funcional sobre el cual volcar progresivamente la información
-propia del municipio.
+OpenStreetMap[^c3-5] o los registros vectoriales provinciales y estatales, para
+construir de inmediato una base funcional sobre el cual volcar progresivamente la
+información propia del municipio.
 
 Independientemente del modelo organizativo adoptado y de las necesidades de priorizar un
 dato por sobre otros, la realidad municipal demuestra que la madurez técnica y la
@@ -220,8 +220,8 @@ rueda: el municipio debe tomar como referencia catálogos ya consolidados, como 
 [Catálogo de Objetos Geográficos de
 IDERA](https://www.idera.gob.ar/index.php/recursos/catalogo-de-og-y-dbyf) (Argentina) o
 de la IDE provincial correspondiente al municipio, y adaptarlos a su realidad local en
-el caso de que no se ajuste a sus necesidades territoriales[^6]. Para ilustrar cómo los
-distintos tipos de geometría se ordenan bajo esta misma jerarquía normativa:
+el caso de que no se ajuste a sus necesidades territoriales[^c3-6]. Para ilustrar cómo
+los distintos tipos de geometría se ordenan bajo esta misma jerarquía normativa:
 
   | Nombre del Objeto              | Código IDERA | Clase                    | Subclase            | Geometría | Definición Resumida                                                                                           |
   | ---                            | ---          | ---                      | ---                 | ---       | ---                                                                                                           |
@@ -314,24 +314,24 @@ información territorial conserve su precisión técnica y su valor jurídico a 
 tiempo. En tal caso, si se detectan problemas de este tipo, el dato debe volver al
 productor para que revise el dato y lo procese.
 
-[^1]: Entendido como soporte técnico de frontend, backend y tareas propias de sysadmin
-    en general.
+[^c3-1]: Entendido como soporte técnico de frontend, backend y tareas propias de
+    sysadmin en general.
 
-[^2]: En Argentina, IDEBA en la provincia de Buenos Aires o IDERA a nivel federal, por
-    poner un ejemplo.
+[^c3-2]: En Argentina, IDEBA en la provincia de Buenos Aires o IDERA a nivel federal,
+    por poner un ejemplo.
 
-[^3]: Véase [OpenStreetMap](https://www.openstreetmap.org), proyecto al cual se le
+[^c3-3]: Véase [OpenStreetMap](https://www.openstreetmap.org), proyecto al cual se le
     dedica una sección ([-@sec-osm]) en este libro.
 
-[^4]: Véase [DByF
+[^c3-4]: Véase [DByF
     IDERA](https://www.idera.gob.ar/images/stories/downloads/catalogo/Descripci%C3%B3n_DByF_IDERA_V2.1.pdf).
 
-[^5]: Como señalamos previamente, en la sección «[OpenStreetMap como base de datos para
-    una IDE](04-tecnologia.qmd#sec-osm)» se detalla cómo utilizar esta fuente de datos
-    abiertos como insumo, y también sobre cómo involucrarse para aportar en este
+[^c3-5]: Como señalamos previamente, en la sección «[OpenStreetMap como base de datos
+    para una IDE](04-tecnologia.qmd#sec-osm)» se detalla cómo utilizar esta fuente de
+    datos abiertos como insumo, y también sobre cómo involucrarse para aportar en este
     proyecto de mapa colaborativo.
 
-[^6]: En el caso de Argentina, se está trabajando desde IDERA en la actualización del
+[^c3-6]: En el caso de Argentina, se está trabajando desde IDERA en la actualización del
     catálogo para que se ajuste a los objetos territoriales de nivel municipal. Sin
     embargo, a la fecha de salida de este libro, el catálago ampliado no estaba
     publicado.

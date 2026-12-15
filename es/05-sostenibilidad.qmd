@@ -86,7 +86,7 @@ transformar la infraestructura espacial en una verdadera política de Estado loc
 ### Lo que no se muestra, no existe
 
 En segunda instancia, la permanencia del sistema exige aplicar la máxima de «publicar o
-perecer»[^1]. Una infraestructura retenida exclusivamente para uso interno de la
+perecer»[^c5-1]. Una infraestructura retenida exclusivamente para uso interno de la
 burocracia se vuelve invisible para las autoridades decisoras y prescindible ante
 eventuales recortes de presupuesto. Desarrollar una agenda activa de comunicación en
 redes sociales, blogs institucionales, participación en jornadas y publicación de
@@ -109,21 +109,21 @@ puede ser una fuente de oportunidades, un puente que une interlocutores.
 
 ### De la IDE al Conocimiento Geoespacial
 
-El avance de lo que se conoce como Cuarta Revolución Industrial[^2], en particular de
+El avance de lo que se conoce como Cuarta Revolución Industrial[^c5-2], en particular de
 los modelos de inteligencia artificial, la automatización y los protocolos de contexto
 para modelos de lenguaje
 ([MCP](https://es.wikipedia.org/wiki/Protocolo_de_Contexto_de_Modelo)), ha impulsado un
 nuevo concepto que combina estas herramientas con grandes conjuntos de datos, denominado
-Infraestructuras de Conocimiento Geoespacial (GKI)[^3]. La GKI propone trasladar el foco
-desde la mera provisión y visualización de capas de datos (enfoque tradicional de las
-IDE) hacia la entrega de *conocimiento contextualizado a demanda*, procesable tanto por
-operadores humanos como por agentes informáticos.
+Infraestructuras de Conocimiento Geoespacial (GKI)[^c5-3]. La GKI propone trasladar el
+foco desde la mera provisión y visualización de capas de datos (enfoque tradicional de
+las IDE) hacia la entrega de *conocimiento contextualizado a demanda*, procesable tanto
+por operadores humanos como por agentes informáticos.
 
 Por un lado, las Infraestructuras de Datos Espaciales organizan y proveen datos
 interoperables mediante estándares, servicios y metadatos; por otro, las
 Infraestructuras de Conocimiento Geoespacial se construyen sobre esta base, integrando
-dicha información con semántica[^4], modelos y procesos automáticos para transformar el
-dato en decisiones contextualizadas. Desde esta nueva perspectiva
+dicha información con semántica[^c5-4], modelos y procesos automáticos para transformar
+el dato en decisiones contextualizadas. Desde esta nueva perspectiva
 filosófico-tecnológica, el dato espacial se transforma en información en una IDE, pero
 al contextualizarlo e integrarlo con otras herramientas evoluciona hacia una
 infraestructura de conocimiento que permite tomar mejores decisiones.
@@ -152,37 +152,37 @@ tecnocrática.
 ![Rompecabezas de las «9 Vías Estratégicas» del UN-IGIF. Fuente: traducción propia a partir de [Marco UN-IGIF](https://ggim.un.org/UN-IGIF/documents/IGIF-SP_PARTE%201_ESTRATEGIA%20GLOBAL_SecundaEdicion_FINAL.pdf) con asistencia de inteligencia artificial generativa (OpenIA).](/images/fig-5-5.png){#fig-5-5}
 
 Por último, el horizonte de la GKI habilita la consolidación de entornos más avanzados
-como los Gemelos Digitales[^5] y la integración BIM[^6]. Aunque estas herramientas
+como los Gemelos Digitales[^c5-5] y la integración BIM[^c5-6]. Aunque estas herramientas
 exceden el alcance inicial de una gestión local en sus primeras etapas, constituyen el
 punto de convergencia natural hacia el cual la IDE municipal podría terminar
 evolucionando una vez alcanzada la madurez técnica e institucional.
 
-[^1]: La expresión proviene del ámbito académico anglosajón: «Publish or perish» y se
+[^c5-1]: La expresión proviene del ámbito académico anglosajón: «Publish or perish» y se
     popularizó a mediados del siglo XX para describir la presión que sufren los
     investigadores científicos para publicar trabajos de forma continua si quieren
     conservar sus puestos, financiamiento y relevancia.
 
-[^2]: También conocido como [Industria
+[^c5-2]: También conocido como [Industria
     4.0](https://es.wikipedia.org/wiki/Cuarta_Revoluci%C3%B3n_Industrial) es una
     propuesta que permite explicar una nueva etapa de industrialización impulsada
     principalmente por las tecnologías informáticas.
 
-[^3]: Véase el siguiente artículo (en inglés) [Geospatial Knowledge
+[^c5-3]: Véase el siguiente artículo (en inglés) [Geospatial Knowledge
     Infrastructure](https://geospatialworld.net/gki/) para entender con mayor detalle
     sus características.
 
-[^4]: Es una propuesta de la W3C cuyo objetivo es que la información sea fácil de
+[^c5-4]: Es una propuesta de la W3C cuyo objetivo es que la información sea fácil de
     interpretar y procesar por las máquinas, y no solo por los seres humanos. Véase [Web
     semántica](https://es.wikipedia.org/wiki/Web_sem%C3%A1ntica).
 
-[^5]: Es una representación o réplica virtual estructurada de elementos,
+[^c5-5]: Es una representación o réplica virtual estructurada de elementos,
     infraestructuras y procesos del mundo real diseñada para simular y comprender su
     comportamiento. Véase [Gemelo
     Digital](https://es.wikipedia.org/wiki/Gemelo_digital).
 
-[^6]: Es una metodología de trabajo colaborativo para la creación y gestión digitalizada
-    de un proyecto de edificación u obra de infraestructura a lo largo de todo su ciclo
-    de vida. A diferencia de un dibujo en CAD o un modelo 3D convencional, un objeto BIM
-    es paramétrico, donde cada elemento del edificio contiene información física,
-    técnica, económica y de mantenimiento integrada. Véase
+[^c5-6]: Es una metodología de trabajo colaborativo para la creación y gestión
+    digitalizada de un proyecto de edificación u obra de infraestructura a lo largo de
+    todo su ciclo de vida. A diferencia de un dibujo en CAD o un modelo 3D convencional,
+    un objeto BIM es paramétrico, donde cada elemento del edificio contiene información
+    física, técnica, económica y de mantenimiento integrada. Véase
     [BIM](https://es.wikipedia.org/wiki/Modelado_de_informaci%C3%B3n_de_construcci%C3%B3n).
