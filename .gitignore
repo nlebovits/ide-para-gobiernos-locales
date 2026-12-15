@@ -1,0 +1,22 @@
+# Quarto output and caches
+/docs/
+/.quarto/
+/_freeze/
+*_files/
+*.quarto_ipynb
+
+# Translation agents' scratch output
+/translation/work/
+
+# OS and editor files
+.DS_Store
+*~
+.vscode/
+.idea/
+
+# GDAL sidecars
+*.aux.xml
+
+# Python bytecode
+__pycache__/
+*.pyc
