@@ -13,7 +13,7 @@ $caption-color: #9aa4b5;
 $cover-panel: #2a4673;
 
 /*-- scss:rules --*/
-.lang-switch strong {
+.lang-menu .dropdown-item.active {
   color: #0f1520;
-  background: #8db4f0;
+  background-color: #8db4f0;
 }
