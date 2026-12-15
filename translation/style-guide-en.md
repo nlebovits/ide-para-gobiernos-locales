@@ -27,3 +27,18 @@ The English must read as if a fluent English-speaking practitioner wrote it. It 
   The text in this figure is in Spanish.
   :::
   ```
+
+## Rules added after the first draft
+
+- The Spanish puts guillemets around software and product names for
+  emphasis («QGIS», «Python», «GeoLibre»). Drop those quotation marks in
+  English. Keep quotation marks for real quotations, the author's coined
+  phrases, maxims, labels and attribute values (“Off”, “Out of service”),
+  and terms the author introduces as terms.
+- §4.3, footnote 14 context: the SDI coordination office asks the
+  department that owns a layer for formal authorization to publish or
+  unpublish it. The layer belongs to that department, not to the office.
+- Use *Open Data Kit (ODK)* for OpenDataKit, and *Rust* for RUST.
+- Keep the source's technical claims as written, even where they are
+  broad or debatable. Record doubts in your notes. Do not soften or
+  correct them in the English.

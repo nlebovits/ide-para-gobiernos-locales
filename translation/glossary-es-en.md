@@ -232,6 +232,101 @@ Use the English wording given here. Where a Spanish term has several senses, use
 | Izq. / Cen. / Der. | Left / Center / Right | Use `Left:`, `Center:`, and `Right:` in captions, keeping the panel order. |
 | Acceso Público / Acceso Restringido | Public access / Restricted access | Use these labels in `fig-4-11` glosses. Preserve the combined *Confidential/restricted* metadata label when used in prose. |
 
+## Terms added during translation
+
+The three translators proposed these while translating. Use them in every chapter.
+
+| Spanish | English | Where |
+| --- | --- | --- |
+| dinámica demográfica | population change | `_index.qmd`, summary |
+| tecnología libre | free and open technology | `_index.qmd`, About the author |
+| teledetección | remote sensing | `_index.qmd`, About the author |
+| mapeo colaborativo | collaborative mapping | `_index.qmd`, About the author |
+| proceso / flujo de trabajo | workflow | `introduccion.qmd`; `01-concepto-ide.qmd`, The path to openness, consensus, and political commitment; `02-gobernanza.qmd`, Organizational models |
+| institucionalidad / arquitectura institucional | institutional arrangements / organizational structure | `introduccion.qmd`; `02-gobernanza.qmd`, Deciding how to organize |
+| decisión política | political decision for the choice to act; political commitment for the backing required to follow through | `introduccion.qmd`; `01-concepto-ide.qmd`, What is an SDI? and The path to openness, consensus, and political commitment |
+| constancia | persistence | `introduccion.qmd`, final paragraph |
+| consolidar / consolidación de una IDE | establish an SDI / become established in running prose | `introduccion.qmd`; `01-concepto-ide.qmd`, Data-driven decisions; `02-gobernanza.qmd`, The centralized model |
+| capital humano / recurso humano | staff / staffing | `01-concepto-ide.qmd`, What is an SDI?; `02-gobernanza.qmd`, The centralized model and Choosing a model |
+| flujos de información / flujo de datos | how information will flow / keep the data flowing | `01-concepto-ide.qmd`, What is an SDI?; `02-gobernanza.qmd`, Deciding how to organize |
+| comunidades de práctica | communities of practice | `01-concepto-ide.qmd`, The four pillars of an SDI |
+| en gabinete | at your desk / from the office | `01-concepto-ide.qmd`, Data-driven decisions and Pretexts for withholding data |
+| densidad habitacional frentista | how densely homes are built along the street | `01-concepto-ide.qmd`, Data-driven decisions |
+| secreto burocrático / secreto del servicio | bureaucratic secrecy / official secrecy | `01-concepto-ide.qmd`, “Data gatekeeping” and note 5 |
+| asimetría de información | information asymmetry | `01-concepto-ide.qmd`, “Data gatekeeping” |
+| cláusulas de reserva / excepciones | exemptions from disclosure, shortened to exemptions in context | `01-concepto-ide.qmd`, “Data gatekeeping” |
+| presupuestos ejecutados | budget execution records | `01-concepto-ide.qmd`, “Data gatekeeping” |
+| perfil de acceso / permiso de acceso | access profile / access permission | `01-concepto-ide.qmd`, Pretexts for withholding data; `02-gobernanza.qmd`, Choosing a model |
+| tendido eléctrico / red eléctrica | power network | `01-concepto-ide.qmd`, Pretexts for withholding data |
+| interferencias subterráneas | underground utility conflicts | `01-concepto-ide.qmd`, Pretexts for withholding data |
+| depuración del dato | data cleaning, expressed as cleaning data | `02-gobernanza.qmd`, The centralized model |
+| insumos alfanuméricos | alphanumeric records | `02-gobernanza.qmd`, The centralized model |
+| base gráfica | underlying map data | `02-gobernanza.qmd`, The centralized model |
+| madurez institucional | institutional maturity | `02-gobernanza.qmd`, The decentralized model |
+| SIG web | web-based GIS | `02-gobernanza.qmd`, Choosing a model |
+| ciudades intermedias | intermediate cities | `02-gobernanza.qmd`, The centralized model, note 2 |
+| sistemas socio-técnicos | sociotechnical systems | `02-gobernanza.qmd`, Choosing a model, note 4 |
+| capacidad operativa / capacidad técnica | operational capacity / technical capacity | `02-gobernanza.qmd`, Choosing a model and note 4 |
+| respaldo político / respaldo gerencial | political backing / backing from senior management | `02-gobernanza.qmd`, The decentralized model and Sustaining, learning from, and adapting the model |
+| red socio-técnica | sociotechnical network | Roles, users, and training |
+| plataforma IDE | SDI platform | Roles, users, and training |
+| cuadros técnicos y administrativos | technical and administrative staff | Roles, users, and training |
+| redes de conocimiento entre pares | peer networks | Collaborative learning and peer networks |
+| mapeo colaborativo / cartografía colaborativa | collaborative mapping | Collaborative learning and peer networks / Which data to start with |
+| eje / eje temático | category / theme | Identifying and classifying municipal spatial data / Which data to start with |
+| arbolado urbano | urban trees | Identifying and classifying municipal spatial data |
+| material de calzada | road surface materials | Identifying and classifying municipal spatial data |
+| centros de contención comunitaria | community support centers | Identifying and classifying municipal spatial data |
+| áreas programáticas de cobertura sanitaria | areas served by health programs | Identifying and classifying municipal spatial data |
+| equipamiento cultural | cultural facilities | Identifying and classifying municipal spatial data |
+| puntos de nivelación | elevation benchmarks | Identifying and classifying municipal spatial data |
+| señalización vial | road signs and markings | Identifying and classifying municipal spatial data |
+| capa matriz / base territorial | base layer / spatial base | Which data to start with |
+| predisposición política | political buy-in | Which data to start with |
+| ficha técnica / ficha propia | specification | Feature catalog |
+| sodio / haluro metálico / mercurio (lamp types) | Sodium / Metal halide / Mercury | Feature catalog, `tbl-3-2` |
+| arteria / código de arteria | street / street code | Feature catalog, `tbl-3-2` / `04-tecnologia.qmd`, Local storage formats |
+| superficies tributarias | taxable areas | Data quality control |
+| análisis de cobertura | coverage analyses | Data quality control |
+| rutina de auditoría automatizada | automated audit | Data quality control |
+| base de datos de producción | production database | Data quality control |
+| complemento | plugin | Desktop GIS |
+| herramientas nativas | built-in tools | Metadata, or data about data / `03-gestion-operativa.qmd`, Data quality control |
+| formatos vectoriales de edición | editable vector formats | What a GIS isn’t |
+| obras públicas ejecutadas | completed public works | What a GIS isn’t |
+| reclamos urbanos | complaints about city services | What a GIS isn’t |
+| comercios habilitados | licensed businesses | What a GIS isn’t |
+| zonificación tributaria | tax zones | What a GIS isn’t |
+| sistemas informáticos verticales | department-specific applications | What a GIS isn’t |
+| planilla de cálculo | spreadsheet | Local storage formats |
+| tendido de la red de agua | layout of the water network | Metadata, or data about data |
+| anteproyecto | preliminary design | Metadata, or data about data |
+| trazabilidad | traceability (phrased as “keeping the data traceable”) | Metadata, or data about data |
+| exenciones de responsabilidad | disclaimers of liability | `04-tecnologia.qmd` §4.3 |
+| patrimonio geográfico / patrimonio de datos abiertos | geographic data assets / shared body of open data | `04-tecnologia.qmd` §§4.3, 4.5 |
+| equipamiento comunitario / equipamientos de barrio | community facilities / neighborhood facilities. *Relevamientos de equipamiento* is *inventories of facilities*. | `04-tecnologia.qmd` §§4.3, 4.5–4.6 and `05-sostenibilidad.qmd` §5.1 |
+| plaza | public square | `04-tecnologia.qmd` §§4.3, 4.5 |
+| mapas / capas puntuales | point maps / point layers | `04-tecnologia.qmd` §4.3 |
+| arquitectura servidora | server infrastructure | `04-tecnologia.qmd` §4.4 |
+| quedar cautivo de un proveedor | get locked into a single technology vendor | `04-tecnologia.qmd` §4.4 |
+| personal informático / equipo de sistemas | IT staff / IT team | `04-tecnologia.qmd` §§4.4, 4.6 |
+| edición transaccional | transactional editing | `04-tecnologia.qmd` §4.4 |
+| concurrencia entre secretarías | concurrent work across departments | `04-tecnologia.qmd` §4.4 |
+| hosting web a medida | custom web hosting | `04-tecnologia.qmd` §4.4 |
+| sostenibilidad / sustentabilidad | sustainability | `04-tecnologia.qmd` §4.4 and `05-sostenibilidad.qmd` |
+| capa de compatibilidad | compatibility layer | `04-tecnologia.qmd` §4.5 |
+| arbolado (urbano) | urban trees | `04-tecnologia.qmd` §4.6 and `05-sostenibilidad.qmd` §5.1 |
+| profesorados | teacher training colleges | `05-sostenibilidad.qmd` §5.1 |
+| capas de contexto | layers for context | `05-sostenibilidad.qmd` §5.1 |
+| blindarse normativamente / blindar lo conquistado | legal protections / protect the progress already made | `05-sostenibilidad.qmd` §5.2 and “Securing legal standing” |
+| legitimidad social | public legitimacy, or public support where the emphasis is on acceptance of data use | `05-sostenibilidad.qmd` §5.1 and “If no one sees it, it doesn’t exist” |
+| gacetillas | press releases | `05-sostenibilidad.qmd`, “If no one sees it, it doesn’t exist” |
+| conocimiento contextualizado a demanda | knowledge in context, on demand | `05-sostenibilidad.qmd`, “From SDI to geospatial knowledge” |
+| agentes informáticos | software agents | `05-sostenibilidad.qmd`, “From SDI to geospatial knowledge” |
+| APIs / API | application programming interfaces (APIs) / application programming interface (API) | `05-sostenibilidad.qmd`, “From SDI to geospatial knowledge” and `04-tecnologia.qmd` note 19 |
+| análisis predictivo | predictive analytics | `05-sostenibilidad.qmd`, “From SDI to geospatial knowledge” |
+| web semántica | Semantic Web | `05-sostenibilidad.qmd`, “From SDI to geospatial knowledge” and note 4 |
+
 ## Headings in book order
 
 The English column gives the fixed wording. Copy heading markers and existing Quarto attributes from the source. The book title and summary heading come from the Spanish Quarto profile.

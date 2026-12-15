@@ -1,0 +1,317 @@
+# Understanding spatial data infrastructure {#sec-concepto-ide}
+
+## What is an SDI?
+
+When I explain what a municipal spatial data infrastructure (SDI) does to people outside
+the field, I tend to keep it simple. “I run the municipality’s spatial data
+infrastructure,” I’ll say, or more simply, “I work with digital maps.” That only tells
+part of the story, but it gives people a first glimpse of the day-to-day work with
+spatial data. How do you explain an SDI to someone who’s never seen one? What if they’ve
+never seen a spatial data portal or a web map, or worked with local spatial data in a
+geographic information system (GIS) like QGIS[^1]?
+
+Argentina’s Spatial Data Infrastructure (IDERA[^2]) gives this formal definition of an
+SDI.
+
+*“A coordinated set of technologies, policies, institutional agreements, resources, and
+standardized work procedures whose main goal is to ensure that different institutions
+cooperate to make geospatial information accessible.”*
+
+![Basic diagram of an SDI. Source: Created by the author with generative AI assistance (OpenAI).](/images/fig-1-1.png){#fig-1-1}
+
+::: {.figure-lang-note}
+The text in this figure is in Spanish.
+:::
+
+The definition sounds technical, even academic, and may mean little to someone new to
+the subject. We can get a practical sense of how the whole thing works by looking at its
+parts.
+
+**Technologies.** An SDI brings together the software and hardware needed to manage
+spatial information. It lets people view, analyze, and manage data about the
+municipality on a digital map, either online or locally.
+
+**Policies and institutional agreements.** Implementing an SDI is first and foremost a
+political decision. As we’ll see later, the local government has to decide to create it
+and give all municipal offices clear directions to head off resistance and ensure
+cooperation. Every department needs to help build and update the system as part of its
+regular work.
+
+**Resources.** The first priority is having qualified, trained staff. Set aside a budget
+for ongoing training, both in-house and external, for staff who work with GIS,
+geospatial tools, and metadata standards. It’s vital that the municipal administration
+take an active part in conferences and other professional gatherings where the
+geospatial community shares innovations, specific use cases, and good practices. The
+second priority is investing in hardware, including suitable computers and the server
+infrastructure that will host the spatial databases and geospatial web services.
+
+**Standardized procedures.** Before putting any system into operation, you need to be
+clear about how the work will be organized. Start with established national or
+international regulations and standards. Plan how information will flow, standardize the
+data layers, and decide how to structure the metadata. At this stage, it’s crucial to
+choose a management and governance model for the municipal SDI[^3].
+
+**Goal.** The goal sets the direction of the SDI. The institution needs to state its
+*mission, vision, and objectives* clearly, generally in line with established SDI rules
+and regulations[^4]. The circumstances that prompted the local administration to start
+the initiative may call for a different emphasis. Two questions matter here. Why does
+the municipality need an SDI? What does it need it for?
+
+**Accessible.** The very purpose of an SDI is to give the people and institutions
+involved access to geospatial information according to their roles and permissions. Data
+must also be interoperable, available in open, standardized formats that different
+platforms can use. That openness should extend beyond the municipal administration to
+the public, outside agencies, and institutions that need to consult or reuse the data in
+a timely manner and in a usable form.
+
+That brings us to another of IDERA’s key points.
+
+*“SDIs provide a basis for finding, evaluating, and using geographic information. They
+serve users and producers at all levels of public administration, as well as businesses,
+nonprofit organizations, academia, and the general public.”*
+
+Seen this way, an SDI goes well beyond an internal project in a municipal office. It’s
+an asset that cuts across departments and affects society as a whole.
+
+*“The word ‘infrastructure’ emphasizes the idea of reliable, permanent, and
+well-maintained systems, much like roads or telecommunications networks. SDIs make it
+easier to move geospatial information, which supports the social, economic, and
+environmental development of the area they serve.”*
+
+The analogy makes it clear that an SDI is, above all, a *long-term public policy*. A
+road needs a reason to connect two places. Before you start building it, you need to
+know it will be finished and maintained. An SDI needs that same lasting commitment,
+beyond the priorities of the administration in office. Like any long-term public policy,
+it takes a firm agreement between the executive and legislative branches. Everyone
+involved in that decision needs to understand what the SDI covers, take responsibility
+for its long-term effects, and ensure that the institutions can sustain it.
+
+## Where municipal SDIs fit in the hierarchy
+
+IDERA’s pyramid helps explain where local governments fit in the global geographic
+information ecosystem and what strategic role they play.
+
+![The role of local governments in the spatial data infrastructure ecosystem. Source: Adapted by the author from IDERA’s “SDI hierarchies” (2024), with changes to both the graphics and the conceptual framing.](/images/fig-1-2.png){#fig-1-2}
+
+::: {.figure-lang-note}
+The text in this figure is in Spanish.
+:::
+
+The hierarchy runs from global and national SDIs near the top to local and corporate
+SDIs at the base. A designated organization manages each one. The levels are meant to
+coordinate without imposing a chain of command. Each node is responsible for making the
+geospatial resources in its sphere of operation visible, interoperable, and available.
+
+Being at the base of the pyramid gives municipal administrations a crucial role. *The
+municipality is the institution with the closest ties to the area it serves.* It
+produces the most detailed data and updates it daily, from the cadastre and street
+network to public works and public services. A local SDI improves the municipal
+government’s own efficiency and supplies the data that provincial, national, and global
+SDIs depend on.
+
+## The four pillars of an SDI
+
+Installing software or uploading maps to a website is only a start. To function as a
+coordinated, lasting system, an SDI needs what the academic literature describes as
+*four fundamental components* that depend on each other.
+
+**Political.** This includes building consensus and creating institutional incentives,
+establishing a legal framework to support and sustain the public policy, and planning
+for ongoing training.
+
+**Technological.** This includes hardware, software, and network infrastructure, along
+with adopting common languages and complying with interoperability rules and standards.
+
+**Geographic.** This includes basic and fundamental geospatial data (DByF), metadata
+that documents data quality, and standardized geospatial web services for accessing and
+exchanging data.
+
+**Social.** This covers everyone who takes part in the network, including data
+producers, developers, system administrators, communities of practice, and users ranging
+from technical specialists to the general public.
+
+![Theoretical components of an SDI. Source: Adapted by the author from IDERA (2024), “Components of an SDI,” with changes to the graphics.](/images/fig-1-3.png){#fig-1-3}
+
+::: {.figure-lang-note}
+The text in this figure is in Spanish.
+:::
+
+For now, what matters is seeing how the system fits together. In the chapters ahead,
+we’ll set aside some of the theory and look at these components from different practical
+angles, taking into account the urgent demands and budget constraints of municipal work.
+
+## Data-driven decisions
+
+We could just as easily call this section “From intuition to evidence, or making
+decisions based on data instead of hunches.” Building and establishing an SDI changes
+how a local government can operate. It allows the administration to base its decisions
+on data and objective evidence and move past impressions and the pressures of the
+moment.
+
+Consider how these two approaches play out when a municipality faces the same practical
+problem with its streets.
+
+**The intuitive or reactive model.** Go out and look for dirt streets that need paving,
+then pick individual stretches based on the demands of the moment.
+
+**The SDI-based model.** Compare data layers at your desk to draw up a comprehensive
+plan to pave streets with asphalt and install curb and gutter. With spatial data, you
+can check whether a street is unpaved and see at the same time how long it is, whether
+water, sewer, or gas lines run underneath it, whether you’ll need additional stormwater
+drainage, and how densely homes are built along the street.
+
+Having organized geographic information on hand lets you plan public works with
+technical rigor and make the best use of municipal resources. When the data you need is
+missing, working within an SDI gives you a reason to collect and structure it first, as
+a prerequisite for committing public funds.
+
+An SDI changes how local governments justify and prioritize decisions. When the need for
+a project is backed by empirical evidence you can verify against actual locations, the
+discussion can move past arbitrary judgments based on the pressures of the moment.
+Transparent, accurate spatial data makes the technical case for the proposed work
+indisputable. That helps build firm consensus and turns what might have been the subject
+of unfounded controversy into a public policy that is objective, defensible, and sound
+on technical grounds.
+
+## “Data gatekeeping”
+
+Sophisticated software and high-capacity servers can only take you so far. An SDI
+succeeds when the municipal organization *changes its culture so that people share
+information*. Establishing an SDI means *overcoming the bureaucratic inertia of
+departments that operate as independent silos* (known in practice as “data
+gatekeeping”). It means building a genuine culture of using and sharing spatial
+information and opening up the data. When that happens, knowledge about the municipality
+can circulate across departments as a transparent, interoperable asset that serves the
+whole administration.
+
+Political scientists and public administration scholars have written extensively about
+this behavior.
+
+- Bureaucratic secrecy (*Dienstwissen*). Max Weber[^5] warned that bureaucracies tend to
+  protect their authority through professional or bureaucratic secrecy. Keeping
+  technical knowledge to themselves lets them evade outside scrutiny.
+
+- “Information feudalism.” Scholars of public policy and the ownership of knowledge[^6]
+  coined this term for the tendency of certain actors or agencies to hoard data as if it
+  were their private domain.
+
+What does that look like in practice? The public and officials trying to get things done
+inside their own institutions both run into behaviors like these.
+
+- Organizational silos and information asymmetry. In public administration today,
+  organizations are fragmented into silos. When those silos deliberately withhold data,
+  they prevent interoperability and force residents and other offices to act as
+  “paperwork couriers” between service counters that don’t share information.
+
+- The bureaucratic maze. Members of the public and other institutions face excessive
+  formal requirements with no basis in law. They may have to submit particular forms in
+  person, get signatures certified, or pay unjustified fees for copies of records or
+  up-to-date databases.
+
+- Administrative silence and routine extensions. Offices routinely run out the clock on
+  statutory response deadlines and extend them on grounds of supposed “technical
+  complexity,” counting on applicants to give up or forget. They may also send residents
+  from counter to counter, claiming that the information belongs to another department,
+  division, or internal office and fragmenting access in the process.
+
+- Data delivered in formats that prevent reuse. Offices provide information as
+  low-resolution scans in Portable Document Format (PDF), images, or printouts. Those
+  formats prevent processing and make large-scale data analysis extremely difficult or
+  impossible.
+
+- Overbroad use of exemptions. Offices misuse exemptions such as personal data
+  protection or public safety to deny access to information of significant public
+  interest, such as budget execution records, public works contracts, or officials’
+  salaries.
+
+![In municipal government, “data gatekeeping” turns public information into the private property of an individual or a department. Keeping it under wraps, isolated, and hard to get at undermines the work of the whole institution. Source: Created by the author with generative AI assistance (Google).](/images/fig-1-4.png){#fig-1-4}
+
+### Pretexts for withholding data
+
+Utility networks are a clear example of how these “pretexts” work. Departments in charge
+of a utility such as the power network often refuse to share their spatial data layers,
+saying they contain “highly specific technical information” or “sensitive data.” They
+argue that revealing exactly where cables and pipes run or what they’re made of could
+expose the infrastructure to vandalism or theft of materials.
+
+But security and integration can go hand in hand. You can protect infrastructure and
+still share the data by classifying the attributes and assigning access profiles by
+user. Concerns about physical or information security often mask institutional inertia,
+fear of revealing how out of date the department’s records are, or a desire to keep a
+monopoly on the data within the municipal administration.
+
+Withholding data causes serious problems in day-to-day operations. Say Water and Sewer
+Services[^7] needs to dig at a street corner to repair or extend a water line. The team
+has to go through a paper-based administrative procedure or ask around in person just to
+find out where the underground cables run. With an SDI, regulations may limit access for
+the general public. Municipal technical teams still need full access to the data in a
+form they can use across systems. Once the power network layer is available in a GIS,
+Water and Sewer Works can see any underground utility conflicts right away from the
+office and design “work that avoids existing utilities.” That prevents accidental
+damage, cost overruns, and unnecessary delays. The municipality can also release the
+nonsensitive portion through a web map viewer where the public can access it online.
+
+![Cartoon of the water line example. An official tries to repair a leak “blind,” with power lines running through the site. Source: Created by the author with generative AI assistance (Google and OpenAI).](/images/fig-1-5.png){#fig-1-5}
+
+### The path to openness, consensus, and political commitment
+
+Technical mandates and software installations can only do so much to dismantle data
+gatekeeping. It takes a genuine culture of using and sharing spatial information, built
+on two pillars.
+
+1. Firm political commitment, or a “directive from the top.” The municipal executive
+   branch and senior leaders must make land use planning and data interoperability
+   mandatory across the institution. They need to direct all offices to cooperate and
+   open up their processes, or departments’ instinct to guard their own work will stall
+   technical efforts. As we’ll see later, municipal decrees, ordinances, or both can
+   give that directive legal force and reinforce it.
+
+2. Building consensus and creating incentives, or “cross-departmental agreements.”
+   Sharing data should raise the standing of each department’s work. Through awareness
+   and training sessions, staff need to understand that the SDI makes their department
+   the data custodian and recognizes its records as authoritative data. The department
+   keeps control of its information and becomes the only validated official source for
+   it in a collaborative system. That gives the department more recognition and makes
+   its own daily workflows more efficient.
+
+![Decisions and agreements. Source: Adapted by the author from [SVG Repo](http://svgrepo.com) images.](/images/fig-1-6.png){#fig-1-6}
+
+::: {.figure-lang-note}
+The text in this figure is in Spanish.
+:::
+
+## The challenge of local governance
+
+The first step is to understand the many dimensions of an SDI and why data fiefdoms need
+to come down. To put the political will for openness and transparency into practice, you
+need a concrete plan for how the institution will organize itself. Once the municipal
+administration agrees to treat data about the municipality as a shared asset, it
+immediately faces a practical question. How do we structure and govern this system to
+suit local conditions? In the next chapter, we’ll look at different ways to set up an
+SDI, from *top-down* and *bottom-up* approaches to the choice between centralized and
+decentralized models. That framework will help you decide what organizational structure
+makes the most sense at each stage of municipal management.
+
+[^1]: See [QGIS](https://www.qgis.org). This book discusses GIS in section
+    [-@sec-sig-escritorio].
+
+[^2]: See
+    [IDERA](https://www.idera.gob.ar/index.php/implementacion-de-una-ide/introduccion-a-las-ide).
+
+[^3]: See [Governance model](02-gobernanza.qmd).
+
+[^4]: In particular, this means following the approach taken by SDIs at higher levels in
+    the hierarchy, such as provincial, national, and regional SDIs.
+
+[^5]: Max Weber (1922) defines “official secrecy” (Dienstwissen) as the mechanism by
+    which a bureaucracy monopolizes technical knowledge to evade outside scrutiny and
+    preserve its authority. See Weber, M. (1944), Economía y sociedad, Fondo de Cultura
+    Económica, ch. IX, § 2.
+
+[^6]: Peter Drahos and John Braithwaite (2002) developed the concept of “information
+    feudalism” to explain how certain actors restrict public and democratic access to
+    information by appropriating, hoarding, and fragmenting knowledge. See Drahos, P.
+    and Braithwaite, J. (2002), Information Feudalism, Earthscan, ch. 1.
+
+[^7]: The department may also be called Water and Sewer Works or Water and Sewer
+    Networks. It runs the municipal water and sewer networks.
