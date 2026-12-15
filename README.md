@@ -63,7 +63,9 @@ python3 scripts/add-language.py fr "Français" fr-FR
 The script copies the Spanish chapters into `fr/`, creates
 `_quarto-fr.yml`, adds the edition to `index.qmd`, and lists it in
 `languages.json` as a draft. Translate the files in `fr/` in place and
-the titles in `_quarto-fr.yml`. Then remove `"draft": true` from
+the titles in `_quarto-fr.yml`, plus the `title`, `read`, and `note`
+fields for `fr` in `languages.json`, which label its card on the landing
+page. Then remove `"draft": true` from
 `languages.json`. The build, the deploy, and the language switcher pick up
 the new edition from `languages.json`.
 
