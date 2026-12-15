@@ -20,7 +20,7 @@ The English must read as if a fluent English-speaking practitioner wrote it. It 
 - Keep figure and table IDs such as `{#fig-2-1}` and `{#tbl-3-1}`, cross-references such as `@sec-osm` and `[-@sec-osm]`, and citation keys such as `@sabatier1986` unchanged. Preserve table structure and translate captions and any existing alt text.
 - Keep image paths and link URLs exactly as written, including relative paths, anchors, and destinations in Spanish. Translate descriptive link text. Keep product names and URLs used as visible link text. Carry over an explicit source language note such as `(en inglés)` as `(in English)`, or `(en español)` as `(in Spanish)`, only where it still helps the reader. Leave unmarked links unmarked.
 - Preserve the `::: {#fig-... layout-ncol=N}` fence, panel order, individual image entries, and caption position for multipanel figures.
-- For every `Yes` in the **Spanish text?** column of the [figure inventory](figures-with-spanish-text.md), put the following exact block on its own lines immediately after the figure, separated by a blank line. For a multipanel figure, add it once, after the closing `:::`, if any panel is marked `Yes`.
+- Figures listed under "Translated figures" in the [figure inventory](figures-with-spanish-text.md) point to `/images/en/<figure>.png` and get no note. For every other `Yes` in the **Spanish text?** column, put the following exact block on its own lines immediately after the figure, separated by a blank line. For a multipanel figure, add it once, after the closing `:::`, if any panel is marked `Yes`.
 
   ```markdown
   ::: {.figure-lang-note}

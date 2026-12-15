@@ -18,11 +18,7 @@ seguinte definição formal de IDE.
 procedimentos de trabalho padronizados, cuja meta principal é assegurar a cooperação
 entre diferentes instituições para tornar acessível a informação geoespacial.”*
 
-![Esquema básico de uma IDE. Fonte: elaboração própria com o auxílio de inteligência artificial generativa (OpenAI).](/images/fig-1-1.png){#fig-1-1}
-
-::: {.figure-lang-note}
-O texto desta figura está em espanhol.
-:::
+![Esquema básico de uma IDE. Fonte: elaboração própria com o auxílio de inteligência artificial generativa (OpenAI). Texto da figura traduzido do espanhol.](/images/pt/fig-1-1.png){#fig-1-1}
 
 Essa definição, que pode ser vista como técnica, acadêmica ou ambas, talvez diga pouco a
 quem está começando a conhecer o tema. Ao examinar cada parte, porém, podemos chegar a
@@ -99,11 +95,7 @@ sustentabilidade institucional.
 A pirâmide proposta pela IDERA ajuda a entender onde o governo local se situa e que
 papel estratégico desempenha no ecossistema global da informação geográfica.
 
-![Papel dos governos locais no ecossistema das infraestruturas de dados espaciais. Fonte: elaboração própria com base em Hierarquias de uma IDE, IDERA (2024). Adaptação gráfica e conceitual do autor.](/images/fig-1-2.png){#fig-1-2}
-
-::: {.figure-lang-note}
-O texto desta figura está em espanhol.
-:::
+![Papel dos governos locais no ecossistema das infraestruturas de dados espaciais. Fonte: elaboração própria com base em Hierarquias de uma IDE, IDERA (2024). Adaptação gráfica e conceitual do autor. Texto da figura traduzido do espanhol.](/images/pt/fig-1-2.png){#fig-1-2}
 
 Essa estrutura hierárquica tem vários níveis, das IDEs globais e nacionais no topo às
 IDEs locais e corporativas na base. Cada IDE é administrada pelo órgão responsável. A
@@ -140,11 +132,7 @@ intercâmbio.
 desenvolvedores, administradores de sistemas, comunidades de prática e usuários dos mais
 variados perfis, dos técnicos especialistas à população em geral.
 
-![Componentes teóricos de uma IDE. Fonte: elaboração própria com base em IDERA (2024), “Componentes de uma IDE”. Adaptação gráfica do autor.](/images/fig-1-3.png){#fig-1-3}
-
-::: {.figure-lang-note}
-O texto desta figura está em espanhol.
-:::
+![Componentes teóricos de uma IDE. Fonte: elaboração própria com base em IDERA (2024), “Componentes de uma IDE”. Adaptação gráfica do autor. Texto da figura traduzido do espanhol.](/images/pt/fig-1-3.png){#fig-1-3}
 
 Nesta parte inicial do livro, o objetivo é entender que esses componentes formam uma
 estrutura integrada. Nos próximos capítulos, vamos examinar seus componentes de vários
@@ -295,11 +283,7 @@ informação espacial apoiada em dois pilares.
    passa a ser a única fonte oficial validada naquele sistema colaborativo. Com isso,
    ganha reconhecimento e melhora seus próprios fluxos de trabalho no dia a dia.
 
-![Decisões e acordos. Fonte: elaboração própria com base em imagens do [SVG Repo](http://svgrepo.com).](/images/fig-1-6.png){#fig-1-6}
-
-::: {.figure-lang-note}
-O texto desta figura está em espanhol.
-:::
+![Decisões e acordos. Fonte: elaboração própria com base em imagens do [SVG Repo](http://svgrepo.com). Texto da figura traduzido do espanhol.](/images/pt/fig-1-6.png){#fig-1-6}
 
 ## O desafio da governança local
 

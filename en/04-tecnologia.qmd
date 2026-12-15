@@ -162,11 +162,7 @@ on its head. The central spatial database should be the single source of truth f
 spatial data. Instead it becomes a stopgap, subject to whatever rules the latest
 application imposes, whether it was built in-house or bought as a software package.
 
-![The municipal SDI as a data source. Source: Created by the author with generative AI assistance (Google).](/images/fig-4-4.png){#fig-4-4}
-
-::: {.figure-lang-note}
-The text in this figure is in Spanish.
-:::
+![The municipal SDI as a data source. Source: Created by the author with generative AI assistance (Google). Figure text translated from the Spanish.](/images/en/fig-4-4.png){#fig-4-4}
 
 ## Where and how to store geospatial information
 
@@ -188,11 +184,7 @@ tables, and raster data. Using this format prevents information loss from trunca
 fields, keeps administrative descriptions intact, and ensures smooth interoperability
 between different desktop applications without third-party licenses.
 
-![The traditional Shapefile format compared with the newer GeoPackage format. Source: Created by the author with generative AI assistance (Google).](/images/fig-4-5.png){#fig-4-5}
-
-::: {.figure-lang-note}
-The text in this figure is in Spanish.
-:::
+![The traditional Shapefile format compared with the newer GeoPackage format. Source: Created by the author with generative AI assistance (Google). Figure text translated from the Spanish.](/images/en/fig-4-5.png){#fig-4-5}
 
 Some of the information municipal departments produce starts out without an explicit
 geometry. Administrative offices often keep records in ordinary spreadsheets, including
@@ -213,11 +205,7 @@ municipality’s centralized repository. It provides robust multiuser storage wi
 fine-grained permissions and transaction control, and runs complex spatial queries
 directly on the server.
 
-![In the geospatial world, the standard database for FOSS users is PostgreSQL with the PostGIS spatial extension. Source: Created by the author with generative AI assistance (Google).](/images/fig-4-6.png){#fig-4-6}
-
-::: {.figure-lang-note}
-The text in this figure is in Spanish.
-:::
+![In the geospatial world, the standard database for FOSS users is PostgreSQL with the PostGIS spatial extension. Source: Created by the author with generative AI assistance (Google). Figure text translated from the Spanish.](/images/en/fig-4-6.png){#fig-4-6}
 
 Every table in PostGIS or GeoPackage must follow the definitions in the municipal
 feature catalog. That keeps field names and attribute value domains consistent
@@ -361,11 +349,7 @@ tax or municipal fees linked to the owner’s national ID number (DNI), and
 epidemiological point maps that identify individual patients. The municipality should
 seek legal advice whenever it is unsure whether data it plans to publish is sensitive.
 
-![Examples of open and restricted data. Source: Created by the author with generative AI assistance (Google).](/images/fig-4-11.png){#fig-4-11}
-
-::: {.figure-lang-note}
-The text in this figure is in Spanish.
-:::
+![Examples of open and restricted data. Source: Created by the author with generative AI assistance (Google). Figure text translated from the Spanish.](/images/en/fig-4-11.png){#fig-4-11}
 
 Spatial aggregation lets the municipality protect privacy while still sharing
 information. Keep sensitive data under strict custody in the internal database and
@@ -389,11 +373,7 @@ Once you know which data are public and open, you can choose a license for the d
 you’ll publish through the SDI. Two established families stand out for geospatial data.
 They are Creative Commons (CC) and Open Data Commons (ODC).
 
-![Comparison of the two data licensing options recommended for an SDI. Source: Created by the author with generative AI assistance (Google).](/images/fig-4-12.png){#fig-4-12}
-
-::: {.figure-lang-note}
-The text in this figure is in Spanish.
-:::
+![Comparison of the two data licensing options recommended for an SDI. Source: Created by the author with generative AI assistance (Google). Figure text translated from the Spanish.](/images/en/fig-4-12.png){#fig-4-12}
 
 **Creative Commons**
 
@@ -501,11 +481,7 @@ develop software. In return, it gains full control over system performance, more
 flexibility to customize interfaces for its own use, and the ability to integrate maps
 with existing municipal systems.
 
-![Two possible technology stacks for an SDI. These systems run on [GNU/Linux](https://es.wikipedia.org/wiki/GNU/Linux) servers and are usually deployed in containers using tools such as [Docker](https://www.docker.com/). Source: Created by the author using icons from the respective project websites.](/images/fig-4-13.png){#fig-4-13}
-
-::: {.figure-lang-note}
-The text in this figure is in Spanish.
-:::
+![Two possible technology stacks for an SDI. These systems run on [GNU/Linux](https://es.wikipedia.org/wiki/GNU/Linux) servers and are usually deployed in containers using tools such as [Docker](https://www.docker.com/). Source: Created by the author using icons from the respective project websites. Figure text translated from the Spanish.](/images/en/fig-4-13.png){#fig-4-13}
 
 ### Cloud-hosted stack
 
@@ -590,11 +566,7 @@ is on running the portal, managing users, and setting and enforcing rules for th
 content catalog. Without that investment in staff, the platform will quickly deteriorate
 and the investment in technology will go to waste.
 
-![You can see sustainability in how well long-term public policies hold up over time. The same applies to SDIs. Source: Created by the author with generative AI assistance (Google).](/images/fig-4-16.png){#fig-4-16}
-
-::: {.figure-lang-note}
-The text in this figure is in Spanish.
-:::
+![You can see sustainability in how well long-term public policies hold up over time. The same applies to SDIs. Source: Created by the author with generative AI assistance (Google). Figure text translated from the Spanish.](/images/en/fig-4-16.png){#fig-4-16}
 
 ## OpenStreetMap as a database for an SDI {#sec-osm}
 

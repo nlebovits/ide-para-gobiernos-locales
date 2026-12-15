@@ -61,11 +61,7 @@ If you like what I write, you can support me by buying me a coffee at *cafecito.
 I wrote this document so anyone could reuse, adapt, and share it freely, as long as they
 share it under the same license and credit the original author.
 
-![License: [Creative Commons](https://creativecommons.org/licenses/by-sa/4.0/deed.es).](/images/fig-licencia.png){#fig-licencia}
-
-::: {.figure-lang-note}
-The text in this figure is in Spanish.
-:::
+![License: [Creative Commons](https://creativecommons.org/licenses/by-sa/4.0/deed.es). Figure text translated from the Spanish.](/images/en/fig-licencia.png){#fig-licencia}
 
 ## Version {.unnumbered}
 

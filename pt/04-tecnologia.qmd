@@ -178,11 +178,7 @@ território, mas acaba reduzido a um remendo de software, subordinado às regras
 aplicação da vez, seja ela desenvolvida pela prefeitura ou adquirida de terceiros na
 forma de um pacote de software.
 
-![A IDE municipal como fonte de dados. Fonte: elaboração própria com o auxílio de inteligência artificial generativa (Google).](/images/fig-4-4.png){#fig-4-4}
-
-::: {.figure-lang-note}
-O texto desta figura está em espanhol.
-:::
+![A IDE municipal como fonte de dados. Fonte: elaboração própria com o auxílio de inteligência artificial generativa (Google). Texto da figura traduzido do espanhol.](/images/pt/fig-4-4.png){#fig-4-4}
 
 ## Onde e como armazenar a informação geoespacial
 
@@ -206,11 +202,7 @@ informação por truncamento de campos, preserva a integridade das descrições
 administrativas e garante que diferentes programas de desktop interoperem sem
 dificuldade e sem exigir licenças de terceiros.
 
-![O formato tradicional Shapefile em comparação com o atual GeoPackage. Fonte: elaboração própria com o auxílio de inteligência artificial generativa (Google).](/images/fig-4-5.png){#fig-4-5}
-
-::: {.figure-lang-note}
-O texto desta figura está em espanhol.
-:::
+![O formato tradicional Shapefile em comparação com o atual GeoPackage. Fonte: elaboração própria com o auxílio de inteligência artificial generativa (Google). Texto da figura traduzido do espanhol.](/images/pt/fig-4-5.png){#fig-4-5}
 
 Nem toda informação produzida pelas secretarias municipais já vem com uma geometria
 explícita. Várias áreas administrativas mantêm em planilhas eletrônicas convencionais
@@ -235,11 +227,7 @@ um ambiente robusto de armazenamento para vários usuários, com controle detalh
 permissões, controle de transações e capacidade de executar consultas espaciais
 complexas diretamente no servidor.
 
-![No meio “geo” que usa software livre e de código aberto (FOSS), o padrão para bancos de dados é o PostgreSQL com a extensão espacial PostGIS. Fonte: elaboração própria com o auxílio de inteligência artificial generativa (Google).](/images/fig-4-6.png){#fig-4-6}
-
-::: {.figure-lang-note}
-O texto desta figura está em espanhol.
-:::
+![No meio “geo” que usa software livre e de código aberto (FOSS), o padrão para bancos de dados é o PostgreSQL com a extensão espacial PostGIS. Fonte: elaboração própria com o auxílio de inteligência artificial generativa (Google). Texto da figura traduzido do espanhol.](/images/pt/fig-4-6.png){#fig-4-6}
 
 A estrutura de cada tabela no PostGIS ou no GeoPackage deve seguir as definições do
 catálogo de objetos geográficos do município. Isso mantém os nomes dos campos e os
@@ -395,11 +383,7 @@ de identidade argentino (DNI) do titular e mapas epidemiológicos com dados pont
 identifiquem o paciente. Se houver dúvida sobre o caráter sensível de um dado a
 publicar, recomenda-se que o município procure orientação jurídica.
 
-![Exemplos de dados abertos e dados de acesso restrito. Fonte: elaboração própria com o auxílio de inteligência artificial generativa (Google).](/images/fig-4-11.png){#fig-4-11}
-
-::: {.figure-lang-note}
-O texto desta figura está em espanhol.
-:::
+![Exemplos de dados abertos e dados de acesso restrito. Fonte: elaboração própria com o auxílio de inteligência artificial generativa (Google). Texto da figura traduzido do espanhol.](/images/pt/fig-4-11.png){#fig-4-11}
 
 A agregação territorial permite conciliar transparência e privacidade e manter a
 informação acessível. É preciso manter os dados sensíveis sob custódia rigorosa no banco
@@ -425,11 +409,7 @@ Depois de definir quais dados são públicos e abertos, é possível escolher a 
 conjuntos de dados que serão publicados na IDE. Para os geodados, destacam-se duas
 famílias de licenças consolidadas, Creative Commons (CC) e Open Data Commons (ODC).
 
-![Comparação entre as duas famílias de licenças de dados recomendadas para uma IDE. Fonte: elaboração própria com o auxílio de inteligência artificial generativa (Google).](/images/fig-4-12.png){#fig-4-12}
-
-::: {.figure-lang-note}
-O texto desta figura está em espanhol.
-:::
+![Comparação entre as duas famílias de licenças de dados recomendadas para uma IDE. Fonte: elaboração própria com o auxílio de inteligência artificial generativa (Google). Texto da figura traduzido do espanhol.](/images/pt/fig-4-12.png){#fig-4-12}
 
 **Creative Commons**
 
@@ -543,11 +523,7 @@ desenvolver software, esse arranjo dá controle total sobre o desempenho do sist
 flexibilidade para personalizar as interfaces institucionais e condições de integrar a
 cartografia aos sistemas que a administração municipal já usa.
 
-![Duas opções de stack tecnológico para uma IDE. Essas soluções são implantadas em servidores [GNU/Linux](https://es.wikipedia.org/wiki/GNU/Linux), geralmente com o uso de contêineres, por exemplo, com [Docker](https://www.docker.com/). Fonte: edição própria com ícones obtidos dos sites das respectivas soluções.](/images/fig-4-13.png){#fig-4-13}
-
-::: {.figure-lang-note}
-O texto desta figura está em espanhol.
-:::
+![Duas opções de stack tecnológico para uma IDE. Essas soluções são implantadas em servidores [GNU/Linux](https://es.wikipedia.org/wiki/GNU/Linux), geralmente com o uso de contêineres, por exemplo, com [Docker](https://www.docker.com/). Fonte: edição própria com ícones obtidos dos sites das respectivas soluções. Texto da figura traduzido do espanhol.](/images/pt/fig-4-13.png){#fig-4-13}
 
 ### Stack na nuvem
 
@@ -643,11 +619,7 @@ a administração de usuários e a governança do catálogo de conteúdos. Sem e
 compromisso com a equipe técnica, a plataforma se degrada rapidamente e o investimento
 em tecnologia acaba sendo em vão.
 
-![A sustentabilidade pode ser representada pela solidez das políticas de Estado ao longo do tempo. As IDEs seguem a mesma lógica. Fonte: elaboração própria com o auxílio de inteligência artificial generativa (Google).](/images/fig-4-16.png){#fig-4-16}
-
-::: {.figure-lang-note}
-O texto desta figura está em espanhol.
-:::
+![A sustentabilidade pode ser representada pela solidez das políticas de Estado ao longo do tempo. As IDEs seguem a mesma lógica. Fonte: elaboração própria com o auxílio de inteligência artificial generativa (Google). Texto da figura traduzido do espanhol.](/images/pt/fig-4-16.png){#fig-4-16}
 
 ## OpenStreetMap como banco de dados para uma IDE {#sec-osm}
 

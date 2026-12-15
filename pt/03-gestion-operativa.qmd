@@ -55,11 +55,7 @@ responsabilidades distintas:
 3. Usuários internos de consulta: servidores e gestores que usam as informações para
    tomar decisões no dia a dia.
 
-![Engrenagens operacionais de uma IDE. Fonte: elaboração própria com o auxílio de inteligência artificial generativa (OpenAI).](/images/fig-3-1.png){#fig-3-1}
-
-::: {.figure-lang-note}
-O texto desta figura está em espanhol.
-:::
+![Engrenagens operacionais de uma IDE. Fonte: elaboração própria com o auxílio de inteligência artificial generativa (OpenAI). Texto da figura traduzido do espanhol.](/images/pt/fig-3-1.png){#fig-3-1}
 
 Vale um alerta. Contratar especialistas em grande número foge à realidade do orçamento
 municipal. O caminho viável é preparar as equipes técnicas e administrativas para novas
@@ -153,11 +149,7 @@ de circulação e as restrições de trânsito.
 **População e demografia:** organiza as informações estatísticas georreferenciadas de
 censos, pesquisas domiciliares e projeções de crescimento demográfico.
 
-![Possíveis eixos ou categorias para uma IDE local. Fonte: elaboração própria com o auxílio de inteligência artificial generativa (Google).](/images/fig-3-2.png){#fig-3-2}
-
-::: {.figure-lang-note}
-O texto desta figura está em espanhol.
-:::
+![Possíveis eixos ou categorias para uma IDE local. Fonte: elaboração própria com o auxílio de inteligência artificial generativa (Google). Texto da figura traduzido do espanhol.](/images/pt/fig-3-2.png){#fig-3-2}
 
 Antes de tudo, é preciso entender que tentar abarcar tudo de uma vez é o caminho mais
 direto para o colapso operacional. Apresentar essa classificação não significa que a
@@ -185,11 +177,7 @@ cadastro territorial, saúde pública, educação, segurança, finanças municip
 ambiente, mobilidade ou demografia, são apenas exemplos para orientar o início do
 trabalho. A lista admite outros temas e não pretende esgotá-los.
 
-![Uma forma possível de organizar os primeiros dados é priorizar a base territorial para dar mais precisão geográfica aos demais dados espaciais. Fonte: elaboração própria com ícones do [SVG Repo](https://www.svgrepo.com/collection/lightning-standart-design-icons/).](/images/fig-3-3.png){#fig-3-3}
-
-::: {.figure-lang-note}
-O texto desta figura está em espanhol.
-:::
+![Uma forma possível de organizar os primeiros dados é priorizar a base territorial para dar mais precisão geográfica aos demais dados espaciais. Fonte: elaboração própria com ícones do [SVG Repo](https://www.svgrepo.com/collection/lightning-standart-design-icons/). Texto da figura traduzido do espanhol.](/images/pt/fig-3-3.png){#fig-3-3}
 
 Na prática, o primeiro passo é consolidar os dados cadastrais e viários que darão
 suporte às demais camadas. Nesse percurso, o município não deve reinventar a roda nem
@@ -314,11 +302,7 @@ rascunho para o banco de dados de produção, a equipe técnica deve aplicar reg
 validação lógica com as ferramentas nativas do cliente SIG ou do mecanismo do banco de
 dados.
 
-![Ilustração de erros frequentes na produção de dados espaciais. Fonte: elaboração própria com o auxílio de inteligência artificial generativa (Google).](/images/fig-3-4.png){#fig-3-4}
-
-::: {.figure-lang-note}
-O texto desta figura está em espanhol.
-:::
+![Ilustração de erros frequentes na produção de dados espaciais. Fonte: elaboração própria com o auxílio de inteligência artificial generativa (Google). Texto da figura traduzido do espanhol.](/images/pt/fig-3-4.png){#fig-3-4}
 
 A auditoria técnica é um procedimento operacional padrão de manutenção. Ela precisa se
 repetir ao longo do projeto. Atribuir formalmente o controle de qualidade ao coordenador
