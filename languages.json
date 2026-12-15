@@ -1,14 +1,23 @@
 [
   {
     "code": "es",
-    "label": "Español"
+    "label": "Español",
+    "title": "Infraestructura de Datos Espaciales para Gobiernos Locales",
+    "read": "Leer el libro",
+    "note": "Edición original"
   },
   {
     "code": "en",
-    "label": "English"
+    "label": "English",
+    "title": "Spatial Data Infrastructure for Local Governments",
+    "read": "Read the book",
+    "note": "Translation"
   },
   {
     "code": "pt",
-    "label": "Português"
+    "label": "Português",
+    "title": "Infraestrutura de dados espaciais para governos locais",
+    "read": "Ler o livro",
+    "note": "Tradução"
   }
 ]

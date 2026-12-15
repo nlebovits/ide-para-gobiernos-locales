@@ -64,10 +64,23 @@ def main():
     )
 
     # 4. Language list.
-    langs.append({"code": code, "label": label, "draft": True})
+    # title, read, and note label the edition's card on the landing page.
+    # They start in Spanish; translate them with the edition.
+    spanish = next(l for l in langs if l["code"] == SOURCE)
+    langs.append(
+        {
+            "code": code,
+            "label": label,
+            "title": spanish["title"],
+            "read": spanish["read"],
+            "note": "Translation",
+            "draft": True,
+        }
+    )
     (ROOT / "languages.json").write_text(json.dumps(langs, indent=2, ensure_ascii=False) + "\n")
 
-    print(f"Added {code}. Translate the files in {code}/, then the titles in _quarto-{code}.yml.")
+    print(f"Added {code}. Translate the files in {code}/, the titles in _quarto-{code}.yml,")
+    print(f"and the title, read, and note fields for {code} in languages.json.")
     print(f"Preview with: quarto preview --profile {code}")
 
 
