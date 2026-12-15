@@ -106,6 +106,35 @@ figcaption,
   border-radius: 6px;
 }
 
+// Sidebar tools (language, GitHub, dark mode): a row of their own under
+// the title, larger than Quarto's default, evenly spaced.
+.sidebar-title .sidebar-tools-main {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  margin-top: 0.65rem;
+}
+
+.sidebar-navigation .sidebar-tools-main .quarto-navigation-tool {
+  display: inline-flex;
+  align-items: center;
+  padding: 0 !important;
+  font-size: 1.1rem;
+  line-height: 1;
+  opacity: 0.75;
+  &:hover {
+    opacity: 1;
+    color: $primary;
+  }
+}
+
+.sidebar-tools-main .quarto-color-scheme-toggle .bi::before {
+  width: 1.25rem;
+  height: 1.25rem;
+  background-size: 1.25rem 1.25rem;
+  vertical-align: middle;
+}
+
 // Language menu: a translate icon among the sidebar tools.
 .lang-menu {
   display: inline-block;
