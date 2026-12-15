@@ -5,7 +5,7 @@ lang: en-US
 
 book:
   title: "Spatial Data Infrastructure for Local Governments"
-  subtitle: "A roadmap for the first steps in building a municipal SDI"
+  subtitle: "A Roadmap for Getting a Municipal SDI off the Ground"
   site-url: https://nlebovits.github.io/ide-para-gobiernos-locales/en/
   chapters:
     - index.qmd
@@ -19,4 +19,4 @@ book:
     - en/referencias.qmd
 
 # Heading of the home page (index.qmd).
-home-title: "Abstract"
+home-title: "Summary"
