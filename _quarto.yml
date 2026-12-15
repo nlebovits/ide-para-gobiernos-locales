@@ -36,9 +36,8 @@ nocite: |
 format:
   html:
     theme:
-      light: cosmo
-      dark: darkly
-    css: styles.css
+      light: [cosmo, theme.scss]
+      dark: [darkly, theme.scss, theme-dark.scss]
     toc: true
     number-sections: true
     lightbox: auto
