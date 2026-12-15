@@ -11,8 +11,8 @@ beyond its own bureaucracy and make strategic agreements with local partners and
 organizations that work at broader geographic scales.
 
 Locally, working with cooperatives or private utility concessionaires is essential if
-the municipality is to add layers for the water, sewer, electricity, and gas networks
-that shape urban development and growth. Depending on the municipality, companies or
+the municipality is to add layers for the water, sewer, power, and gas networks that
+shape urban development and growth. Depending on the municipality, companies or
 cooperatives may also provide trash collection, public transit, internet access, and
 landline and mobile phone service. All those services contribute to residents’ quality
 of life.
@@ -27,8 +27,8 @@ and statistical agencies, including agricultural and industrial institutes, give
 municipality high-precision layers for context. That saves the municipality from wasting
 resources trying to replicate work it can’t do on its own.
 
-Opening the SDI to the education system is another effective way to show what day-to-day
-work with geographic data looks like when the data is published openly and free of
+Opening the SDI to the education system is another effective way to show how the
+municipality works day to day with geographic data it publishes openly and free of
 charge. When you approach universities, teacher training colleges, and secondary schools
 with programs or courses tied to the local area, go beyond publicity and build working
 partnerships that benefit both sides. Using the municipal platform to teach local
@@ -62,12 +62,12 @@ ordinance while the platform is still a proposal on paper. Legislating for a sys
 does not yet exist produces rules with no practical effect and does nothing to ensure
 that the system will work.
 
-An ordinance passed by the municipal council and backed by an implementing decree *is
-effective only once the SDI has proven itself in practice, with validated data and
-interdepartmental workflows already under way*. At that point, the ordinance protects
-the progress already made. It requires departments to share data, assigns formal
-responsibility for data custody, and protects the infrastructure through political
-changes.
+An ordinance to formalize the SDI, passed by the municipal council and backed by an
+implementing decree, *is effective only once the SDI has proven itself in practice, with
+validated data and interdepartmental workflows already under way*. At that point, the
+ordinance protects the progress already made. It requires departments to share data,
+assigns formal responsibility for data custody, and protects the infrastructure through
+political changes.
 
 The better way to give the SDI legal standing is for the municipal executive branch to
 champion a municipal ordinance backed by consensus among the council blocs in the local
@@ -123,15 +123,15 @@ The text in this figure is in Spanish.
 :::
 
 It makes sense that this vision is emerging in a world full of sensors and real-time
-information, where people cannot make sense of such vast amounts of data on their own.
-Think of GKI as a conceptual framework that is still taking shape. There’s no finished
+information, where people can’t make sense of such vast amounts of data on their own.
+Think of GKI as a conceptual framework that’s still taking shape, with no finished
 product or ready-made recipe to apply.
 
 GKI calls for a shift from static map viewers to a dynamic system built around
 predictive analytics, automated data flows through application programming interfaces
-(APIs), the Semantic Web, and the ability to answer questions in natural language. On
-governance, GKI has no need to reinvent the wheel. It builds directly on the nine
-strategic pathways of the United Nations Integrated Geospatial Information Framework
+(APIs), the Semantic Web, and the ability to answer questions in natural language. For
+governance, GKI builds directly on the nine strategic pathways of the United Nations
+Integrated Geospatial Information Framework
 ([UN-IGIF](https://www.cepal.org/sites/default/files/presentations/igif-vias-estrategicas-cuba_cepal-abr2024.pdf)).
 A solid SDI is therefore an absolute prerequisite for GKI. Trying to jump straight to AI
 or have systems use contextual information automatically before putting normalized
@@ -144,11 +144,10 @@ custody in place is a technocratic fantasy.
 The text in this figure is in Spanish.
 :::
 
-Finally, GKI opens the door to establishing more advanced environments, including
-digital twins[^5] and integration with building information modeling (BIM).[^6] These
-tools are beyond the scope of a local government that is just starting to build an SDI.
-Once the municipal SDI reaches technical and institutional maturity, it could naturally
-evolve toward those more advanced environments.
+GKI also opens the door to more advanced applications, including digital twins[^5] and
+integration with building information modeling (BIM).[^6] These tools are beyond the
+scope of a municipal SDI in its early stages. Once the SDI reaches technical and
+institutional maturity, it could evolve naturally to support them.
 
 [^1]: “Publish or perish” comes from English-speaking academia. It caught on in the
     mid-twentieth century as a way to describe the pressure on scientists to keep

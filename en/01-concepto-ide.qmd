@@ -65,7 +65,7 @@ platforms can use. That openness must extend beyond the municipal administration
 public, outside agencies, and institutions that need timely access to data in a form
 they can consult or reuse.
 
-That brings us to another of IDERA’s key points.
+IDERA puts that broader purpose this way.
 
 *“SDIs provide a basis for finding, evaluating, and using geographic information. They
 serve users and producers at all levels of public administration, in businesses,
@@ -100,9 +100,9 @@ The text in this figure is in Spanish.
 :::
 
 The hierarchy runs from global and national SDIs near the top to local and corporate
-SDIs at the base. A designated organization manages each one. The levels are meant to
-coordinate without imposing a chain of command. Each node is responsible for making the
-geospatial resources in its sphere of operation visible, interoperable, and available.
+SDIs at the base. A designated organization manages each one. The levels must coordinate
+without imposing a chain of command. Each node is responsible for making the geospatial
+resources in its sphere of operation visible, interoperable, and available.
 
 Being at the base of the pyramid gives municipal administrations a crucial role. *The
 municipality is the institution with the closest ties to the area it serves.* That makes
@@ -197,8 +197,8 @@ this behavior.
   coined this term for the tendency of certain actors or agencies to hoard data as if it
   were their private domain.
 
-What does that look like in practice? The public and officials trying to get things done
-inside their own institutions both run into behaviors like these.
+How does data gatekeeping play out? It gets in the way of residents and of officials
+trying to get things done inside their own institutions.
 
 - Organizational silos and information asymmetry. In public administration today,
   organizations are fragmented into silos. When those silos deliberately withhold data,
@@ -211,10 +211,10 @@ inside their own institutions both run into behaviors like these.
   records or up-to-date databases.
 
 - Administrative silence and routine extensions. Offices routinely run out the clock on
-  statutory response deadlines and extend them on grounds of supposed “technical
-  complexity,” counting on applicants to give up or forget. They may also send residents
-  from counter to counter, claiming that the information belongs to another department,
-  division, or internal office and fragmenting access in the process.
+  statutory response deadlines and extend them by citing “technical complexity” where
+  there is none, counting on applicants to give up or forget. They may also send
+  residents from counter to counter, claiming that the information belongs to another
+  department, division, or internal office and fragmenting access in the process.
 
 - Data delivered in formats that prevent reuse. Offices provide information as
   low-resolution scans in Portable Document Format (PDF), images, or printouts. Those
@@ -248,11 +248,11 @@ has to go through a formal process on paper or make inquiries in person just to 
 where the underground cables run. Where regulations restrict access, the SDI can limit
 what the general public sees. The municipality’s technical teams must still have full
 access to the data in a form they can use across systems. Once the power network layer
-is available in a GIS, Water and Sewer Works can see any underground utility conflicts
-right away from the office and plan “work that avoids existing utilities.” That prevents
-accidental damage, cost overruns, and unnecessary delays. The municipality can also
-release the nonsensitive portion through a web map viewer where the public can access it
-online.
+is available in a GIS, Water and Sewer Services can see any underground utility
+conflicts right away from the office and plan “work that avoids existing utilities.”
+That prevents accidental damage, cost overruns, and unnecessary delays. The municipality
+can also release the nonsensitive portion through a web map viewer where the public can
+access it online.
 
 ![Cartoon of the water line example. An official tries to repair a leak “blind,” with buried power lines running through the site. Source: Created by the author with generative AI assistance (Google and OpenAI).](/images/fig-1-5.png){#fig-1-5}
 

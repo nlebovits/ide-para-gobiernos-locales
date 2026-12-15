@@ -1,7 +1,7 @@
 # Governance model {#sec-gobernanza}
 
-This chapter looks at how to govern a spatial data infrastructure (SDI) and what to
-consider before getting into the more technical work.
+Before we get into the more technical work, let’s consider how to govern a spatial data
+infrastructure (SDI).
 
 ## Deciding how to organize
 
@@ -88,7 +88,7 @@ circumstances at hand. When local administrations start building an SDI, they ra
 have a clear enough picture to weigh their ambitions against their actual operational
 capacity.
 
-In practice, the initiative usually starts in one of two places in the organization[^4].
+The initiative usually comes from one of two groups[^4].
 
 - *Driven by political leadership (top-down).* Senior officials order the creation of an
   SDI to follow the example of other administrations. They see a political opportunity
@@ -109,13 +109,13 @@ In municipal government, a few common circumstances shape that choice.
 - Availability and experience of specialist staff. Smaller municipalities and those with
   tight budgets often have so few specialists that they have to start with a centralized
   model. These setups typically run with a bare-bones team of one or two GIS
-  technicians, a system administrator to run the infrastructure, and a coordinator who
-  works across the institution. The same people often handle both operations and
+  technicians, a system administrator to run the infrastructure, and an SDI coordinator
+  who works across departments. The same people often handle both operations and
   communication. Getting a model like this to work often takes several years. The
   municipality needs time to develop the SDI, train staff, and establish internal
   practices that will last. Updating and publishing data through the SDI requires the
-  coordination office and municipal departments to set up well-organized, standardized
-  channels for communicating with each other.
+  SDI coordination office and municipal departments to set up well-organized,
+  standardized communication channels.
 
 - Institutional structure and autonomy. A decentralized model makes sense when the local
   administration is divided into distinct departments that have their own technical
@@ -131,7 +131,8 @@ In municipal government, a few common circumstances shape that choice.
   their own needs. They start out with no plan to publish the data they produce. A
   classic example is the Cadastral Office digitizing the municipality’s parcel map
   solely for tax purposes and land use planning. It’s valuable technical work done for
-  internal use, yet the rest of the administration needs that layer as its basemap.
+  internal use. That same layer is the essential basemap for the rest of the
+  administration.
 
 If other departments follow suit, a decentralized, federated model takes shape.
 Otherwise, the office with the strongest technical capabilities can temporarily take
@@ -147,7 +148,7 @@ technical capacity.
 ## Sustaining, learning from, and adapting the model
 
 The right governance model depends on the circumstances of the local administration.
-Experience in municipal government shows recurring biases and pitfalls that can
+I’ve seen the same assumptions and pitfalls recur in municipal government, and they can
 determine whether an SDI succeeds or is abandoned.
 
 An SDI can fail when a political initiative has no roots in the municipality’s technical
@@ -195,8 +196,8 @@ different.
     systems that need to balance political authority and operational capacity, see
     @olaya2014.
 
-[^5]: See [GeoNode](https://geonode.org/). It is an integrated FOSS platform designed to
-    catalog, manage, and serve geospatial data in SDIs.
+[^5]: See [GeoNode](https://geonode.org/). It’s an integrated FOSS platform for
+    cataloging, managing, and serving geospatial data in SDIs.
 
 [^6]: The Integrated Geospatial Information Framework
     ([UN-IGIF](https://www.un.org/globalgeospatial/en/united-nations-integrated-geospatial-information-framework-un-igif)),
@@ -216,7 +217,6 @@ different.
     policies.
 
 [^8]: Proprietary software restricts users’ access to the source code and their ability
-    to modify it. Free and open-source software makes the code publicly available for
-    anyone to use, study, and improve collaboratively under various types of licenses.
-    See
+    to modify it. FOSS makes the code publicly available for anyone to use, study, and
+    improve collaboratively under various types of licenses. See
     [Wikipedia](https://es.wikipedia.org/wiki/Software_libre_y_de_c%C3%B3digo_abierto).

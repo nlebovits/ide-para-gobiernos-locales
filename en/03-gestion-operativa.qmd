@@ -1,17 +1,16 @@
 # Day-to-day operations {#sec-gestion-operativa}
 
 Once the governance model and organizational structure are in place, the challenge for a
-municipal spatial data infrastructure (SDI) inevitably shifts to the day-to-day work of
-managing geographic information. The institutional arrangements make a difference only
-if staff follow agreed methods to produce, standardize, and update their data.
+municipal spatial data infrastructure (SDI) inevitably shifts to managing geographic
+information day to day. The institutional arrangements make a difference only if staff
+follow agreed methods to produce, standardize, and update their data.
 
-This chapter looks at how to run a local SDI day to day. The aim is to turn scattered
-municipal data that come in different forms and are often disconnected into
-standardized, reliable, interoperable spatial information. We’ll look at how to set
-standards across the organization, how departments communicate, and how to organize
-day-to-day work with a geographic information system (GIS). These practices are
-essential to keeping information about the municipality current and useful for public
-decision-making.
+Running a local SDI means bringing together municipal data from disparate, often
+disconnected sources and turning them into standardized, reliable, interoperable spatial
+information. We’ll look at how to set standards across the organization, how departments
+communicate, and how to organize daily work with a geographic information system (GIS).
+These practices are essential to keeping information about the municipality current and
+useful for public decision-making.
 
 Traditional manuals put technology purchases ahead of the way the work is organized. In
 this chapter, we’ll start with how to structure spatial data, how to govern it, and what
@@ -31,10 +30,9 @@ influence or visibility. Municipal leadership needs to show an immediate benefit
 day-to-day work. When a department opens up its data, it must get back layers that other
 offices have processed and that make its own work easier. Put clear procedures in place
 for two-way data sharing so departments can show that they’re genuinely contributing to
-the project. The strongest incentive to keep entering data is seeing a direct benefit.
-Each department needs to see how the effort it puts into georeferencing its data makes
-its own work easier and more effective. Otherwise, staff may see it as just another
-administrative requirement.
+the project. The strongest incentive for departments to keep entering data is seeing how
+georeferencing it makes their own work easier and more effective. Otherwise, staff may
+see it as just another administrative requirement.
 
 ### Roles, users, and training
 
@@ -76,14 +74,14 @@ Municipalities need to work with others to adopt good practices, standardize pro
 and keep their rules up to date. To learn faster, they need to take an active part in
 both formal and informal peer networks.
 
-It makes sense to join the organizations that coordinate SDI work at the provincial and
-national levels[^2]. By joining their technical working groups, municipalities gain
-access to current standards and can compare their own practices with solutions other
-municipalities have already tested. Attending SDI events regularly serves two purposes.
-Early on, it’s almost all learning. The local government gets training and know-how
-directly from these events. As the local SDI becomes established, those events give the
-municipality a place to show its progress and train people who are just starting to
-build local SDIs of their own.
+Join the organizations that coordinate SDI work at the provincial and national
+levels[^2]. Their technical working groups give municipalities access to current
+standards and let them compare their practices with solutions other municipalities have
+already tested. Attending SDI events regularly serves two purposes. Early on, it’s
+almost all learning. The local government gets training and know-how directly from these
+events. As the local SDI becomes established, those events give the municipality a place
+to show its progress and train people who are just starting to build local SDIs of their
+own.
 
 Alongside those formal networks, open, informal communities such as local
 [Geoinquietos](https://geoinquietos.org/) groups and geospatial forums for free and
@@ -178,9 +176,9 @@ The text in this figure is in Spanish.
 
 Build in stages around a solid base of parcel and street data. There’s no need for a
 municipality to reinvent the wheel or assume it’s starting from scratch. Use existing
-data, such as the collaborative mapping from OpenStreetMap[^5] or vector datasets from
-provincial and national governments, to put a working base in place quickly. Then add
-the municipality’s own information over time.
+data, such as the collaborative mapping from OSM[^5] or vector datasets from provincial
+and national governments, to put a working base in place quickly. Then add the
+municipality’s own information over time.
 
 Whatever organizational model and data priorities you choose, technical maturity and
 political buy-in will vary from department to department. Start with the offices that
@@ -206,12 +204,11 @@ centralize the work of setting these common rules under the SDI coordinator. The
 coordinator keeps the structure consistent without overburdening the editing nodes in
 each department.
 
-There’s no need to reinvent the wheel. Use established catalogs as references, such as
-the [feature catalog from Argentina’s Spatial Data Infrastructure
+Start from an established catalog, such as the [feature catalog from Argentina’s Spatial
+Data Infrastructure
 (IDERA)](https://www.idera.gob.ar/index.php/recursos/catalogo-de-og-y-dbyf) or the
-catalog of the relevant provincial SDI. Adapt them where they fall short of local
-needs[^6]. The table shows how different geometry types fit into the same classification
-system.
+catalog of the relevant provincial SDI. Adapt it to meet local needs[^6]. The table
+shows how different geometry types fit into the same classification system.
 
   | Feature name                       | IDERA code | Class                | Subclass         | Geometry | Short definition                                                                                                                                             |
   | ---                                | ---        | ---                  | ---              | ---      | ---                                                                                                                                                          |
@@ -306,8 +303,7 @@ review and reprocessing.
     backend, as well as general system administration tasks.
 
 [^2]: In Argentina, for example, there’s Buenos Aires Province’s Spatial Data
-    Infrastructure (IDEBA) at the provincial level and Argentina’s Spatial Data
-    Infrastructure (IDERA) at the federal level.
+    Infrastructure (IDEBA) at the provincial level and IDERA at the federal level.
 
 [^3]: See [OpenStreetMap](https://www.openstreetmap.org), a project we cover in its own
     section ([-@sec-osm]) in this book.
@@ -315,9 +311,9 @@ review and reprocessing.
 [^4]: See [IDERA’s
     DByF](https://www.idera.gob.ar/images/stories/downloads/catalogo/Descripci%C3%B3n_DByF_IDERA_V2.1.pdf).
 
-[^5]: As we noted earlier, “[OpenStreetMap as a database for an
-    SDI](04-tecnologia.qmd#sec-osm)” explains how to use this open data in your own work
-    and how to contribute to the collaborative mapping project.
+[^5]: “[OpenStreetMap as a database for an SDI](04-tecnologia.qmd#sec-osm)” explains how
+    to use this open data in your own work and how to contribute to the collaborative
+    mapping project.
 
 [^6]: In Argentina, IDERA is updating its catalog to cover geographic features at the
     municipal level. The expanded catalog had yet to be published when this book came

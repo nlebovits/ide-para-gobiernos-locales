@@ -1,16 +1,16 @@
 # Closing remarks {.unnumbered}
 
-There’s no such thing as a perfect spatial data infrastructure (SDI). Getting hung up on
-every detail will stall the project. Get carried away and rush to publish empty spatial
-layers, and the quality of the final data will suffer because those layers won’t do what
-you designed them to do. A municipal SDI is a living, imperfect process that keeps
-evolving as the organization matures. You can’t hand it over as a finished product.
+There’s no such thing as a perfect spatial data infrastructure (SDI). Get hung up on
+every detail and the project will stall. Get carried away and rush to publish empty
+spatial layers, and the quality of the data will suffer. The layers won’t do what you
+designed them to do. A municipal SDI is a living, imperfect process that keeps evolving
+as the organization matures. You can’t hand it over as a finished product.
 
-This roadmap offers a way to think through the work and leaves room for judgment.
-Experience has shown that the approach works, and local realities will set their own
-rules. The resources, political urgency, and technical capacity in each municipality
-will determine which steps come first. What matters is keeping your strategy coherent
-and your goals clear and realistic, even if you depart from the roadmap.
+Use this roadmap to organize the work and leave room for judgment. Experience has shown
+that the approach works. Local conditions will set rules of their own. The resources,
+political urgency, and technical capacity in each municipality will determine which
+steps come first. What matters is keeping your strategy coherent and your goals clear
+and realistic, even if you depart from the roadmap.
 
 In local government, the temptation to “reinvent the wheel” often comes at a steep cost.
 You’ll inevitably learn many lessons by trial and error. A guide based on past
@@ -23,9 +23,9 @@ guarantees nothing without an explicit political commitment. Technology provides
 structure to run the system. The political decision to back it makes it viable and gives
 it staying power.
 
-Finally, setting up a municipal SDI is a complicated undertaking. It changes both the
-people who do the work and their communities in profound ways. Beyond the map viewers
-and servers, building the municipality’s spatial infrastructure establishes a public
-asset. It’s a tool for transparency and an institutional legacy for residents and future
+Setting up a municipal SDI is a complicated undertaking. It changes both the people who
+do the work and their communities in profound ways. Beyond the map viewers and servers,
+building the municipality’s spatial infrastructure establishes a public asset. It’s a
+tool for transparency and an institutional legacy for residents and future
 administrations. I wish each municipal team that takes this on every success and the
 energy to keep going.

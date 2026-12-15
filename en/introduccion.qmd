@@ -7,9 +7,9 @@ help municipalities take the first steps toward building a spatial data infrastr
 Over the years, I’ve fielded countless questions from local government representatives
 at presentations and forums I attend, both online and in person. Here are some that
 often come up. How do we get started? What skills do we need on staff, and how much
-should we budget? What IT infrastructure or “hardware” do we need? What workflows should
-we put in place? How do we collect and update data day to day? Do municipal departments
-actually pitch in with data entry? And what do we use an SDI for, anyway?
+should we budget? What technical infrastructure or “hardware” do we need? What workflows
+should we put in place? How do we collect and update data day to day? Do municipal
+departments actually pitch in with data entry? And what do we use an SDI for, anyway?
 
 The questions are varied, but the answers often overlap. I decided to put what I’ve
 learned in practice into a guide grounded in the relevant regulations and standards. You
@@ -23,11 +23,11 @@ Today, we demand transparency and open data from public institutions. An SDI ful
 that democratic mandate for spatial datasets by structuring them according to rules and
 standards that make them interoperable.
 
-What prompts a municipality to build an SDI? What’s really driving it? This book works
-through those questions in a way that policymakers and officials with a technical role
-can both use. It covers the basic concepts, choices about governance and institutional
-arrangements, day-to-day operations, software selection, and how to establish a platform
-that will last.
+What prompts a municipality to build an SDI? What’s really driving that decision? I’ve
+organized the book to help both policymakers and officials with technical roles work
+through those questions. It covers the basic concepts, choices about governance and
+institutional arrangements, day-to-day operations, software selection, and how to
+establish a platform that will last.
 
 This book is neither a substitute for the existing academic literature nor a
 prescriptive technical manual for setting up an SDI. I make no claim that it’s
@@ -35,6 +35,5 @@ exhaustive or infallible. I’ve distilled what I’ve learned from running an S
 that’s still ongoing and always open to improvement. This account is richer for the
 exchanges I’ve had with colleagues who paved the way. If these pages help guide a
 municipality’s decision or spare it an operational setback, they’ll have done their job.
-With that in mind, I’ll close with a recommendation about where to put your effort.
-Ultimately, the technology doesn’t determine whether an SDI succeeds. Success depends on
-persistence, training, and political commitment. All three are nonnegotiable.
+Technology alone can’t make an SDI succeed. In the end, success depends on persistence,
+training, and political commitment. All three are nonnegotiable.

@@ -16,8 +16,8 @@ decision-making, and municipal land use planning.
 To my sisters *Guillermina* and *Luciana*, who have been a guiding light in both my
 personal and academic life. To my supervisors at the Municipality of Pergamino,
 especially Andrea, who gave me the opportunity and responsibility of running the local
-SDI. And to the Geoinquietos, an exceptional group of people who generously shared their
-advice and what they had learned.
+SDI. And to the Geoinquietos, an exceptional community of geospatial peers who
+generously shared their advice and what they had learned.
 
 ## Dedication {.unnumbered}
 
@@ -44,7 +44,7 @@ infrastructure ([IDE Pergamino](http://ide.pergamino.gob.ar)).
 
 I got my start in the “geospatial world” around 2013, when I came across version 2 of
 *QGIS*. I’ve been learning about spatial data and remote sensing ever since, guided by
-the philosophy of open source. I love being part of a community, so I’m active in
+the open-source philosophy. I love being part of a community, so I’m active in
 [Geoinquietos de Argentina](https://t.me/geoinquietosar), the [QGIS
 Argentina](https://t.me/QgisArgentina) user group, and the [OpenStreetMap
 Argentina](https://t.me/osm_ar) collaborative mapping community. I believe knowledge

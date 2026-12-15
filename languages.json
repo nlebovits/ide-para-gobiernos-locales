@@ -5,7 +5,11 @@
   },
   {
     "code": "en",
-    "label": "English",
+    "label": "English"
+  },
+  {
+    "code": "pt",
+    "label": "Português",
     "draft": true
   }
 ]
