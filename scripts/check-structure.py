@@ -5,9 +5,12 @@ language listed in languages.json, with the same:
 
 - heading levels and heading attributes ({#sec-...}, {.unnumbered})
 - footnote labels, both references and definitions
-- figure and table IDs, and image paths
+- figure and table IDs, and image paths. An edition may use its own
+  version of an image, images/<lang>/<name>, in place of images/<name>.
 - cross-references (@sec-..., [-@sec-...]) and citations (@key)
 - link URLs
+
+Every image an edition references must exist.
 
 Languages marked "draft": true in languages.json are reported but do not
 fail the check, so a new translation can be merged while in progress.
@@ -34,14 +37,20 @@ def heading_shape(text):
     return shapes
 
 
-def features(text):
+def image_paths(body):
+    return re.findall(r"\]\((/images/[^)\s]+)\)", body)
+
+
+def features(text, code=SOURCE):
     body = re.sub(r"```.*?```", "", text, flags=re.S)
+    # A translated image (/images/<code>/x.png) stands for /images/x.png.
+    images = [p.replace(f"/images/{code}/", "/images/", 1) for p in image_paths(body)]
     return {
         "headings": heading_shape(body),
         "footnote refs": Counter(re.findall(r"(?<!^)(?<!\n)\[\^([^\]]+)\]", body)),
         "footnote defs": Counter(re.findall(r"^\[\^([^\]]+)\]:", body, re.M)),
         "figure/table IDs": Counter(re.findall(r"#((?:fig|tbl)-[\w-]+)", body)),
-        "image paths": Counter(re.findall(r"\]\((/images/[^)\s]+)\)", body)),
+        "image paths": Counter(images),
         "cross-references": Counter(re.findall(r"@((?:sec|fig|tbl)-[\w-]+)", body)),
         "citations": Counter(
             k for k in re.findall(r"(?<![\w.])@([A-Za-z][\w]*\d{4}[a-z]?)", body)
@@ -81,8 +90,12 @@ def main():
             if not dst_file.exists():
                 issues.append(f"{code}/{name}: file missing")
                 continue
-            for p in compare(features(src_file.read_text()), features(dst_file.read_text())):
+            text = dst_file.read_text()
+            for p in compare(features(src_file.read_text()), features(text, code)):
                 issues.append(f"{code}/{name}: {p}")
+            for img in image_paths(text):
+                if not (ROOT / img.lstrip("/")).exists():
+                    issues.append(f"{code}/{name}: image not found: {img}")
         if issues:
             print(f"== {label}: {len(issues)} problem(s)")
             for i in issues:
