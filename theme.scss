@@ -106,11 +106,12 @@ figcaption,
   border-radius: 6px;
 }
 
-// Sidebar tools (language, GitHub, dark mode): a row of their own under
-// the title, larger than Quarto's default, evenly spaced.
+// Sidebar tools (language, GitHub, dark mode): a centered row of their
+// own under the title, larger than Quarto's default, evenly spaced.
 .sidebar-title .sidebar-tools-main {
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: 0.9rem;
   margin-top: 0.65rem;
 }
