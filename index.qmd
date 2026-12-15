@@ -13,3 +13,7 @@ being rendered. Edit the text in <lang>/_index.qmd, not here.
 ::: {.content-visible when-profile="en"}
 {{< include en/_index.qmd >}}
 :::
+
+::: {.content-visible when-profile="pt"}
+{{< include pt/_index.qmd >}}
+:::

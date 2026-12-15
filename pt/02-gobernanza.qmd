@@ -1,0 +1,239 @@
+# Modelo de governança {#sec-gobernanza}
+
+Neste capítulo, vamos tratar da governança de uma infraestrutura de dados espaciais
+(IDE) e esclarecer alguns critérios a considerar antes de entrar nas questões mais
+técnicas.
+
+## A decisão de se organizar
+
+Para entender por que o governo local precisa chegar a um acordo sobre sua estrutura
+institucional, vale examinar como a Infraestrutura de Dados Espaciais da República
+Argentina (IDERA)[^1] descreve a organização de uma IDE.
+
+*“As IDEs surgem para compartilhar dados espaciais e serviços que possam ser usados por
+qualquer tipo de usuário e em todo tipo de aplicação. Como vários atores participam do
+desenvolvimento e da manutenção das IDEs, é preciso criar uma estrutura organizacional
+hierárquica, com diferentes níveis e uma série de nós interligados. Cada nó é um ator
+nessa estrutura virtual e produz ou fornece informações georreferenciadas em formatos
+interoperáveis. Um projeto de IDE se concretiza principalmente por meio de um geoportal,
+a porta de acesso à informação geográfica na rede.”*
+
+Quando trazemos esse conceito para a escala municipal, montar a rede suscita um dilema.
+Organizar a IDE é um desafio estritamente técnico ou uma decisão eminentemente política?
+Quanto pesa cada aspecto em relação ao outro?
+
+É fácil cair na ilusão de que tudo se resolve pela via técnica e supor que a IDE é
+assunto exclusivo da área de “informática” ou “do setor municipal de Cadastro”. O
+resultado é uma estrutura frágil, pois só uma área puxa o trabalho, quando uma IDE
+precisa ser transversal e abranger vários temas. Também se pode cair na armadilha de
+confiar apenas na vontade política. Um decreto ou uma lei municipal (ordenanza) que
+mande “criar a IDE municipal” corre o risco de virar letra morta se não houver uma
+definição concreta de como ela vai funcionar, com papéis atribuídos em cada unidade
+administrativa e recursos para manter o fluxo de dados. A decisão de se organizar exige,
+portanto, equilibrar essas duas dimensões.
+
+## Modelos de organização
+
+A implantação de uma IDE envolve tanto um desafio técnico quanto uma decisão política e
+organizacional de primeira ordem. Antes de instalar qualquer software ou definir quais
+servidores usar, o município precisa responder a uma pergunta fundamental. Como vão
+funcionar os fluxos de trabalho e a governança da informação geográfica? O sucesso e a
+sustentabilidade da IDE ao longo do tempo dependem dessa resposta, que passa pela
+escolha entre dois modelos de gestão, o *centralizado* e o *descentralizado*.
+
+![Fonte: elaboração própria com o auxílio de inteligência artificial generativa (OpenAI).](/images/fig-2-1.png){#fig-2-1}
+
+::: {.figure-lang-note}
+O texto desta figura está em espanhol.
+:::
+
+### O modelo centralizado
+
+O modelo centralizado costuma ser adotado por municípios de médio porte[^2] ou pequenos
+que contam com equipes reduzidas, mas têm forte disciplina organizacional. Nesse
+arranjo, um único setor que atende a toda a administração assume todas as tarefas
+operacionais da IDE, da captura e limpeza dos dados à criação de metadados e à
+publicação final em plataformas públicas e abertas de dados espaciais.
+
+As demais áreas atuam apenas como provedoras de dados brutos, ou seja, de insumos
+alfanuméricos associados a dados espaciais. Por exemplo, quando é registrado um novo
+levantamento cadastral no território, o setor de Cadastro informa o dado ao setor da IDE
+pelos canais de comunicação já definidos. O setor central processa e padroniza os dados
+e atualiza a base cartográfica exibida no visualizador, para uso de Obras Públicas e de
+outras unidades administrativas.
+
+O modelo permite aproveitar melhor os poucos profissionais de perfil técnico do
+município e controlar de perto a qualidade e a padronização dos dados no banco. Ao mesmo
+tempo, sobrecarrega a equipe central, limita a capacidade de ampliar a operação e pode
+gerar gargalos operacionais se os canais de comunicação interna falharem. Nesse sentido,
+a estrutura centralizada responde a uma necessidade tática da fase inicial. À medida que
+a IDE se consolida e o município destina recursos à capacitação das equipes de cada
+área, o arranjo deve evoluir para o modelo descentralizado, em que cada área assume
+diretamente a produção, a atualização e a manutenção de suas camadas de informação.
+
+### O modelo descentralizado
+
+Municípios com orçamentos maiores, mais recursos e maturidade institucional suficiente
+costumam optar pelo modelo *descentralizado*. Nesse caso, o setor central da IDE se
+limita a um núcleo de coordenação e delega a produção e a edição da cartografia aos
+setores técnicos das próprias áreas. Cada área conta, assim, com uma equipe própria e
+capacitada, que usa as ferramentas de sistemas de informações geográficas (SIG)
+disponíveis no setor para editar suas camadas de informação com autonomia.
+
+Na estrutura administrativa, cabe então ao setor central da IDE dar apoio estratégico.
+Suas principais funções passam a ser capacitar continuamente os servidores municipais
+para o trabalho técnico, auditar o cumprimento dos padrões[^3] e administrar a
+infraestrutura web para publicar os serviços padronizados. O arranjo descentralizado
+alivia a carga de trabalho do setor de coordenação da IDE e estimula uma “cultura da
+informação espacial” em toda a administração pública. Ainda assim, é preciso ter forte
+apoio da direção para evitar que as secretarias se transformem em feudos de dados,
+ignorem os padrões comuns e voltem a isolar as informações municipais.
+
+## Como escolher um modelo
+
+A escolha de um modelo de organização pode resultar de planejamento deliberado ou, mais
+frequentemente, ser uma resposta às circunstâncias do momento. Quando começam a
+implantar uma IDE, as administrações locais raramente têm a clareza conceitual de que
+precisam para avaliar o que de fato querem alcançar diante da sua capacidade real de
+operação.
+
+Na prática, esse processo costuma começar de duas formas, conforme a direção que a
+iniciativa toma na hierarquia[^4].
+
+- *Por impulso político (top-down)*: As autoridades de maior escalão determinam a
+  criação da IDE com a intenção de reproduzir experiências que conheceram em outras
+  gestões municipais. Veem na IDE uma oportunidade política antes de avaliar sua
+  complexidade técnica e institucional.
+
+- *Por iniciativa técnico-administrativa (bottom-up)*: A demanda surge em unidades
+  operacionais específicas que percebem a necessidade de gerenciar dados espaciais com
+  ferramentas adequadas e reconhecem o valor estratégico de abrir a informação pública.
+
+![Como escolher um modelo. Fonte: elaboração própria com o auxílio de inteligência artificial generativa (OpenAI).](/images/fig-2-2.png){#fig-2-2}
+
+::: {.figure-lang-note}
+O texto desta figura está em espanhol.
+:::
+
+Três fatores ajudam a decidir qual modelo faz sentido no município.
+
+- Disponibilidade e maturidade do pessoal especializado. Nos municípios menores ou com
+  restrições orçamentárias, a falta de pessoal técnico especializado obriga a começar
+  pelo modelo centralizado. Essas estruturas costumam funcionar com equipes mínimas, de
+  um ou dois técnicos em SIG, um administrador de sistemas para cuidar da infraestrutura
+  e um coordenador institucional. Muitas vezes, as mesmas pessoas acumulam as funções
+  operacionais e de comunicação. Para que um modelo assim dê certo, normalmente são
+  necessários anos de desenvolvimento, capacitação e consolidação interna. Para
+  atualizar e publicar os dados na IDE, é preciso estabelecer canais de comunicação
+  padronizados e bem organizados entre o setor de coordenação da IDE e as áreas
+  municipais.
+
+- Estrutura e autonomia institucional. Quando a administração local se divide em
+  secretarias bem definidas, com capacidade técnica e iniciativa própria, convém optar
+  pelo modelo descentralizado. As secretarias gerenciam a representação de seus dados em
+  SIG de desktop ou SIG web, sobretudo se houver apoio político institucional para
+  destinar recursos específicos a cada área. Nesse arranjo, o núcleo central da IDE
+  administra plataformas de catálogo e geosserviços, como o GeoNode[^5]. Também gerencia
+  papéis, permissões de acesso e políticas de visibilidade sem interferir no
+  funcionamento interno de cada unidade administrativa, que decide como e quando
+  publicar seus dados.
+
+- Oportunidade técnica e existência de dados em SIG. É comum que algumas unidades
+  administrativas, como as de planejamento urbano ou de cadastro territorial,
+  desenvolvam por conta própria a capacidade de trabalhar com SIG para resolver suas
+  demandas operacionais, sem a intenção inicial de publicar o que produzem. Um caso
+  clássico é o setor de Cadastro digitalizar a malha cadastral do município para fins
+  estritamente fiscais e de ordenamento territorial. É um trabalho técnico de grande
+  valor que nasce para uso interno, mas fornece um mapa-base indispensável para o
+  restante da administração.
+
+Nessa situação, há dois caminhos. Se outras secretarias reproduzirem a iniciativa,
+consolida-se um modelo descentralizado e federado. Caso contrário, a área com maior
+maturidade técnica pode assumir temporariamente a responsabilidade de gerenciar a IDE
+municipal em um modelo centralizado.
+
+O modelo descentralizado e federado é a recomendação padrão dos organismos
+internacionais de governança geoespacial[^6]. O princípio é que a instituição ou a área
+que gera o dado deve gerenciá-lo. Isso não obriga o município a adotar uma estrutura
+rígida logo de saída. Ele pode começar com um arranjo centralizado por necessidade
+operacional e migrar aos poucos para um modelo descentralizado à medida que consolida
+sua capacidade técnica.
+
+## Sustentabilidade, aprendizado e evolução do modelo
+
+Como vimos, a escolha de um modelo de governança depende das circunstâncias de cada
+administração local. A experiência direta na gestão municipal mostra que certos vieses e
+armadilhas se repetem e determinam se uma IDE dá certo ou acaba abandonada.
+
+O impulso político sem base técnica pode levar ao fracasso de um projeto de implantação
+de IDE. São muitas as IDEs locais que começam com força graças à vontade de um prefeito
+ou chefe do Executivo municipal e acabam quando termina seu mandato. Se a decisão
+política não se traduzir em acordos entre áreas nem comprometer as áreas técnicas e
+administrativas do município, a mudança de governo paralisa o trabalho e o projeto cai
+no esquecimento.
+
+No outro extremo, os limites do esforço puramente técnico também podem determinar o
+sucesso da IDE. Há iniciativas valiosas que nascem do entusiasmo de um setor ou de uma
+área específica que tenta liderar o processo “como dá”. Mas, sem o apoio político que
+faça dela uma política de Estado, a iniciativa fica restrita àquele setor ou perde força
+até desaparecer por falta de autoridade para mobilizar as demais áreas.
+
+A própria prática revela outra armadilha recorrente, a da “casca vazia”, que nasce da
+pressa de mostrar resultados imediatos. Muitas vezes, isso leva à compra de pacotes
+tecnológicos “prontos para usar” de empresas fornecedoras. Essas soluções transferem
+tecnologia, mas não deixam *know-how* nem capacidade operacional na equipe
+municipal[^7]. Com software proprietário ou com software livre e de código aberto[^8],
+uma IDE que não incorpora seus próprios padrões acaba virando um visualizador online
+vistoso, com dados desatualizados e inúteis para tomar decisões.
+
+As condições iniciais de organização definem o ponto de partida, mas o modelo de
+governança precisa evoluir. À medida que a IDE amadurece, ela costuma passar aos poucos
+de um modelo centralizado para arranjos descentralizados ou federados, conforme as
+secretarias ganham autonomia técnica.
+
+Por fim, antes de importar modelos, a administração deve examinar com senso crítico a
+trajetória de outros municípios. As soluções não podem ser transpostas automaticamente.
+Tentar reproduzir a IDE de um distrito inteiramente urbano é inviável e ineficiente para
+um município com território de perfil rural ou misto, onde as prioridades de informação,
+a gestão do uso do solo e a escala das obras seguem dinâmicas completamente diferentes.
+
+[^1]: Veja
+    [IDERA](https://www.idera.gob.ar/index.php/implementacion-de-una-ide/introduccion-a-las-ide#objetivos).
+
+[^2]: Os municípios de médio porte também são chamados de cidades intermediárias.
+
+[^3]: Como já vimos, esses padrões são definidos em níveis superiores da hierarquia,
+    como o das IDEs provinciais e nacionais.
+
+[^4]: Para aprofundar as abordagens *top-down* e *bottom-up* na implementação de
+    políticas públicas, veja @sabatier1986 e @lipsky1980. Sobre sua aplicação específica
+    às IDEs como sistemas sociotécnicos que precisam equilibrar autoridade política e
+    capacidade operacional, veja @olaya2014.
+
+[^5]: Veja [GeoNode](https://geonode.org/). É uma solução integrada de software livre e
+    de código aberto (FOSS), projetada para catalogar, administrar e oferecer geodados
+    como serviço em IDEs.
+
+[^6]: O Marco Integrado de Informação Geoespacial
+    ([UN-IGIF](https://www.un.org/globalgeospatial/en/united-nations-integrated-geospatial-information-framework-un-igif)),
+    desenvolvido pelo Comitê de Especialistas das Nações Unidas em Gestão Global da
+    Informação Geoespacial (UN-GGIM, 2018), estabelece a governança distribuída e
+    federada como princípio estrutural. O modelo recomenda que a instituição custodiante
+    na origem produza e mantenha diretamente as informações, garantindo a
+    interoperabilidade e a sustentabilidade do ecossistema de dados a longo prazo. Na
+    Argentina, a IDERA tem uma seção intitulada [Marco Integrado de Informação
+    Geoespacial
+    (IGIF)](https://www.idera.gob.ar/index.php/implementacion-de-una-ide/marco-integrado-de-informacion-geoespacial-igif)
+    que explica, em espanhol, do que trata a iniciativa e detalha cada uma de suas
+    partes. Este livro leva em conta essas diretrizes e mostra como aplicá-las na
+    prática em um governo local. Ainda assim, recomenda-se ler o marco e acompanhar a
+    iniciativa à medida que a IDE local vai tomando forma, para ajudar a melhorar a
+    qualidade dos dados espaciais publicados.
+
+[^7]: Seja por falta de empenho do próprio município, seja por políticas das empresas.
+
+[^8]: O software proprietário restringe o acesso dos usuários ao código-fonte e a
+    possibilidade de modificá-lo. Já o software livre e de código aberto (Free and Open
+    Source Software) disponibiliza o código para que qualquer pessoa possa usar, estudar
+    e aprimorar o software de forma colaborativa, sob diferentes tipos de licença. Veja
+    [Wikipedia](https://es.wikipedia.org/wiki/Software_libre_y_de_c%C3%B3digo_abierto).

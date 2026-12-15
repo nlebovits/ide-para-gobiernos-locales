@@ -1,0 +1,338 @@
+# Entendendo o conceito de IDE {#sec-concepto-ide}
+
+## O que é uma IDE?
+
+Para explicar o alcance de uma infraestrutura de dados espaciais (IDE) municipal a quem
+não é da área técnica, a gente costuma simplificar: “Sou responsável pela infraestrutura
+de dados espaciais do município” ou, simplificando ainda mais, “Trabalho com mapas
+digitais”. A resposta é incompleta, mas já dá uma ideia do trabalho que fazemos no dia a
+dia com o território. É difícil explicar o que é uma IDE a quem nunca viu uma. Como
+apresentar esse conceito a quem não conhece um portal de dados espaciais, um mapa web ou
+o trabalho com dados sobre o território em um sistema de informações geográficas (SIG)
+como o QGIS[^1]?
+
+A Infraestrutura de Dados Espaciais da República Argentina (IDERA[^2]) apresenta a
+seguinte definição formal de IDE.
+
+*“Um conjunto articulado de tecnologias, políticas, acordos institucionais, recursos e
+procedimentos de trabalho padronizados, cuja meta principal é assegurar a cooperação
+entre diferentes instituições para tornar acessível a informação geoespacial.”*
+
+![Esquema básico de uma IDE. Fonte: elaboração própria com o auxílio de inteligência artificial generativa (OpenAI).](/images/fig-1-1.png){#fig-1-1}
+
+::: {.figure-lang-note}
+O texto desta figura está em espanhol.
+:::
+
+Essa definição, que pode ser vista como técnica, acadêmica ou ambas, talvez diga pouco a
+quem está começando a conhecer o tema. Ao examinar cada parte, porém, podemos chegar a
+uma visão de conjunto que faça sentido na prática.
+
+**Tecnologias.** Uma IDE combina e integra soluções de software e hardware para
+gerenciar informações espaciais. São dados sobre o território que podemos visualizar,
+analisar e gerenciar em um mapa digital, tanto pela internet quanto localmente.
+
+**Políticas e acordos institucionais.** Implantar uma IDE é, antes de tudo, uma decisão
+política. Como veremos adiante, cabe ao governo local decidir pela criação da
+infraestrutura e dar diretrizes claras a todas as unidades administrativas do município
+para evitar resistências e garantir a cooperação. As áreas precisam participar
+ativamente da construção e da atualização do sistema. Acompanhar de fora ou colaborar de
+vez em quando é insuficiente.
+
+**Recursos.** Quando falamos em “recursos”, a prioridade é contar com pessoal
+qualificado para o trabalho. Isso exige um orçamento específico para capacitar
+continuamente a equipe, dentro e fora da prefeitura, no uso de SIG e de ferramentas
+geoespaciais e na aplicação das normas sobre metadados. É fundamental que a
+administração municipal participe ativamente dos eventos e encontros do setor, onde a
+comunidade “geo” compartilha inovações, casos de uso específicos e boas práticas. Em
+segundo lugar, é preciso investir em hardware, em equipamentos de informática adequados
+e na infraestrutura de servidores que vai hospedar os bancos de dados espaciais e os
+geosserviços.
+
+**Procedimentos padronizados.** Para colocar qualquer solução em operação, é
+indispensável se organizar antes. Para evitar improvisos, a recomendação técnica é
+adotar normas e padrões nacionais ou internacionais já consolidados. Isso implica
+desenhar os fluxos de informação, padronizar as camadas de dados e estruturar os
+metadados. Nessa etapa, é fundamental definir que modelo de gestão e governança a IDE
+municipal vai adotar[^3].
+
+**Meta.** É o rumo estratégico da infraestrutura. A instituição deve formular com
+clareza sua *missão, visão e objetivos*, em geral seguindo as regras e a regulamentação
+das IDEs já consolidadas[^4]. Essa meta, porém, pode ser ajustada conforme o que motivou
+a iniciativa na gestão local. O município deve responder a duas perguntas essenciais:
+por que precisa de uma IDE e para que vai usá-la?
+
+**Acessibilidade.** Uma IDE existe para garantir que os diversos atores institucionais
+tenham acesso à informação geoespacial de acordo com os papéis e as permissões
+definidos. Para que haja também interoperabilidade, os dados devem estar disponíveis em
+formatos abertos e padronizados que permitam seu uso em diferentes plataformas. Essa
+abertura deve ir além do uso interno da prefeitura e alcançar a população, órgãos
+externos e instituições que precisem consultar ou reutilizar as informações sobre o
+território em tempo hábil e de forma adequada às suas necessidades.
+
+Isso nos leva a outra dimensão fundamental apontada pela IDERA.
+
+*“As IDEs fornecem uma base para que se possa buscar, avaliar e aproveitar a informação
+geográfica. Essa base serve a usuários e produtores de todos os níveis da administração
+pública, do setor comercial, de organizações sem fins lucrativos e do meio acadêmico,
+bem como à população em geral.”*
+
+Podemos dizer, portanto, que uma IDE vai além de um projeto interno de um setor da
+prefeitura. É um ativo transversal com impacto em toda a sociedade.
+
+*“A palavra infraestrutura é usada para enfatizar a ideia de ambientes robustos,
+permanentes e bem mantidos, a exemplo das rodovias ou das redes de telecomunicações. As
+IDEs facilitam a circulação da informação geoespacial e, assim, promovem o
+desenvolvimento social, econômico e ambiental do território.”*
+
+A analogia deixa claro que uma IDE é, acima de tudo, uma *política de Estado*. Não faz
+sentido projetar uma estrada sem justificar a ligação entre dois pontos ou começar uma
+obra viária sem garantir sua conclusão e manutenção ao longo do tempo. Pelo mesmo
+motivo, não se pode tratar uma IDE como uma iniciativa passageira ou sujeita à vontade
+do governo da vez. Como toda política de Estado, ela exige um consenso sólido entre o
+Poder Executivo e o Poder Legislativo para que os diversos atores políticos entendam seu
+alcance, assumam seus efeitos de longo prazo e garantam sua sustentabilidade
+institucional.
+
+## O lugar da IDE municipal na hierarquia
+
+A pirâmide proposta pela IDERA ajuda a entender onde o governo local se situa e que
+papel estratégico desempenha no ecossistema global da informação geográfica.
+
+![Papel dos governos locais no ecossistema das infraestruturas de dados espaciais. Fonte: elaboração própria com base em Hierarquias de uma IDE, IDERA (2024). Adaptação gráfica e conceitual do autor.](/images/fig-1-2.png){#fig-1-2}
+
+::: {.figure-lang-note}
+O texto desta figura está em espanhol.
+:::
+
+Essa estrutura hierárquica tem vários níveis, das IDEs globais e nacionais no topo às
+IDEs locais e corporativas na base. Cada IDE é administrada pelo órgão responsável. A
+hierarquia não implica subordinação burocrática. A relação entre os níveis deve ser
+harmoniosa, de modo que cada nó de referência garanta a visibilidade, a
+interoperabilidade e a disponibilidade dos recursos geoespaciais em seu âmbito de
+atuação.
+
+Para a gestão municipal, estar na base da pirâmide não significa ter um papel
+secundário. Afinal, *o município é a entidade mais próxima do território* e, por isso, é
+a fonte primária dos dados mais detalhados e atualizados diariamente, como os do
+cadastro territorial, da malha viária, das obras e dos serviços públicos. Implantar uma
+IDE local torna o governo municipal mais eficiente e também alimenta e dá sustentação às
+infraestruturas de escala provincial, nacional e global.
+
+## Os quatro pilares de uma IDE
+
+Para que uma IDE funcione como um sistema articulado e permanente, instalar programas ou
+colocar cartografia em um site é insuficiente. A literatura acadêmica identifica *quatro
+componentes fundamentais* e interdependentes na estrutura de uma IDE.
+
+**Político:** Abrange a construção de consensos e a criação de incentivos
+institucionais, o marco legal que dá sustentação e continuidade à política pública e os
+planos de capacitação contínua.
+
+**Tecnológico:** Abrange hardware, software e infraestrutura de rede, além da adoção de
+linguagens comuns e do cumprimento de normas e padrões de interoperabilidade.
+
+**Geográfico:** Inclui os dados básicos e fundamentais (DByF), os metadados que
+documentam a qualidade dos dados e os geosserviços padronizados para consulta e
+intercâmbio.
+
+**Social:** Reúne os diferentes atores que interagem na rede, como produtores de dados,
+desenvolvedores, administradores de sistemas, comunidades de prática e usuários dos mais
+variados perfis, dos técnicos especialistas à população em geral.
+
+![Componentes teóricos de uma IDE. Fonte: elaboração própria com base em IDERA (2024), “Componentes de uma IDE”. Adaptação gráfica do autor.](/images/fig-1-3.png){#fig-1-3}
+
+::: {.figure-lang-note}
+O texto desta figura está em espanhol.
+:::
+
+Nesta parte inicial do livro, o objetivo é entender como esses elementos compõem um
+sistema. Nos próximos capítulos, vamos examinar cada componente de diferentes
+perspectivas. Vamos deixar de lado as abstrações teóricas para olhar para a operação na
+prática, com as urgências e restrições orçamentárias da gestão municipal.
+
+## Decisões baseadas em dados
+
+Esta seção bem poderia se chamar “Da intuição à evidência ou decisões baseadas em dados
+e não em impressões”. Implantar e consolidar uma IDE representa um salto qualitativo
+para a administração pública local. A gestão passa a poder tomar decisões com base em
+dados e evidências objetivas, em vez de se guiar por percepções ou impulsos do momento.
+
+Para entender o que muda na prática, basta comparar duas formas de lidar com o mesmo
+problema de infraestrutura urbana.
+
+**O modelo intuitivo ou reativo:** Percorrer o território, verificar a olho nu quais
+ruas de terra precisam de pavimentação e apontar trechos isolados de acordo com a
+demanda do momento.
+
+**O modelo estruturado com uma IDE:** Elaborar um plano integrado de pavimentação
+asfáltica, meio-fio e sarjeta cruzando camadas de informação no escritório. A análise
+espacial vai além de identificar se a via é de terra. Permite avaliar, ao mesmo tempo, a
+extensão da via, a existência ou não de redes subterrâneas de serviços (água, esgoto e
+gás), a necessidade de obras complementares de drenagem pluvial e a densidade de
+moradias ao longo da via.
+
+Ter as informações geográficas sistematizadas de antemão permite projetar obras públicas
+com rigor técnico e aproveitar melhor os recursos municipais. Quando algum dado ainda
+não está disponível, a metodologia da IDE impulsiona seu levantamento e sua
+estruturação. Essas etapas são indispensáveis antes de executar o investimento público.
+
+Em suma, a IDE transforma a maneira como o governo local fundamenta e prioriza suas
+decisões. Quando a necessidade de um projeto se apoia em evidências empíricas que podem
+ser verificadas espacialmente, o debate deixa de ficar sujeito à arbitrariedade do
+momento. A transparência e a precisão dos dados sobre o território dão à intervenção
+urbana uma legitimidade técnica incontestável. Isso ajuda a firmar consensos sólidos. A
+decisão pública deixa de ser alvo de controvérsias sem fundamento e se torna uma
+política objetiva, justificável e tecnicamente indiscutível.
+
+## O “obscurantismo dos dados”
+
+O sucesso na implantação de uma IDE vem de uma *mudança na cultura da administração
+municipal para que passe a compartilhar suas informações*. A sofisticação do software e
+a capacidade dos servidores não determinam esse sucesso. Para consolidar uma IDE, é
+preciso *superar a inércia burocrática dos silos independentes*, fenômeno conhecido na
+prática como “obscurantismo dos dados”, e instituir uma cultura da informação espacial e
+de abertura dos dados. Assim, o conhecimento sobre o território deixa de ser um
+patrimônio fechado e se torna um ativo transversal, transparente e interoperável a
+serviço da gestão pública.
+
+A ciência política e a administração pública já desenvolveram uma ampla base teórica
+sobre esse comportamento.
+
+- O segredo burocrático (*Dienstwissen*). Max Weber[^5] já alertava que é próprio das
+  burocracias tentar preservar sua autoridade por meio do segredo profissional ou
+  burocrático. O domínio exclusivo do conhecimento técnico se torna uma barreira opaca
+  para evitar o controle externo.
+
+- O “feudalismo da informação”. O termo surgiu na literatura sobre políticas públicas e
+  propriedade do conhecimento[^6] para descrever a tendência de certos atores ou órgãos
+  a acumular dados como se fossem feudos privados.
+
+Na prática, tanto os integrantes da administração que tomam a iniciativa dentro das
+próprias instituições quanto a população em geral sofrem com comportamentos como estes.
+
+- Silos organizacionais e assimetria de informação. Na gestão pública contemporânea, os
+  silos são uma forma de fragmentação estrutural. A retenção deliberada dos dados impede
+  a interoperabilidade e obriga cidadãos ou outras unidades administrativas a agir como
+  “entregadores de papelada” entre balcões de atendimento isolados.
+
+- O labirinto burocrático. Consiste em impor, aos cidadãos ou entre instituições,
+  exigências formais excessivas que a lei não prevê. É o caso de formulários específicos
+  que precisam ser entregues presencialmente, assinaturas autenticadas ou taxas
+  injustificadas para obter cópias ou bancos de dados atualizados.
+
+- O silêncio administrativo e a prorrogação sistemática de prazos. Deixar sempre correr
+  até o fim os prazos legais para responder e recorrer a prorrogações sob o pretexto de
+  uma “complexidade técnica” que na prática não existe, na expectativa de que o
+  solicitante se canse e esqueça o pedido. Outra prática é mandar o cidadão de um balcão
+  para outro, sob a alegação de que a informação pertence a outra secretaria, diretoria
+  ou unidade interna, o que fragmenta o acesso.
+
+- Entrega de dados em formatos que impedem a reutilização. Fornecer informações em
+  formatos que não permitem processá-las, como PDFs digitalizados em baixa resolução,
+  imagens ou documentos impressos. Isso impede ou dificulta muito a análise de grandes
+  volumes de dados.
+
+- Uso indiscriminado de exceções. Abusar de cláusulas de sigilo, como as de proteção de
+  dados pessoais ou de segurança pública, para negar informações de grande interesse da
+  população, como os dados de execução orçamentária, os contratos de obras ou os
+  salários de integrantes da administração.
+
+![No âmbito municipal, o “obscurantismo dos dados” transforma a informação pública em patrimônio pessoal ou de um setor, fechado, isolado, oculto e difícil de acessar, o que sufoca a eficiência institucional. Fonte: elaboração própria com o auxílio de inteligência artificial generativa (Google).](/images/fig-1-4.png){#fig-1-4}
+
+### Os pretextos para reter dados
+
+As redes de serviços públicos ilustram bem como funcionam os “pretextos”. É comum que as
+áreas responsáveis por algum serviço público, como a rede elétrica, se recusem a
+compartilhar suas camadas de dados geográficos sob a alegação de que se trata de
+“informação técnica muito específica” ou de “dados sensíveis”. Segundo esse argumento,
+divulgar o traçado exato das redes ou os materiais dos cabos e tubulações exporia a
+infraestrutura ao vandalismo ou ao roubo de materiais.
+
+Esse argumento cria um falso dilema entre segurança e integração. Para proteger a
+infraestrutura, é preciso classificar os atributos adequadamente e aplicar perfis de
+acesso conforme o usuário, sem ter de ocultar todos os dados. Por trás da preocupação
+com a segurança física ou da informação, o que costuma prevalecer é a inércia
+institucional, o receio de expor que os próprios registros estão desatualizados ou a
+vontade de manter o monopólio dos dados perante o restante da prefeitura.
+
+Essa retenção atrapalha seriamente o trabalho. Se, por exemplo, o setor de Serviços de
+Saneamento[^7] precisar escavar uma esquina para reparar ou ampliar uma rede de água,
+terá de abrir um processo burocrático em papel ou fazer consultas presenciais para
+descobrir por onde passam os cabos subterrâneos. Na lógica de uma IDE, se houver
+restrições previstas nas normas, o acesso amplo do público a esse dado é dispensável.
+Entre as áreas técnicas do município, porém, o dado precisa estar plenamente acessível e
+ser interoperável. Com a camada da rede elétrica disponível em um SIG, a equipe de Obras
+de Saneamento pode identificar de imediato as interferências subterrâneas no escritório
+e projetar uma “obra para contornar as redes existentes”. Assim, evita rompimentos
+acidentais, custos adicionais e atrasos desnecessários nas obras. Também é possível
+disponibilizar ao público apenas a parte dos dados que não é sensível. Nesse caso, a
+informação seria compartilhada e consultada em um visualizador web (pela internet).
+
+![Caricatura do exemplo da rede de água. Um servidor tenta consertar um vazamento de água “às cegas” entre os traçados das redes elétricas. Fonte: elaboração própria com o auxílio de inteligência artificial generativa (Google e OpenAI).](/images/fig-1-5.png){#fig-1-5}
+
+### O caminho para a abertura, o consenso e a decisão política
+
+Impor soluções técnicas ou instalar programas nos computadores não desmonta o
+obscurantismo dos dados. Para isso, é preciso construir uma cultura da informação
+espacial apoiada em dois pilares.
+
+1. A decisão política firme ou “ordem de cima”. O Executivo municipal e as autoridades
+   de maior escalão devem assumir que o ordenamento territorial e a interoperabilidade
+   dos dados são uma diretriz institucional de cumprimento obrigatório. Sem uma ordem
+   política clara para que todas as unidades administrativas colaborem e abram seus
+   processos, os esforços técnicos vão esbarrar na resistência das áreas em compartilhar
+   o que fazem. Como veremos adiante, essa diretriz pode ser formalizada e reforçada por
+   decreto, por lei municipal (ordenanza) ou por ambos.
+
+2. A construção de consensos e incentivos ou “acordos entre áreas”. Abrir os dados deve
+   ser uma forma de valorizar o trabalho de cada área, sem que a equipe sinta que está
+   perdendo o que é seu. Em encontros de sensibilização e capacitação, a equipe deve
+   entender que a IDE dá à área o papel de órgão custodiante do dado oficial de
+   referência, sem substituí-la. A secretaria continua no controle de suas informações e
+   passa a ser a única fonte oficial validada naquele sistema colaborativo. Com isso,
+   ganha reconhecimento e melhora seus próprios fluxos de trabalho no dia a dia.
+
+![Decisões e acordos. Fonte: elaboração própria com base em imagens do [SVG Repo](http://svgrepo.com).](/images/fig-1-6.png){#fig-1-6}
+
+::: {.figure-lang-note}
+O texto desta figura está em espanhol.
+:::
+
+## O desafio da governança local
+
+Entender as várias dimensões de uma IDE e reconhecer que é preciso desmontar os feudos
+de dados são os fundamentos desse processo. A vontade política de abrir os dados e dar
+transparência à gestão precisa se traduzir em uma forma concreta de organizar a
+administração. Uma vez estabelecido que a informação sobre o território deve ser um
+ativo compartilhado, surge uma pergunta prática para a administração municipal. Como
+estruturar e governar esse sistema de acordo com a realidade local? No próximo capítulo,
+analisamos diferentes caminhos para a implantação, das abordagens *top-down* e
+*bottom-up* à escolha entre modelos centralizados e descentralizados. A análise dá
+critérios para definir a estrutura organizacional mais adequada a cada etapa da gestão
+municipal.
+
+[^1]: Veja [QGIS](https://www.qgis.org). O livro trata de SIG na seção
+    [-@sec-sig-escritorio].
+
+[^2]: Veja
+    [IDERA](https://www.idera.gob.ar/index.php/implementacion-de-una-ide/introduccion-a-las-ide).
+
+[^3]: Veja [Modelo de governança](02-gobernanza.qmd).
+
+[^4]: Sobretudo na mesma linha de atuação das IDEs de níveis hierárquicos superiores,
+    como as provinciais, nacionais e regionais, entre outras.
+
+[^5]: Max Weber (1922) define o “segredo do serviço” (Dienstwissen) como o mecanismo
+    pelo qual a burocracia transforma o saber técnico em um monopólio fechado para
+    escapar do controle externo e preservar sua posição de autoridade. Veja Weber, M.
+    (1944), Economía y sociedad, Fondo de Cultura Económica, cap. IX, § 2.
+
+[^6]: Peter Drahos e John Braithwaite (2002) desenvolveram o conceito de “feudalismo da
+    informação” (information feudalism) para explicar como a apropriação, a concentração
+    e a fragmentação do conhecimento por certos atores restringem o acesso público e
+    democrático à informação. Veja Drahos, P. e Braithwaite, J. (2002), Information
+    Feudalism, Earthscan, cap. 1.
+
+[^7]: O setor também é chamado de Obras de Saneamento ou Redes de Saneamento. É
+    responsável por administrar os serviços das redes de água encanada e de esgoto.

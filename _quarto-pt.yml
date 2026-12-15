@@ -1,0 +1,23 @@
+project:
+  output-dir: docs/pt
+
+lang: pt-BR
+
+book:
+  title: "Infraestrutura de dados espaciais para governos locais"
+  subtitle: "Roteiro para os primeiros passos na implantação de uma IDE municipal"
+  cover-image-alt: "Capa do livro: camadas de dados espaciais empilhadas sobre uma cidade."
+  site-url: https://nlebovits.github.io/ide-para-gobiernos-locales/pt/
+  chapters:
+    - index.qmd
+    - pt/introduccion.qmd
+    - pt/01-concepto-ide.qmd
+    - pt/02-gobernanza.qmd
+    - pt/03-gestion-operativa.qmd
+    - pt/04-tecnologia.qmd
+    - pt/05-sostenibilidad.qmd
+    - pt/palabras-finales.qmd
+    - pt/referencias.qmd
+
+# Heading of the home page (index.qmd).
+home-title: "Resumo"
