@@ -7,16 +7,16 @@ da gestão de uma IDE no governo local.
 
 Ao longo dos anos, perdi a conta das consultas que recebi de representantes de governos
 locais que estiveram nas apresentações e nos fóruns de que participo, tanto online
-quanto presenciais. Algumas perguntas sempre voltam. Como começar? De que perfil de
-profissional precisamos e que orçamento devemos prever? Que infraestrutura tecnológica
-ou “máquinas” precisamos ter? Que rotinas de trabalho vale a pena adotar? Como coletar e
-atualizar os dados no dia a dia? As diferentes áreas da prefeitura colaboram mesmo na
-inserção dos dados? E, afinal, para que serve uma IDE?
+quanto presenciais. Algumas perguntas sempre voltam. Como começar? De que perfil
+profissional o município precisa e com que orçamento pode contar? Que infraestrutura
+tecnológica ou “máquinas” são necessárias? Que rotinas de trabalho vale a pena adotar?
+Como coletar e atualizar os dados no dia a dia? As diferentes áreas da prefeitura
+colaboram mesmo na inserção dos dados? E, afinal, para que serve uma IDE?
 
 São perguntas variadas que muitas vezes levam às mesmas respostas. Por isso, decidi
 reunir o que aprendi na prática, com base também nas normas e nos padrões aplicáveis, em
-um guia que pode ser lido de ponta a ponta ou consultado em módulos independentes.
-Afinal, nem toda gestão precisa começar do zero.
+um guia que pode ser lido de ponta a ponta ou consultado em módulos independentes, já
+que nem toda gestão precisa começar do zero.
 
 Estou convencido de que todo município deve gerenciar as informações sobre seu
 território com as ferramentas adequadas, os sistemas de informações geográficas (SIG). A
@@ -33,12 +33,12 @@ definições conceituais básicas e das decisões sobre governança e estrutura 
 até a gestão operacional, a escolha do software e a consolidação de uma plataforma que
 se sustente ao longo do tempo.
 
-Este livro não substitui a bibliografia acadêmica nem funciona como um manual técnico a
-seguir à risca para implantar uma IDE. Também não pretende oferecer uma doutrina
-exaustiva e infalível. É uma síntese de uma experiência de gestão que continua viva,
-sempre aberta a melhorias e enriquecida pelas trocas com colegas que abriram caminho
-antes de mim. Se estas páginas ajudarem um município a tomar uma decisão ou a evitar um
-tropeço na execução, terão cumprido plenamente seu propósito. Com essa expectativa,
-encerro com uma recomendação central para a gestão. No fim das contas, o sucesso de uma
-IDE depende de três fatores inegociáveis, qualquer que seja a tecnologia. São eles a
-constância, a capacitação e a decisão política.
+De modo algum este livro substitui a bibliografia acadêmica. Também não funciona como um
+manual técnico a seguir à risca para implantar uma IDE. Tampouco pretende oferecer uma
+doutrina exaustiva e infalível. É uma síntese de uma experiência de gestão que continua
+viva, sempre aberta a melhorias e enriquecida pelas trocas com colegas que abriram
+caminho antes de mim. Se estas páginas ajudarem um município a tomar uma decisão ou a
+evitar um tropeço na execução, terão cumprido plenamente seu propósito. Com essa
+expectativa, encerro com uma recomendação central para a gestão. No fim das contas, o
+sucesso de uma IDE depende de três fatores inegociáveis, qualquer que seja a tecnologia.
+São eles a constância, a capacitação e a decisão política.

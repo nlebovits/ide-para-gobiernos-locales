@@ -3,15 +3,15 @@
 ## O que é uma IDE?
 
 Para explicar o alcance de uma infraestrutura de dados espaciais (IDE) municipal a quem
-não é da área técnica, a gente costuma simplificar: “Sou responsável pela infraestrutura
-de dados espaciais do município” ou, simplificando ainda mais, “Trabalho com mapas
+não é da área técnica, costumamos simplificar: “Sou responsável pela infraestrutura de
+dados espaciais do município” ou, simplificando ainda mais, “Trabalho com mapas
 digitais”. A resposta é incompleta, mas já dá uma ideia do trabalho que fazemos no dia a
 dia com o território. É difícil explicar o que é uma IDE a quem nunca viu uma. Como
 apresentar esse conceito a quem não conhece um portal de dados espaciais, um mapa web ou
 o trabalho com dados sobre o território em um sistema de informações geográficas (SIG)
 como o QGIS[^1]?
 
-A Infraestrutura de Dados Espaciais da República Argentina (IDERA[^2]) apresenta a
+A Infraestrutura de Dados Espaciais da República Argentina (IDERA)[^2] apresenta a
 seguinte definição formal de IDE.
 
 *“Um conjunto articulado de tecnologias, políticas, acordos institucionais, recursos e
@@ -29,8 +29,9 @@ quem está começando a conhecer o tema. Ao examinar cada parte, porém, podemos
 uma visão de conjunto que faça sentido na prática.
 
 **Tecnologias.** Uma IDE combina e integra soluções de software e hardware para
-gerenciar informações espaciais. São dados sobre o território que podemos visualizar,
-analisar e gerenciar em um mapa digital, tanto pela internet quanto localmente.
+gerenciar informações espaciais. São dados sobre o território que podem ser
+visualizados, analisados e gerenciados em um mapa digital, tanto pela internet quanto
+localmente.
 
 **Políticas e acordos institucionais.** Implantar uma IDE é, antes de tudo, uma decisão
 política. Como veremos adiante, cabe ao governo local decidir pela criação da
@@ -84,8 +85,8 @@ permanentes e bem mantidos, a exemplo das rodovias ou das redes de telecomunica�
 IDEs facilitam a circulação da informação geoespacial e, assim, promovem o
 desenvolvimento social, econômico e ambiental do território.”*
 
-A analogia deixa claro que uma IDE é, acima de tudo, uma *política de Estado*. Não faz
-sentido projetar uma estrada sem justificar a ligação entre dois pontos ou começar uma
+A analogia deixa claro que uma IDE é, acima de tudo, uma *política de Estado*. É
+inviável projetar uma estrada sem justificar a ligação entre dois pontos ou começar uma
 obra viária sem garantir sua conclusão e manutenção ao longo do tempo. Pelo mesmo
 motivo, não se pode tratar uma IDE como uma iniciativa passageira ou sujeita à vontade
 do governo da vez. Como toda política de Estado, ela exige um consenso sólido entre o
@@ -113,10 +114,10 @@ atuação.
 
 Para a gestão municipal, estar na base da pirâmide não significa ter um papel
 secundário. Afinal, *o município é a entidade mais próxima do território* e, por isso, é
-a fonte primária dos dados mais detalhados e atualizados diariamente, como os do
-cadastro territorial, da malha viária, das obras e dos serviços públicos. Implantar uma
-IDE local torna o governo municipal mais eficiente e também alimenta e dá sustentação às
-infraestruturas de escala provincial, nacional e global.
+a fonte primária que produz os dados mais detalhados, atualizados diariamente, como os
+do cadastro territorial, da malha viária, das obras e dos serviços públicos. Implantar
+uma IDE local torna o governo municipal mais eficiente e também alimenta e dá
+sustentação às infraestruturas de escala provincial, nacional e global.
 
 ## Os quatro pilares de uma IDE
 
@@ -146,9 +147,9 @@ O texto desta figura está em espanhol.
 :::
 
 Nesta parte inicial do livro, o objetivo é entender que esses componentes formam uma
-estrutura integrada. Nos próximos capítulos, vamos examinar cada componente de
-diferentes perspectivas. Vamos deixar de lado as abstrações teóricas para olhar para o
-trabalho do dia a dia, com as urgências e restrições orçamentárias da gestão municipal.
+estrutura integrada. Nos próximos capítulos, vamos examinar seus componentes de vários
+ângulos, deixando de lado as abstrações teóricas para olhar de perto o trabalho do dia a
+dia, com as urgências e restrições orçamentárias da gestão municipal.
 
 ## Decisões baseadas em dados
 
@@ -216,22 +217,22 @@ próprias instituições quanto a população em geral sofrem com comportamentos
   “entregadores de papelada” entre balcões de atendimento isolados.
 
 - O labirinto burocrático. Ocorre quando instituições impõem umas às outras ou à
-  população exigências formais excessivas que a lei não prevê. É o caso de formulários
-  específicos que exigem comparecimento presencial, assinaturas autenticadas ou taxas
-  injustificadas pela emissão de cópias ou pela reprodução de bancos de dados
-  atualizados.
+  população exigências formais excessivas que a lei não prevê. É o caso de exigir o
+  preenchimento presencial de formulários específicos, a autenticação de assinaturas ou
+  o pagamento de taxas injustificadas para obter cópias ou reproduções de bancos de
+  dados atualizados.
 
-- O silêncio administrativo e a prorrogação sistemática de prazos. Deixar sempre correr
-  até o fim os prazos legais para responder e recorrer a prorrogações sob o pretexto de
-  uma “complexidade técnica” que na prática não existe, na expectativa de que o
-  solicitante se canse e esqueça o pedido. Outra prática é mandar o cidadão de um balcão
-  para outro, sob a alegação de que a informação pertence a outra secretaria, diretoria
-  ou unidade administrativa interna, o que fragmenta o acesso.
+- O silêncio administrativo e a prorrogação sistemática de prazos. Esgotar
+  sistematicamente os prazos legais de resposta e ainda recorrer a prorrogações sob o
+  pretexto de uma “complexidade técnica” que na prática não existe, na expectativa de
+  que o solicitante se canse e esqueça o pedido. Outra prática é mandar o cidadão de um
+  balcão para outro, sob a alegação de que a informação pertence a outra secretaria,
+  diretoria ou unidade administrativa interna, o que fragmenta o acesso.
 
 - Entrega de dados em formatos que impedem a reutilização. Fornecer informações em
-  formatos que não permitem processá-las, como PDFs digitalizados em baixa resolução,
-  imagens ou documentos impressos. Isso impede ou torna extremamente difícil analisar
-  grandes volumes de dados.
+  formatos que não permitem processá-las, como arquivos em formato de documento portátil
+  (PDF) digitalizados em baixa resolução, imagens ou documentos impressos. Isso impede
+  ou torna extremamente difícil analisar grandes volumes de dados.
 
 - Uso indiscriminado de exceções. Abusar de cláusulas de sigilo, como as de proteção de
   dados pessoais ou de segurança pública, para negar informações de grande interesse da
@@ -242,8 +243,8 @@ próprias instituições quanto a população em geral sofrem com comportamentos
 
 ### Os pretextos para reter dados
 
-As redes de serviços públicos ilustram bem como funcionam os “pretextos”. É comum que as
-áreas responsáveis por algum serviço público, como a rede elétrica, se recusem a
+As redes de serviços públicos mostram bem como funcionam os “pretextos”. É comum que
+áreas responsáveis por serviços como o de distribuição de energia elétrica se recusem a
 compartilhar suas camadas de dados geográficos sob a alegação de que se trata de
 “informação técnica muito específica” ou de “dados sensíveis”. Segundo esse argumento,
 divulgar o traçado exato das redes ou os materiais dos cabos e tubulações exporia a
@@ -262,12 +263,12 @@ terá de abrir um processo burocrático em papel ou fazer consultas presenciais 
 descobrir por onde passam os cabos subterrâneos. Na lógica de uma IDE, se houver
 restrições previstas nas normas, o acesso amplo do público a esse dado é dispensável.
 Entre as áreas técnicas do município, porém, o dado precisa estar plenamente acessível e
-ser interoperável. Com a camada da rede elétrica disponível em um SIG, a equipe de Obras
-de Saneamento pode identificar de imediato as interferências subterrâneas no escritório
-e projetar uma “obra para contornar as redes existentes”. Assim, evita rompimentos
-acidentais, custos acima do previsto e atrasos desnecessários nas obras. Também é
-possível disponibilizar ao público apenas a parte dos dados que não é sensível. Nesse
-caso, a informação seria compartilhada e consultada em um visualizador web (pela
+ser interoperável. Com a camada da rede elétrica disponível em um SIG, a equipe de
+Serviços de Saneamento pode identificar de imediato, no escritório, as interferências
+subterrâneas e projetar uma “obra para contornar as redes existentes”. Assim, evita
+rompimentos acidentais, custos acima do previsto e atrasos desnecessários nas obras.
+Também é possível disponibilizar ao público apenas a parte dos dados que não é sensível.
+Nesse caso, a informação seria compartilhada e consultada em um visualizador web (pela
 internet).
 
 ![Caricatura do caso da rede de água. Um servidor tenta consertar um vazamento de água “às cegas” entre os traçados das redes elétricas. Fonte: elaboração própria com o auxílio de inteligência artificial generativa (Google e OpenAI).](/images/fig-1-5.png){#fig-1-5}
@@ -279,12 +280,12 @@ obscurantismo dos dados. Para isso, é preciso construir uma verdadeira cultura 
 informação espacial apoiada em dois pilares.
 
 1. A decisão política firme ou “ordem de cima”. O Executivo municipal e as autoridades
-   de maior escalão devem assumir que o ordenamento territorial e a interoperabilidade
-   dos dados devem ser tratados como uma diretriz institucional obrigatória. Sem uma
-   ordem política clara para que todas as unidades administrativas colaborem e abram
-   seus processos, os esforços técnicos vão travar porque as áreas insistem em manter o
-   próprio trabalho fechado. Como veremos adiante, essa diretriz pode ser formalizada e
-   reforçada por decreto, por lei municipal (ordenanza) ou por ambos.
+   do mais alto escalão devem adotar o ordenamento territorial e a interoperabilidade
+   dos dados como diretriz institucional obrigatória. Sem uma ordem política clara para
+   que todas as unidades administrativas colaborem e abram seus processos, a resistência
+   das áreas em compartilhar o próprio trabalho vai travar os esforços técnicos. Como
+   veremos adiante, essa diretriz pode ser formalizada e reforçada por decreto, por lei
+   municipal (ordenanza) ou por ambos.
 
 2. A construção de consensos e incentivos ou “acordos entre áreas”. Abrir os dados deve
    ser uma forma de valorizar o trabalho de cada área, sem que a equipe sinta que está
@@ -307,10 +308,10 @@ de dados são os fundamentos desse processo. A vontade política de abrir os dad
 transparência à gestão precisa ganhar forma numa estrutura institucional concreta. Uma
 vez estabelecido que a informação sobre o território deve ser um ativo compartilhado,
 surge uma pergunta prática para a administração municipal. Como estruturar e governar
-esse sistema de acordo com a realidade local? No próximo capítulo, analisamos diferentes
-caminhos para a implantação, das abordagens *top-down* e *bottom-up* à escolha entre
-modelos centralizados e descentralizados. A análise dá critérios para definir a
-estrutura organizacional mais adequada a cada etapa da gestão municipal.
+esse sistema de acordo com a realidade local? No próximo capítulo, vamos analisar
+diferentes caminhos para a implantação, das abordagens *top-down* e *bottom-up* à
+escolha entre modelos centralizados e descentralizados. A análise dá critérios para
+definir a estrutura organizacional mais adequada a cada etapa da gestão municipal.
 
 [^1]: Veja [QGIS](https://www.qgis.org). O livro trata de SIG na seção
     [-@sec-sig-escritorio].

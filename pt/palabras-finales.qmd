@@ -1,12 +1,11 @@
 # Palavras finais {.unnumbered}
 
-A infraestrutura de dados espaciais (IDE) perfeita não existe. Se a equipe se detiver em
+A infraestrutura de dados espaciais (IDE) perfeita não existe. Se a equipe se prender a
 cada detalhe, o projeto vai emperrar. Se, no excesso de entusiasmo, apressar a
-publicação de camadas espaciais vazias de conteúdo, a qualidade final dos dados vai
-cair, pois as camadas não vão servir ao propósito para o qual foram criadas. Uma IDE
-municipal é um processo vivo, imperfeito e em evolução, que se ajusta à medida que a
-organização amadurece. Por isso, não cabe tratá-la como um produto estático que se
-entrega pronto.
+publicação de camadas espaciais sem conteúdo, a qualidade final dos dados vai cair, pois
+as camadas não vão servir ao propósito para o qual foram criadas. Uma IDE municipal é um
+processo vivo, imperfeito e em evolução, que se ajusta à medida que a organização
+amadurece. Por isso, não cabe tratá-la como um produto estático que se entrega pronto.
 
 O roteiro deste livro propõe uma lógica de trabalho, sem fazer dela um dogma. Ele segue
 uma estrutura de implantação que a experiência já pôs à prova, mas a realidade do
@@ -17,7 +16,7 @@ Seguir o roteiro à risca é secundário.
 
 Na gestão pública local, ceder à tentação de “reinventar a roda” costuma sair caro.
 Embora seja inevitável aprender muitas lições por tentativa e erro, um guia baseado em
-experiências anteriores poupa a equipe técnica do desgaste de travar batalhas
+experiências anteriores poupa a equipe técnica do desgaste de enfrentar batalhas
 institucionais e tecnológicas que outros já travaram.
 
 A tecnologia é indispensável, mas jamais basta por si só. Sem um compromisso político
@@ -25,9 +24,9 @@ explícito, nem mesmo a melhor arquitetura baseada em software livre e de códig
 (FOSS) ou em bancos de dados espaciais garante coisa alguma. A tecnologia dá a estrutura
 operacional. A decisão política dá viabilidade e continuidade ao projeto.
 
-Por fim, implantar uma IDE municipal é um caminho complexo, mas profundamente
-transformador no plano pessoal e no comunitário. Construir a infraestrutura espacial do
-município vai além de pôr visualizadores ou servidores em funcionamento. É consolidar um
-ativo público que serve como ferramenta de transparência e como legado institucional
-para os cidadãos e para as futuras gestões municipais. Boa sorte e muita força para cada
-equipe municipal que decidir iniciar esse trabalho.
+Implantar uma IDE municipal é um caminho complexo, mas profundamente transformador para
+quem o percorre e para a comunidade. Construir a infraestrutura espacial do município
+vai além de pôr visualizadores ou servidores em funcionamento. É consolidar um ativo
+público que serve como ferramenta de transparência e como legado institucional para os
+cidadãos e para as futuras gestões municipais. Desejo boa sorte e muita força a cada
+equipe municipal que decide iniciar esse trabalho.

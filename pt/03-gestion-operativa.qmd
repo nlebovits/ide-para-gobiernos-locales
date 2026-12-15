@@ -6,14 +6,13 @@ operacional. Trata-se de administrar a informação geográfica no dia a dia. De
 estrutura institucional só surte efeito se, na prática, os dados forem produzidos,
 padronizados e atualizados segundo critérios metodológicos comuns.
 
-Este capítulo trata da gestão operacional da IDE local. O foco está nos mecanismos que
-permitem transformar dados municipais dispersos, heterogêneos e geralmente
-desarticulados em informação espacial padronizada, confiável e interoperável. O capítulo
-examina como a padronização se dá no plano institucional, quais canais as secretarias
-usam para se comunicar e como se estabelecem rotinas para o trabalho diário com sistemas
-de informações geográficas (SIG). São práticas indispensáveis para manter a informação
-sobre o território atualizada e garantir que ela sirva de fato à tomada de decisões
-públicas.
+Neste capítulo, vamos examinar como a gestão operacional da IDE local transforma dados
+municipais dispersos, heterogêneos e geralmente desarticulados em informação espacial
+padronizada, confiável e interoperável. Para isso, vamos tratar da padronização
+institucional dos dados, da comunicação entre secretarias e da organização do trabalho
+diário com sistemas de informações geográficas (SIG). São práticas indispensáveis para
+manter a informação sobre o território atualizada e garantir que ela sirva de fato à
+tomada de decisões públicas.
 
 Há manuais tradicionais que colocam a aquisição de tecnologia à frente da organização
 dos processos. Aqui, vamos dar prioridade à estruturação da informação geográfica, à
@@ -23,12 +22,12 @@ governança dos dados e aos acordos entre áreas.
 
 ### Normas e acordos
 
-É preciso promover reuniões periódicas com cada área do município para definir regras de
-produção de dados. Nessas reuniões, é preciso definir com precisão as responsabilidades
-pela custódia de cada camada de dados, os prazos obrigatórios de atualização e a
-validade jurídica dos dados digitais em relação aos processos administrativos em papel.
-Qualquer que seja o modelo de organização escolhido, cada área também precisa designar
-um responsável para atuar como ponto de contato.
+A definição das regras de produção de dados exige reuniões periódicas com cada área do
+município. Nessas reuniões, é preciso estabelecer com precisão as responsabilidades pela
+custódia de cada camada de dados, os prazos obrigatórios de atualização e a validade
+jurídica dos dados digitais em relação aos processos administrativos em papel. Qualquer
+que seja o modelo de organização escolhido, cada área também precisa designar um
+responsável para atuar como ponto de contato.
 
 As áreas técnicas retêm informações quando acham que compartilhá-las vai lhes custar
 parte do poder ou da visibilidade que têm. A gestão política exige demonstrar ganhos
@@ -62,14 +61,14 @@ responsabilidades distintas:
 O texto desta figura está em espanhol.
 :::
 
-Cabe advertir o leitor de que contratar especialistas em grande número foge à realidade
-do orçamento municipal. O caminho viável é preparar as equipes técnicas e
-administrativas para novas funções e capacitá-las continuamente. São equipes que já
-conhecem o funcionamento interno da prefeitura. A formação técnica está longe de ser uma
-despesa acessória. É a única garantia contra a dependência externa. Uma boa prática pode
-ser capacitar servidores que depois possam repassar o que aprenderam a outros
-integrantes da administração municipal. A escolha desse primeiro grupo é decisiva, pois
-é dele que depende a capacitação “em cascata”.
+Vale um alerta. Contratar especialistas em grande número foge à realidade do orçamento
+municipal. O caminho viável é preparar as equipes técnicas e administrativas para novas
+funções e capacitá-las continuamente. São equipes que já conhecem o funcionamento
+interno da prefeitura. A formação técnica está longe de ser uma despesa acessória. É a
+única garantia contra a dependência externa. Uma boa prática pode ser capacitar
+servidores que depois possam repassar o que aprenderam a outros integrantes da
+administração municipal. A escolha desse primeiro grupo é decisiva, pois é dele que
+depende a capacitação “em cascata”.
 
 Também é preciso pensar no alcance da IDE para além da burocracia municipal. Ela deve
 oferecer camadas de acesso público a profissionais como agrimensores e arquitetos, a
@@ -86,12 +85,12 @@ informais.
 No plano institucional, é estratégico aderir às entidades que promovem a articulação nas
 províncias e no âmbito nacional[^2]. Participar dos grupos de trabalho técnicos dessas
 organizações dá acesso aos padrões vigentes e permite comparar a própria gestão com
-soluções que outros municípios já testaram. Participar regularmente de encontros de IDE
-também tem duas funções. No início, os encontros servem para capacitar a equipe e
-transferir conhecimento diretamente ao governo local, para o qual tudo ou quase tudo é
-puro aprendizado. Conforme a IDE local se consolida, esses encontros viram um espaço
-para divulgar os avanços do próprio município e formar outros participantes que começam
-a implantar suas IDEs locais.
+soluções que outros municípios já testaram. A participação regular em encontros de IDE
+tem duas funções. No início, serve para capacitar a equipe e levar conhecimento
+diretamente ao governo local, para o qual tudo, ou quase tudo, é aprendizado. Conforme a
+IDE local se consolida, esses encontros viram um espaço para divulgar os avanços do
+próprio município e formar outros participantes que começam a implantar suas IDEs
+locais.
 
 Em paralelo a esses espaços institucionais, comunidades abertas e informais, como os
 coletivos do [Geoinquietos](https://geoinquietos.org/) e os fóruns de software
@@ -104,11 +103,11 @@ informação espacial que também oferece apoio metodológico à gestão local.
 ## Como identificar e classificar os dados sobre o território
 
 Antes de partir para a captura ou a padronização técnica de camadas, a administração
-municipal deve fazer um inventário dos dados existentes. Na prática, o inventário deve
-indicar o que já existe, que áreas produzem esses dados e quais deles têm um componente
-territorial direto ou indireto. A demanda por informações varia conforme as urgências de
-cada secretaria, mas uma classificação por tema ajuda a organizar as competências locais
-em eixos de gestão claros.
+municipal deve fazer um inventário dos dados existentes. O inventário deve indicar que
+áreas produzem os dados e quais deles têm um componente territorial direto ou indireto.
+A demanda por informações varia conforme as urgências de cada secretaria, mas uma
+classificação por tema ajuda a organizar as competências locais em eixos de gestão
+claros.
 
 A classificação a seguir propõe oito eixos ou categorias fundamentais como referência
 para a esfera local. Pode haver outros eixos, e a ordem e o agrupamento podem variar.
@@ -175,17 +174,16 @@ Planejamento Urbano e do Cadastro formam a camada de base indispensável. São e
 compõem os dados básicos e fundamentais (DByF)[^4]. A malha cadastral e a malha viária
 funcionam como o “esqueleto geográfico” do município. Sem essa base geométrica sólida e
 atualizada, é impossível vincular com precisão as camadas de saúde, desenvolvimento
-social, finanças municipais ou serviços públicos. A regra de gestão exige consolidar
-primeiro o núcleo de dados cadastrais e urbanos. É sobre essa base que se integram aos
-poucos as demais categorias, de acordo com a capacidade real de cada área de responder
-pela custódia dos dados.
+social, finanças municipais ou serviços públicos. A regra de gestão é taxativa.
+Primeiro, é preciso consolidar o núcleo de dados cadastrais e urbanos. É sobre essa base
+que se integram aos poucos as demais categorias, de acordo com a capacidade real de cada
+área de responder pela custódia dos dados.
 
-Para saber quais informações municipais têm dimensão espacial, a administração deve
-fazer um inventário inicial ajustado às demandas urgentes do município. Os eixos
-temáticos tradicionais, como planejamento e cadastro territorial, saúde pública,
-educação, segurança, finanças municipais, meio ambiente, mobilidade ou demografia, são
-apenas exemplos para orientar o início do trabalho. A lista admite outros temas e não
-pretende esgotá-los.
+As demandas mais urgentes do município devem orientar o inventário inicial das
+informações com dimensão espacial. Os eixos temáticos tradicionais, como planejamento e
+cadastro territorial, saúde pública, educação, segurança, finanças municipais, meio
+ambiente, mobilidade ou demografia, são apenas exemplos para orientar o início do
+trabalho. A lista admite outros temas e não pretende esgotá-los.
 
 ![Uma forma possível de organizar os primeiros dados é priorizar a base territorial para dar mais precisão geográfica aos demais dados espaciais. Fonte: elaboração própria com ícones do [SVG Repo](https://www.svgrepo.com/collection/lightning-standart-design-icons/).](/images/fig-3-3.png){#fig-3-3}
 
@@ -193,21 +191,20 @@ pretende esgotá-los.
 O texto desta figura está em espanhol.
 :::
 
-Na prática, a estratégia é avançar por etapas, consolidando primeiro os dados cadastrais
-e viários que darão suporte às demais camadas. Nesse percurso, o município não deve
-reinventar a roda nem supor que parte do zero. Aproveitar dados que já existem, como a
-cartografia colaborativa do OpenStreetMap[^5] ou os registros vetoriais provinciais e
-nacionais, acelera o projeto. Assim, o município pode montar de imediato uma base
-funcional à qual incorporará aos poucos suas próprias informações.
+Na prática, o primeiro passo é consolidar os dados cadastrais e viários que darão
+suporte às demais camadas. Nesse percurso, o município não deve reinventar a roda nem
+supor que parte do zero. Aproveitar dados que já existem, como a cartografia
+colaborativa do OpenStreetMap[^5] ou os registros vetoriais provinciais e nacionais,
+acelera o projeto. Assim, o município pode montar de imediato uma base funcional à qual
+incorporará aos poucos suas próprias informações.
 
-A experiência municipal mostra que, seja qual for o modelo de organização adotado ou a
-necessidade de priorizar certos dados, a maturidade técnica e a disposição política
-variam entre as secretarias. Por isso, a estratégia mais prática exige também começar a
-implantação pelas unidades com maior capacidade operacional e mais dispostas a
-estruturar seus dados sobre o território. Avançar com essas “aliadas estratégicas”
-permite obter as primeiras vitórias, demonstrar a utilidade prática do projeto e
-consolidar a etapa inicial da IDE sem que o projeto emperre por causa da inércia ou da
-resistência das áreas mais reticentes.
+A experiência municipal mostra que, seja qual for o modelo de organização ou a ordem de
+prioridade dos dados, a maturidade técnica e a disposição política variam entre as
+secretarias. Por isso, é preciso também começar a implantação pelas unidades com maior
+capacidade operacional e mais dispostas a estruturar seus dados sobre o território.
+Avançar com essas “aliadas estratégicas” permite obter as primeiras vitórias, demonstrar
+a utilidade prática do projeto e consolidar a etapa inicial da IDE sem esbarrar na
+inércia ou na resistência das áreas mais reticentes.
 
 ### Catálogo de objetos geográficos
 
@@ -297,7 +294,7 @@ Outro ponto importante na digitalização e na estruturação dos dados é torna
 de qualidade um procedimento obrigatório. Fazer esse controle antes de publicar ou
 disponibilizar os dados ajuda a minimizar erros geométricos, topológicos e tabulares:
 
-- Arquivos com polígonos sobrepostos,
+- arquivos com polígonos sobrepostos,
 
 - linhas desconectadas por falta de ajuste (snapping),
 
@@ -334,8 +331,7 @@ voltar ao produtor para que ele os revise e processe.
     backend e, de modo geral, as tarefas de administrador de sistemas.
 
 [^2]: Na Argentina, dois exemplos são a Infraestrutura de Dados Espaciais da Província
-    de Buenos Aires (IDEBA) e, no âmbito federal, a Infraestrutura de Dados Espaciais da
-    República Argentina (IDERA).
+    de Buenos Aires (IDEBA) e, no âmbito federal, a IDERA.
 
 [^3]: Veja [OpenStreetMap](https://www.openstreetmap.org), projeto ao qual este livro
     dedica uma seção ([-@sec-osm]).
@@ -343,9 +339,9 @@ voltar ao produtor para que ele os revise e processe.
 [^4]: Veja [DByF da
     IDERA](https://www.idera.gob.ar/images/stories/downloads/catalogo/Descripci%C3%B3n_DByF_IDERA_V2.1.pdf).
 
-[^5]: Como já apontamos, na seção “[OpenStreetMap como banco de dados para uma
-    IDE](04-tecnologia.qmd#sec-osm)”, detalhamos como usar essa fonte de dados abertos
-    como insumo e como contribuir para esse projeto de mapa colaborativo.
+[^5]: Na seção “[OpenStreetMap como banco de dados para uma
+    IDE](04-tecnologia.qmd#sec-osm)”, vamos detalhar como usar essa fonte de dados
+    abertos como insumo e como contribuir para esse projeto de mapa colaborativo.
 
 [^6]: Na Argentina, a IDERA trabalha na atualização do catálogo para que ele contemple
     os objetos territoriais de âmbito municipal. Na data de publicação deste livro,

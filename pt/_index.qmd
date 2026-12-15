@@ -3,24 +3,24 @@ espaciais municipal.*
 
 Este livro foi pensado como uma espécie de roteiro metodológico e organizacional para
 que os governos locais construam sua soberania territorial com a implantação de uma
-infraestrutura de dados espaciais (IDE). A partir da minha experiência na gestão
-municipal, examino criticamente o que torna viável implantar uma plataforma desse tipo.
-O essencial é contar com procedimentos de trabalho bem definidos, adotar desde cedo
-padrões que garantam a interoperabilidade da informação e consolidar uma verdadeira
-cultura da informação espacial na administração pública. Com essa base, a implantação é
-possível sem que o município precise arcar com gastos proibitivos em tecnologia. Ao
-explicar como funcionam as operações de geoprocessamento aplicadas ao planejamento, à
-malha cadastral e à dinâmica demográfica, o guia ensina a integrar bancos de dados
-heterogêneos e dispersos e a transformá-los em uma ferramenta com valor analítico e
-estratégico concreto para a tomada de decisões e o ordenamento territorial do município.
+infraestrutura de dados espaciais (IDE). Com base na minha experiência na gestão
+municipal, mostro por que é possível implantar uma plataforma desse tipo sem um
+orçamento proibitivo para tecnologia. A implantação depende de procedimentos de trabalho
+bem definidos, da adoção desde cedo de padrões que garantam a interoperabilidade da
+informação e da consolidação de uma verdadeira cultura da informação espacial na
+administração pública. Ao explicar como funcionam as operações de geoprocessamento
+aplicadas ao planejamento, à malha cadastral e à dinâmica demográfica, o guia ensina a
+integrar bancos de dados heterogêneos e dispersos e a transformá-los em uma ferramenta
+com valor analítico e estratégico concreto para a tomada de decisões e o ordenamento
+territorial do município.
 
 ## Agradecimentos {.unnumbered}
 
 Às minhas irmãs *Guillermina* e *Luciana*, que foram um farol para mim tanto na vida
 afetiva quanto na acadêmica. Aos meus superiores na Prefeitura de Pergamino (em especial
-à Andrea), que me deram a oportunidade e a responsabilidade de assumir a IDE local. Aos
-Geoinquietos, um grupo de pessoas excepcionais que, com generosidade, compartilharam
-conselhos e aprendizados comigo.
+à Andrea), que me deram a oportunidade e a responsabilidade de assumir a coordenação da
+IDE local. Aos Geoinquietos, um grupo de pessoas excepcionais que, com generosidade,
+compartilharam conselhos e aprendizados comigo.
 
 ## Dedicatória {.unnumbered}
 
@@ -63,7 +63,7 @@ Se você gosta do que escrevo, pode me apoiar me pagando um café no *cafecito.a
 ## Licença de uso {.unnumbered}
 
 O documento foi produzido para que possa ser reutilizado, adaptado e compartilhado
-livremente, desde que seja compartilhado sob a mesma licença e com o crédito à autoria
+livremente. Quem o compartilhar deve manter a mesma licença e dar crédito à autoria
 original.
 
 ![Licença: [Creative Commons](https://creativecommons.org/licenses/by-sa/4.0/deed.es).](/images/fig-licencia.png){#fig-licencia}
