@@ -14,7 +14,12 @@ book:
   date: "2026-11-19"
   repo-url: https://github.com/nlebovits/ide-para-gobiernos-locales
   repo-actions: [edit, issue]
+  # The author's cover. It has Spanish text and is used as-is in every
+  # edition.
+  cover-image: images/cover.jpg
+  favicon: images/favicon.png
   sidebar:
+    logo: images/logo.png
     style: docked
     search: true
     collapse-level: 1

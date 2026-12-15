@@ -6,6 +6,7 @@ lang: en-US
 book:
   title: "Spatial Data Infrastructure for Local Governments"
   subtitle: "A Roadmap for Getting a Municipal SDI off the Ground"
+  cover-image-alt: "Book cover: layers of spatial data stacked over a city."
   site-url: https://nlebovits.github.io/ide-para-gobiernos-locales/en/
   chapters:
     - index.qmd

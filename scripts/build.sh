@@ -19,5 +19,5 @@ for lang in "${langs[@]}"; do
   quarto render --profile "${lang}"
 done
 
-cp landing/index.html languages.json docs/
+cp landing/index.html languages.json images/cover.jpg images/favicon.png docs/
 touch docs/.nojekyll
