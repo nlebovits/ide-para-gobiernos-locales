@@ -23,11 +23,11 @@ institucionais e tecnológicas que outros já travaram.
 A tecnologia é indispensável, mas jamais basta por si só. Sem um compromisso político
 explícito, nem mesmo a melhor arquitetura baseada em software livre e de código aberto
 (FOSS) ou em bancos de dados espaciais garante coisa alguma. A tecnologia dá a estrutura
-operacional. A decisão política dá viabilidade e garante a continuidade.
+operacional. A decisão política dá viabilidade e continuidade ao projeto.
 
 Por fim, implantar uma IDE municipal é um caminho complexo, mas profundamente
-transformador para as pessoas e para a comunidade. Construir a infraestrutura espacial
-do município vai além de montar visualizadores ou instalar servidores. É consolidar um
+transformador no plano pessoal e no comunitário. Construir a infraestrutura espacial do
+município vai além de pôr visualizadores ou servidores em funcionamento. É consolidar um
 ativo público que serve como ferramenta de transparência e como legado institucional
-para os cidadãos e para as futuras gestões municipais. Boa sorte e muito ânimo a cada
-equipe municipal que decide seguir por esse caminho.
+para os cidadãos e para as futuras gestões municipais. Boa sorte e muita força para cada
+equipe municipal que decidir iniciar esse trabalho.

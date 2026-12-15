@@ -39,28 +39,27 @@ para evitar resistências e garantir a cooperação. As áreas precisam particip
 ativamente da construção e da atualização do sistema. Acompanhar de fora ou colaborar de
 vez em quando é insuficiente.
 
-**Recursos.** Quando falamos em “recursos”, a prioridade é contar com pessoal
-qualificado para o trabalho. Isso exige um orçamento específico para capacitar
-continuamente a equipe, dentro e fora da prefeitura, no uso de SIG e de ferramentas
-geoespaciais e na aplicação das normas sobre metadados. É fundamental que a
-administração municipal participe ativamente dos eventos e encontros do setor, onde a
-comunidade “geo” compartilha inovações, casos de uso específicos e boas práticas. Em
-segundo lugar, é preciso investir em hardware, em equipamentos de informática adequados
-e na infraestrutura de servidores que vai hospedar os bancos de dados espaciais e os
-geosserviços.
+**Recursos.** Quando falamos em “recursos”, a prioridade é contar com pessoal capacitado
+e com o perfil adequado. Isso exige verba específica para oferecer capacitação contínua,
+interna e externa, a quem usa SIG e ferramentas geoespaciais e aplica normas sobre
+metadados. É fundamental que a administração municipal participe ativamente dos eventos
+e encontros do setor, onde a comunidade “geo” compartilha inovações, casos de uso
+específicos e boas práticas. Em segundo lugar, é preciso investir em hardware, em
+equipamentos de informática adequados e na infraestrutura de servidores que vai hospedar
+os bancos de dados espaciais e os geosserviços.
 
 **Procedimentos padronizados.** Para colocar qualquer solução em operação, é
 indispensável se organizar antes. Para evitar improvisos, a recomendação técnica é
 adotar normas e padrões nacionais ou internacionais já consolidados. Isso implica
-desenhar os fluxos de informação, padronizar as camadas de dados e estruturar os
-metadados. Nessa etapa, é fundamental definir que modelo de gestão e governança a IDE
-municipal vai adotar[^3].
+planejar a organização dos fluxos de informação, padronizar as camadas de dados e
+estruturar os metadados. Nessa etapa, é fundamental definir que modelo de gestão e
+governança a IDE municipal vai adotar[^3].
 
 **Meta.** É o rumo estratégico da infraestrutura. A instituição deve formular com
 clareza sua *missão, visão e objetivos*, em geral seguindo as regras e a regulamentação
-das IDEs já consolidadas[^4]. Essa meta, porém, pode ser ajustada conforme o que motivou
-a iniciativa na gestão local. O município deve responder a duas perguntas essenciais:
-por que precisa de uma IDE e para que vai usá-la?
+das IDEs já consolidadas[^4]. Essa meta pode ser ajustada conforme o que motivou a
+iniciativa na gestão local. Duas perguntas essenciais orientam esse ajuste. Por que o
+município precisa de uma IDE? Para que precisa dela?
 
 **Acessibilidade.** Uma IDE existe para garantir que os diversos atores institucionais
 tenham acesso à informação geoespacial de acordo com os papéis e as permissões
@@ -70,7 +69,7 @@ abertura deve ir além do uso interno da prefeitura e alcançar a população, �
 externos e instituições que precisem consultar ou reutilizar as informações sobre o
 território em tempo hábil e de forma adequada às suas necessidades.
 
-Isso nos leva a outra dimensão fundamental apontada pela IDERA.
+A abertura nos leva a citar outra dimensão fundamental apontada pela IDERA.
 
 *“As IDEs fornecem uma base para que se possa buscar, avaliar e aproveitar a informação
 geográfica. Essa base serve a usuários e produtores de todos os níveis da administração
@@ -91,8 +90,8 @@ obra viária sem garantir sua conclusão e manutenção ao longo do tempo. Pelo 
 motivo, não se pode tratar uma IDE como uma iniciativa passageira ou sujeita à vontade
 do governo da vez. Como toda política de Estado, ela exige um consenso sólido entre o
 Poder Executivo e o Poder Legislativo para que os diversos atores políticos entendam seu
-alcance, assumam seus efeitos de longo prazo e garantam sua sustentabilidade
-institucional.
+alcance, assumam a responsabilidade por seus efeitos a longo prazo e garantam sua
+sustentabilidade institucional.
 
 ## O lugar da IDE municipal na hierarquia
 
@@ -122,8 +121,8 @@ infraestruturas de escala provincial, nacional e global.
 ## Os quatro pilares de uma IDE
 
 Para que uma IDE funcione como um sistema articulado e permanente, instalar programas ou
-colocar cartografia em um site é insuficiente. A literatura acadêmica identifica *quatro
-componentes fundamentais* e interdependentes na estrutura de uma IDE.
+publicar material cartográfico em um site é insuficiente. A literatura acadêmica
+identifica *quatro componentes fundamentais* e interdependentes na estrutura de uma IDE.
 
 **Político:** Abrange a construção de consensos e a criação de incentivos
 institucionais, o marco legal que dá sustentação e continuidade à política pública e os
@@ -146,10 +145,10 @@ variados perfis, dos técnicos especialistas à população em geral.
 O texto desta figura está em espanhol.
 :::
 
-Nesta parte inicial do livro, o objetivo é entender como esses elementos compõem um
-sistema. Nos próximos capítulos, vamos examinar cada componente de diferentes
-perspectivas. Vamos deixar de lado as abstrações teóricas para olhar para a operação na
-prática, com as urgências e restrições orçamentárias da gestão municipal.
+Nesta parte inicial do livro, o objetivo é entender que esses componentes formam uma
+estrutura integrada. Nos próximos capítulos, vamos examinar cada componente de
+diferentes perspectivas. Vamos deixar de lado as abstrações teóricas para olhar para o
+trabalho do dia a dia, com as urgências e restrições orçamentárias da gestão municipal.
 
 ## Decisões baseadas em dados
 
@@ -161,9 +160,9 @@ dados e evidências objetivas, em vez de se guiar por percepções ou impulsos d
 Para entender o que muda na prática, basta comparar duas formas de lidar com o mesmo
 problema de infraestrutura urbana.
 
-**O modelo intuitivo ou reativo:** Percorrer o território, verificar a olho nu quais
-ruas de terra precisam de pavimentação e apontar trechos isolados de acordo com a
-demanda do momento.
+**O modelo intuitivo ou reativo:** Perceber a olho nu a necessidade de pavimentar ruas
+de terra, percorrer o território e apontar trechos isolados de acordo com a demanda do
+momento.
 
 **O modelo estruturado com uma IDE:** Elaborar um plano integrado de pavimentação
 asfáltica, meio-fio e sarjeta cruzando camadas de informação no escritório. A análise
@@ -174,16 +173,16 @@ moradias ao longo da via.
 
 Ter as informações geográficas sistematizadas de antemão permite projetar obras públicas
 com rigor técnico e aproveitar melhor os recursos municipais. Quando algum dado ainda
-não está disponível, a metodologia da IDE impulsiona seu levantamento e sua
-estruturação. Essas etapas são indispensáveis antes de executar o investimento público.
+não está disponível, o método de trabalho que a IDE exige impulsiona seu levantamento e
+sua estruturação. Essas etapas são indispensáveis antes de aplicar os recursos públicos.
 
 Em suma, a IDE transforma a maneira como o governo local fundamenta e prioriza suas
 decisões. Quando a necessidade de um projeto se apoia em evidências empíricas que podem
 ser verificadas espacialmente, o debate deixa de ficar sujeito à arbitrariedade do
 momento. A transparência e a precisão dos dados sobre o território dão à intervenção
-urbana uma legitimidade técnica incontestável. Isso ajuda a firmar consensos sólidos. A
-decisão pública deixa de ser alvo de controvérsias sem fundamento e se torna uma
-política objetiva, justificável e tecnicamente indiscutível.
+urbana uma legitimidade técnica incontestável. Com essa legitimidade, firmam-se
+consensos sólidos. A decisão pública deixa de ser alvo de controvérsias sem fundamento e
+se torna uma política objetiva, justificável e tecnicamente indiscutível.
 
 ## O “obscurantismo dos dados”
 
@@ -191,22 +190,22 @@ O sucesso na implantação de uma IDE vem de uma *mudança na cultura da adminis
 municipal para que passe a compartilhar suas informações*. A sofisticação do software e
 a capacidade dos servidores não determinam esse sucesso. Para consolidar uma IDE, é
 preciso *superar a inércia burocrática dos silos independentes*, fenômeno conhecido na
-prática como “obscurantismo dos dados”, e instituir uma cultura da informação espacial e
-de abertura dos dados. Assim, o conhecimento sobre o território deixa de ser um
-patrimônio fechado e se torna um ativo transversal, transparente e interoperável a
+prática como “obscurantismo dos dados”, e criar uma verdadeira cultura da informação
+espacial e de abertura dos dados. Assim, o conhecimento sobre o território deixa de ser
+um patrimônio fechado e se torna um ativo transversal, transparente e interoperável a
 serviço da gestão pública.
 
-A ciência política e a administração pública já desenvolveram uma ampla base teórica
-sobre esse comportamento.
+Esse comportamento já é tema de ampla discussão teórica na ciência política e na
+administração pública.
 
 - O segredo burocrático (*Dienstwissen*). Max Weber[^5] já alertava que é próprio das
   burocracias tentar preservar sua autoridade por meio do segredo profissional ou
-  burocrático. O domínio exclusivo do conhecimento técnico se torna uma barreira opaca
-  para evitar o controle externo.
+  burocrático. Para escapar ao controle externo, elas fazem do conhecimento técnico que
+  só elas detêm uma barreira opaca.
 
 - O “feudalismo da informação”. O termo surgiu na literatura sobre políticas públicas e
   propriedade do conhecimento[^6] para descrever a tendência de certos atores ou órgãos
-  a acumular dados como se fossem feudos privados.
+  a guardar os dados para si como se fossem feudos privados.
 
 Na prática, tanto os integrantes da administração que tomam a iniciativa dentro das
 próprias instituições quanto a população em geral sofrem com comportamentos como estes.
@@ -216,22 +215,23 @@ próprias instituições quanto a população em geral sofrem com comportamentos
   a interoperabilidade e obriga cidadãos ou outras unidades administrativas a agir como
   “entregadores de papelada” entre balcões de atendimento isolados.
 
-- O labirinto burocrático. Consiste em impor, aos cidadãos ou entre instituições,
-  exigências formais excessivas que a lei não prevê. É o caso de formulários específicos
-  que precisam ser entregues presencialmente, assinaturas autenticadas ou taxas
-  injustificadas para obter cópias ou bancos de dados atualizados.
+- O labirinto burocrático. Ocorre quando instituições impõem umas às outras ou à
+  população exigências formais excessivas que a lei não prevê. É o caso de formulários
+  específicos que exigem comparecimento presencial, assinaturas autenticadas ou taxas
+  injustificadas pela emissão de cópias ou pela reprodução de bancos de dados
+  atualizados.
 
 - O silêncio administrativo e a prorrogação sistemática de prazos. Deixar sempre correr
   até o fim os prazos legais para responder e recorrer a prorrogações sob o pretexto de
   uma “complexidade técnica” que na prática não existe, na expectativa de que o
   solicitante se canse e esqueça o pedido. Outra prática é mandar o cidadão de um balcão
   para outro, sob a alegação de que a informação pertence a outra secretaria, diretoria
-  ou unidade interna, o que fragmenta o acesso.
+  ou unidade administrativa interna, o que fragmenta o acesso.
 
 - Entrega de dados em formatos que impedem a reutilização. Fornecer informações em
   formatos que não permitem processá-las, como PDFs digitalizados em baixa resolução,
-  imagens ou documentos impressos. Isso impede ou dificulta muito a análise de grandes
-  volumes de dados.
+  imagens ou documentos impressos. Isso impede ou torna extremamente difícil analisar
+  grandes volumes de dados.
 
 - Uso indiscriminado de exceções. Abusar de cláusulas de sigilo, como as de proteção de
   dados pessoais ou de segurança pública, para negar informações de grande interesse da
@@ -265,25 +265,26 @@ Entre as áreas técnicas do município, porém, o dado precisa estar plenamente
 ser interoperável. Com a camada da rede elétrica disponível em um SIG, a equipe de Obras
 de Saneamento pode identificar de imediato as interferências subterrâneas no escritório
 e projetar uma “obra para contornar as redes existentes”. Assim, evita rompimentos
-acidentais, custos adicionais e atrasos desnecessários nas obras. Também é possível
-disponibilizar ao público apenas a parte dos dados que não é sensível. Nesse caso, a
-informação seria compartilhada e consultada em um visualizador web (pela internet).
+acidentais, custos acima do previsto e atrasos desnecessários nas obras. Também é
+possível disponibilizar ao público apenas a parte dos dados que não é sensível. Nesse
+caso, a informação seria compartilhada e consultada em um visualizador web (pela
+internet).
 
-![Caricatura do exemplo da rede de água. Um servidor tenta consertar um vazamento de água “às cegas” entre os traçados das redes elétricas. Fonte: elaboração própria com o auxílio de inteligência artificial generativa (Google e OpenAI).](/images/fig-1-5.png){#fig-1-5}
+![Caricatura do caso da rede de água. Um servidor tenta consertar um vazamento de água “às cegas” entre os traçados das redes elétricas. Fonte: elaboração própria com o auxílio de inteligência artificial generativa (Google e OpenAI).](/images/fig-1-5.png){#fig-1-5}
 
 ### O caminho para a abertura, o consenso e a decisão política
 
 Impor soluções técnicas ou instalar programas nos computadores não desmonta o
-obscurantismo dos dados. Para isso, é preciso construir uma cultura da informação
-espacial apoiada em dois pilares.
+obscurantismo dos dados. Para isso, é preciso construir uma verdadeira cultura da
+informação espacial apoiada em dois pilares.
 
 1. A decisão política firme ou “ordem de cima”. O Executivo municipal e as autoridades
    de maior escalão devem assumir que o ordenamento territorial e a interoperabilidade
-   dos dados são uma diretriz institucional de cumprimento obrigatório. Sem uma ordem
-   política clara para que todas as unidades administrativas colaborem e abram seus
-   processos, os esforços técnicos vão esbarrar na resistência das áreas em compartilhar
-   o que fazem. Como veremos adiante, essa diretriz pode ser formalizada e reforçada por
-   decreto, por lei municipal (ordenanza) ou por ambos.
+   dos dados devem ser tratados como uma diretriz institucional obrigatória. Sem uma
+   ordem política clara para que todas as unidades administrativas colaborem e abram
+   seus processos, os esforços técnicos vão travar porque as áreas insistem em manter o
+   próprio trabalho fechado. Como veremos adiante, essa diretriz pode ser formalizada e
+   reforçada por decreto, por lei municipal (ordenanza) ou por ambos.
 
 2. A construção de consensos e incentivos ou “acordos entre áreas”. Abrir os dados deve
    ser uma forma de valorizar o trabalho de cada área, sem que a equipe sinta que está
@@ -303,14 +304,13 @@ O texto desta figura está em espanhol.
 
 Entender as várias dimensões de uma IDE e reconhecer que é preciso desmontar os feudos
 de dados são os fundamentos desse processo. A vontade política de abrir os dados e dar
-transparência à gestão precisa se traduzir em uma forma concreta de organizar a
-administração. Uma vez estabelecido que a informação sobre o território deve ser um
-ativo compartilhado, surge uma pergunta prática para a administração municipal. Como
-estruturar e governar esse sistema de acordo com a realidade local? No próximo capítulo,
-analisamos diferentes caminhos para a implantação, das abordagens *top-down* e
-*bottom-up* à escolha entre modelos centralizados e descentralizados. A análise dá
-critérios para definir a estrutura organizacional mais adequada a cada etapa da gestão
-municipal.
+transparência à gestão precisa ganhar forma numa estrutura institucional concreta. Uma
+vez estabelecido que a informação sobre o território deve ser um ativo compartilhado,
+surge uma pergunta prática para a administração municipal. Como estruturar e governar
+esse sistema de acordo com a realidade local? No próximo capítulo, analisamos diferentes
+caminhos para a implantação, das abordagens *top-down* e *bottom-up* à escolha entre
+modelos centralizados e descentralizados. A análise dá critérios para definir a
+estrutura organizacional mais adequada a cada etapa da gestão municipal.
 
 [^1]: Veja [QGIS](https://www.qgis.org). O livro trata de SIG na seção
     [-@sec-sig-escritorio].

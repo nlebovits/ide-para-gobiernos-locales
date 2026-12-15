@@ -2,8 +2,8 @@
 
 Do que trata este livro? A ideia é acompanhar os municípios que querem implantar uma
 infraestrutura de dados espaciais (IDE). Como indica o subtítulo, este é um guia técnico
-e operacional para dar os primeiros passos, escrito com base na minha experiência à
-frente de uma IDE no governo local.
+e operacional para dar os primeiros passos, fruto direto da minha experiência à frente
+da gestão de uma IDE no governo local.
 
 Ao longo dos anos, perdi a conta das consultas que recebi de representantes de governos
 locais que estiveram nas apresentações e nos fóruns de que participo, tanto online
@@ -22,9 +22,9 @@ Estou convencido de que todo município deve gerenciar as informações sobre se
 território com as ferramentas adequadas, os sistemas de informações geográficas (SIG). A
 partir de certo porte ou grau de complexidade urbana, todo governo local precisa dar um
 passo adiante e consolidar sua própria IDE. Hoje, cobra-se das instituições públicas
-transparência e dados abertos. Uma IDE responde a esse mesmo imperativo democrático ao
-trabalhar com conjuntos de dados espaciais estruturados de acordo com normas e padrões
-de interoperabilidade.
+transparência e dados abertos. Uma IDE responde a esse mesmo imperativo democrático, com
+foco em conjuntos de dados espaciais estruturados de acordo com normas e padrões de
+interoperabilidade.
 
 O que leva um município a construir uma IDE? O que realmente o motiva? Este livro busca
 responder a essas perguntas de forma organizada. Foi pensado tanto para autoridades
@@ -39,6 +39,6 @@ exaustiva e infalível. É uma síntese de uma experiência de gestão que conti
 sempre aberta a melhorias e enriquecida pelas trocas com colegas que abriram caminho
 antes de mim. Se estas páginas ajudarem um município a tomar uma decisão ou a evitar um
 tropeço na execução, terão cumprido plenamente seu propósito. Com essa expectativa,
-deixo uma recomendação de gestão. No fim das contas, o sucesso de uma IDE se apoia em
-três fatores inegociáveis que vão além da tecnologia: constância, capacitação e decisão
-política.
+encerro com uma recomendação central para a gestão. No fim das contas, o sucesso de uma
+IDE depende de três fatores inegociáveis, qualquer que seja a tecnologia. São eles a
+constância, a capacitação e a decisão política.

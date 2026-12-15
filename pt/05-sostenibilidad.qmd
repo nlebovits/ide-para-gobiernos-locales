@@ -26,21 +26,22 @@ edificações e transferências de propriedade ao sistema municipal. Assim, o tr
 desses profissionais no setor privado passa a alimentar continuamente a atualização da
 cartografia. Nas escalas regional e nacional, a articulação com órgãos técnicos, como os
 institutos agropecuários e industriais, e com institutos de estatística fornece camadas
-de contexto de alta precisão. Isso evita gastar recursos em duplicidade com tarefas que
-o município não consegue realizar por conta própria.
+de contexto de alta precisão. Isso evita desperdiçar recursos duplicando tarefas que o
+município não consegue realizar por conta própria.
 
 Abrir a IDE ao sistema educacional é uma forma eficiente de apresentar o trabalho
-cotidiano com os dados geográficos publicados de forma aberta e gratuita. A aproximação
-com universidades, instituições de formação de professores e escolas de ensino médio que
-ofereçam cursos ou disciplinas ligados ao território precisa ir além da divulgação
-institucional e se tornar uma parceria de trabalho que beneficie os dois lados. Quando a
-plataforma municipal serve de recurso didático para o ensino de geografia local e de
-insumo para pesquisas acadêmicas, estudantes e docentes passam a usar e avaliar o
-sistema continuamente. Planejar juntos projetos de mapeamento colaborativo sobre temas
-específicos, como a cobertura de equipamentos comunitários, a acessibilidade urbana ou o
-estado da arborização, também permite alimentar o banco de dados municipal com
-levantamentos de campo estruturados e validados. Isso multiplica a capacidade de coleta
-do município e dá legitimidade social ao uso dos dados públicos.
+cotidiano com os dados geográficos publicados de forma aberta e gratuita. Levar esse
+trabalho para fora da prefeitura e procurar universidades, instituições de formação de
+professores e escolas de ensino médio com cursos ou disciplinas ligados ao território
+deve ir além da divulgação institucional e resultar numa parceria de trabalho que
+beneficie os dois lados. Ao promover a plataforma municipal como recurso didático para o
+ensino da geografia local e como insumo para pesquisas acadêmicas, a prefeitura faz com
+que estudantes e docentes passem a usar e avaliar o sistema continuamente. Planejar em
+conjunto projetos de mapeamento colaborativo sobre temas específicos, como a cobertura
+de equipamentos comunitários, a acessibilidade urbana ou o estado da arborização, também
+permite alimentar o banco de dados municipal com levantamentos de campo estruturados e
+validados. Isso multiplica a capacidade de coleta do município e dá legitimidade social
+ao uso dos dados públicos.
 
 ![Instituições e órgãos com os quais é possível firmar acordos institucionais para produzir e usar dados espaciais. Imagens do [SVG Repo](https://www.svgrepo.com/collection/responsive-flat-icons/).](/images/fig-5-2.png){#fig-5-2}
 
@@ -52,7 +53,7 @@ O texto desta figura está em espanhol.
 
 A consolidação de uma IDE vai além de colocar os servidores em operação e publicar as
 primeiras camadas. Para sobreviver na administração municipal, a plataforma precisa se
-respaldar em normas e conquistar legitimidade política e social. Na história da
+proteger por meio de normas e conquistar legitimidade política e social. Na história da
 administração local, muitas iniciativas técnicas valiosas desapareceram depois de uma
 alternância de governo ou de uma mudança na equipe de governo, por falta de respaldo
 institucional e visibilidade pública. Uma IDE se consolida quando perdura para além da
@@ -73,9 +74,9 @@ andamento*. Nesse momento, o instrumento legal protege o que já se conquistou. 
 obrigatória a troca de dados entre secretarias, define as responsabilidades formais de
 custódia e protege a continuidade da infraestrutura diante das mudanças políticas.
 
-Para consolidar a IDE em lei, a melhor estratégia é que o Executivo municipal lidere a
-iniciativa e que as diferentes bancadas da Câmara Municipal (o Legislativo local)
-cheguem a um consenso sobre a lei. Uma nova gestão pode facilmente alterar ou revogar um
+Como estratégia de consolidação jurídica, vale dar preferência a uma lei que o Executivo
+municipal promova e que resulte de um acordo entre as diferentes bancadas da Câmara
+Municipal (o Legislativo local). Uma nova gestão pode facilmente alterar ou revogar um
 decreto do Executivo. A lei municipal democratiza e protege a institucionalização da
 IDE. O decreto expressa uma decisão unilateral do governo da vez, enquanto a lei
 constrói o consenso político necessário para fazer da infraestrutura espacial uma
@@ -89,20 +90,20 @@ invisível para as autoridades responsáveis pelas decisões e dispensável dian
 eventuais cortes no orçamento. Uma agenda ativa de comunicação transforma esse insumo
 técnico em um ativo para a comunidade. Para divulgar mapas temáticos, visualizadores de
 obras públicas e de serviços urbanos e dados abertos, vale usar as redes sociais e os
-blogs institucionais, participar de encontros e publicar materiais acadêmicos,
-educativos ou dos dois tipos. Uma estratégia interessante que costuma funcionar é fazer
+blogs institucionais, participar de encontros e publicar materiais acadêmicos ou
+educativos, ou ambos. Uma estratégia interessante que costuma funcionar é fazer
 parcerias com outras áreas municipais ou órgãos na hora de publicar e comunicar. As
 ações conjuntas ganham, assim, mais legitimidade institucional.
 
 Quando moradores, imprensa, profissionais e instituições locais incorporam a IDE ao dia
-a dia, a plataforma ganha uma legitimidade social que é a defesa mais sólida diante de
-qualquer ameaça de desmonte institucional e evita que ela caia no esquecimento por falta
-de uso. “O que não se mostra não existe”. Uma estratégia de comunicação que inclua redes
-sociais, comunicados à imprensa ou boletins internos ajuda a mostrar as tarefas
+a dia, a plataforma ganha legitimidade social. Essa é a defesa mais sólida contra
+qualquer ameaça de desmonte institucional e evita que a IDE caia no esquecimento por
+falta de uso. “O que não se mostra não existe”. Uma estratégia de comunicação que inclua
+redes sociais, comunicados à imprensa ou boletins internos ajuda a mostrar as tarefas
 cotidianas do setor da IDE. Dar visibilidade a esse trabalho pode abrir oportunidades e
 criar uma ponte entre interlocutores.
 
-![A metáfora do iceberg serve de exemplo. O trabalho do dia a dia corresponde a 100%, mas só uma parte fica visível. Fonte: elaboração própria com o auxílio de inteligência artificial generativa (Google).](/images/fig-5-3.png){#fig-5-3}
+![Na metáfora do iceberg, o bloco de gelo inteiro representa 100% do trabalho cotidiano, mas só uma parte fica visível. Fonte: elaboração própria com o auxílio de inteligência artificial generativa (Google).](/images/fig-5-3.png){#fig-5-3}
 
 ### Da IDE ao conhecimento geoespacial
 
@@ -119,9 +120,9 @@ As IDEs organizam e fornecem dados interoperáveis por meio de padrões, serviç
 metadados. As infraestruturas de conhecimento geoespacial se apoiam nessa base e
 combinam essas informações com semântica[^4], modelos e processos automatizados para
 transformar dados em decisões contextualizadas. Nessa nova perspectiva filosófica e
-tecnológica, o dado espacial se transforma em informação numa IDE. Ao contextualizar os
-dados e integrá-los a outras ferramentas, a IDE evolui para uma infraestrutura de
-conhecimento que permite tomar decisões melhores.
+tecnológica, o dado espacial se transforma em informação numa IDE. Quando os dados
+ganham contexto e são integrados a outras ferramentas, a IDE evolui para uma
+infraestrutura de conhecimento que permite tomar decisões melhores.
 
 ![“Pirâmide cognitiva da gestão do conhecimento”. Representa a evolução dos dados rumo à sabedoria. Fonte: elaboração própria com o auxílio de inteligência artificial generativa (OpenAI).](/images/fig-5-4.png){#fig-5-4}
 
@@ -131,16 +132,16 @@ O texto desta figura está em espanhol.
 
 Faz sentido que essa visão surja num cenário saturado de sensores e informações em tempo
 real, em que a capacidade humana é insuficiente para interpretar volumes enormes de
-dados. A GKI, porém, deve ser entendida como uma estrutura conceitual que está surgindo
-e ainda está em construção. Seria prematuro tratá-la como um produto acabado ou uma
-receita aplicável de imediato.
+dados. A GKI, porém, deve ser entendida como um marco conceitual emergente, em plena
+construção. Seria prematuro tratá-la como um produto acabado ou uma receita aplicável de
+imediato.
 
 O que se destaca no conceito é a passagem dos visualizadores estáticos para um modelo
 dinâmico, centrado na análise preditiva, na automatização dos fluxos de dados por meio
 de interfaces de programação de aplicações (APIs), no uso da web semântica e na
 capacidade de responder a consultas em linguagem natural. Em matéria de governança, a
-GKI dispensa reinventar a roda. Ela se apoia diretamente nas nove vias estratégicas do
-Marco Integrado de Informação Geoespacial das Nações Unidas
+GKI evita reinventar a roda e se apoia diretamente nas nove vias estratégicas do Marco
+Integrado de Informação Geoespacial das Nações Unidas
 ([UN-IGIF](https://www.cepal.org/sites/default/files/presentations/igif-vias-estrategicas-cuba_cepal-abr2024.pdf)).
 Por isso, é impossível sequer pensar em uma GKI sem que já exista uma IDE sólida. Querer
 dar o salto para a inteligência artificial ou para o consumo automatizado de contexto
@@ -154,28 +155,28 @@ O texto desta figura está em espanhol.
 :::
 
 Por fim, a perspectiva da GKI abre caminho para consolidar ambientes mais avançados,
-como os de gêmeos digitais[^5] e de integração com a modelagem da informação da
-construção (BIM)[^6]. Embora essas ferramentas estejam além do que uma administração
-local pode assumir nas primeiras etapas, elas são o ponto de convergência natural para o
-qual a IDE municipal poderá evoluir quando chegar à maturidade técnica e institucional.
+como os que usam gêmeos digitais[^5] ou integram a modelagem da informação da construção
+(BIM)[^6]. Embora essas ferramentas ultrapassem o escopo inicial de uma administração
+local, elas são o ponto de convergência natural para o qual a IDE municipal poderá
+evoluir quando chegar à maturidade técnica e institucional.
 
 [^1]: A expressão “Publish or perish” vem do meio acadêmico anglófono. Ela se
     popularizou em meados do século XX para descrever a pressão sobre os pesquisadores
-    para que publiquem trabalhos continuamente se quiserem manter seus postos,
-    financiamento e relevância.
+    científicos para que publiquem trabalhos continuamente se quiserem manter seus
+    postos, financiamento e relevância.
 
 [^2]: Também conhecida como [Indústria
     4.0](https://es.wikipedia.org/wiki/Cuarta_Revoluci%C3%B3n_Industrial), a Quarta
     Revolução Industrial é uma proposta para explicar uma nova etapa da
-    industrialização, impulsionada principalmente pelas tecnologias da informação.
+    industrialização, impulsionada principalmente por tecnologias de computação.
 
 [^3]: Veja o artigo [Geospatial Knowledge
     Infrastructure](https://geospatialworld.net/gki/) (em inglês) para entender melhor
     as características da GKI.
 
-[^4]: A web semântica é uma proposta do World Wide Web Consortium (W3C) que busca tornar
-    a informação fácil de interpretar e processar também para as máquinas, além dos
-    seres humanos. Veja [Web
+[^4]: A web semântica é uma proposta do World Wide Web Consortium (W3C) que busca fazer
+    com que a informação seja fácil de interpretar e processar tanto por seres humanos
+    quanto por máquinas. Veja [Web
     semântica](https://es.wikipedia.org/wiki/Web_sem%C3%A1ntica).
 
 [^5]: É uma representação ou réplica virtual estruturada de elementos, infraestruturas e
@@ -186,5 +187,5 @@ qual a IDE municipal poderá evoluir quando chegar à maturidade técnica e inst
     projeto de edificação ou obra de infraestrutura durante todo o seu ciclo de vida. Em
     comparação com um desenho assistido por computador (CAD) ou um modelo 3D
     convencional, o objeto BIM se distingue por ser paramétrico. Cada elemento da
-    edificação reúne informações físicas, técnicas, econômicas e de manutenção. Veja
+    edificação integra informações físicas, técnicas, econômicas e de manutenção. Veja
     [BIM](https://es.wikipedia.org/wiki/Modelado_de_informaci%C3%B3n_de_construcci%C3%B3n).

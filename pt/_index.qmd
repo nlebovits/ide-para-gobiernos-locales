@@ -4,15 +4,15 @@ espaciais municipal.*
 Este livro foi pensado como uma espécie de roteiro metodológico e organizacional para
 que os governos locais construam sua soberania territorial com a implantação de uma
 infraestrutura de dados espaciais (IDE). A partir da minha experiência na gestão
-municipal, analiso o que sustenta uma plataforma desse tipo e mostro que a implantação é
-possível sem um orçamento de tecnologia fora do alcance do município. Ela exige
-procedimentos de trabalho bem definidos, a adoção de padrões desde cedo para garantir a
-interoperabilidade da informação e a consolidação de uma cultura da informação espacial
-na administração pública. Ao explicar a lógica das operações de geoprocessamento
-aplicadas ao planejamento, à malha cadastral e à dinâmica demográfica, o guia ensina a
-integrar bancos de dados heterogêneos e dispersos e a transformá-los em uma ferramenta
-de análise com valor estratégico para a tomada de decisões e o ordenamento territorial
-do município.
+municipal, examino criticamente o que torna viável implantar uma plataforma desse tipo.
+O essencial é contar com procedimentos de trabalho bem definidos, adotar desde cedo
+padrões que garantam a interoperabilidade da informação e consolidar uma verdadeira
+cultura da informação espacial na administração pública. Com essa base, a implantação é
+possível sem que o município precise arcar com gastos proibitivos em tecnologia. Ao
+explicar como funcionam as operações de geoprocessamento aplicadas ao planejamento, à
+malha cadastral e à dinâmica demográfica, o guia ensina a integrar bancos de dados
+heterogêneos e dispersos e a transformá-los em uma ferramenta com valor analítico e
+estratégico concreto para a tomada de decisões e o ordenamento territorial do município.
 
 ## Agradecimentos {.unnumbered}
 
@@ -29,8 +29,8 @@ comigo para que eu escrevesse este livro.
 
 ## Revisores {.unnumbered}
 
-Os “Geoinquietos” abaixo revisaram a primeira versão do texto e contribuíram com
-correções e ideias. Meu muito obrigado a eles.
+Os Geoinquietos abaixo revisaram a versão preliminar do texto e contribuíram com
+correções e ideias. Muito obrigado a todos eles.
 
 - Nissim Lebovits
 - Daniel Bellomo
@@ -47,10 +47,10 @@ Pergamino](http://ide.pergamino.gob.ar)).
 
 Minha trajetória no “mundo geo” começou lá por 2013, quando conheci a versão 2 do
 *QGIS*. Desde então, não parei de aprender sobre dados espaciais e sensoriamento remoto,
-sempre com a filosofia do código aberto como bandeira. Gosto muito da vida em
-comunidade. Por isso, participo ativamente dos “[Geoinquietos de
-Argentina](https://t.me/geoinquietosar)”, do grupo de usuários do “[QGIS
-Argentina](https://t.me/QgisArgentina)” e da comunidade de mapeamento colaborativo
+sempre com a filosofia do código aberto como bandeira. Adoro a vida em comunidade. Por
+isso, participo ativamente do grupo [Geoinquietos de
+Argentina](https://t.me/geoinquietosar), do grupo de usuários do [QGIS
+Argentina](https://t.me/QgisArgentina) e da comunidade de mapeamento colaborativo
 [OpenStreetMap Argentina](https://t.me/osm_ar). Acredito que o conhecimento deve ser
 livre e, acima de tudo, que ele ganha valor de verdade quando é compartilhado.
 
