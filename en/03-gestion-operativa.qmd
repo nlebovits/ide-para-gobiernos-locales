@@ -49,11 +49,7 @@ follows.
 3. Internal data users: Municipal employees and officials who use the information to
    make day-to-day decisions.
 
-![The roles that keep an SDI running. Source: Created by the author with generative AI assistance (OpenAI).](/images/fig-3-1.png){#fig-3-1}
-
-::: {.figure-lang-note}
-The text in this figure is in Spanish.
-:::
+![The roles that keep an SDI running. Source: Created by the author with generative AI assistance (OpenAI). Figure text translated from the Spanish.](/images/en/fig-3-1.png){#fig-3-1}
 
 Municipal budgets can’t realistically support hiring specialists in large numbers. The
 practical strategy is to retrain the technical and administrative staff who already know
@@ -138,11 +134,7 @@ signs and markings, traffic signals, directions of travel, and traffic restricti
 **Population and demographics:** This brings together georeferenced statistics from
 censuses, household surveys, and population growth projections.
 
-![Possible categories for a local SDI. Source: Created by the author with generative AI assistance (Google).](/images/fig-3-2.png){#fig-3-2}
-
-::: {.figure-lang-note}
-The text in this figure is in Spanish.
-:::
+![Possible categories for a local SDI. Source: Created by the author with generative AI assistance (Google). Figure text translated from the Spanish.](/images/en/fig-3-2.png){#fig-3-2}
 
 Trying to do everything at once is the quickest way to bring the work to a halt. This
 list is a guide. It would be a mistake to assume that a municipal administration should,
@@ -168,11 +160,7 @@ planning and the cadastre, public health, education, public safety, finance, the
 environment, mobility, and demographics as examples to get started. You can adapt or
 expand this list of themes.
 
-![One way to organize the first datasets. Establishing the spatial base first improves the geographic accuracy of the other spatial data. Source: Created by the author using icons from [SVG Repo](https://www.svgrepo.com/collection/lightning-standart-design-icons/).](/images/fig-3-3.png){#fig-3-3}
-
-::: {.figure-lang-note}
-The text in this figure is in Spanish.
-:::
+![One way to organize the first datasets. Establishing the spatial base first improves the geographic accuracy of the other spatial data. Source: Created by the author using icons from [SVG Repo](https://www.svgrepo.com/collection/lightning-standart-design-icons/). Figure text translated from the Spanish.](/images/en/fig-3-3.png){#fig-3-3}
 
 Build in stages around a solid base of parcel and street data. There’s no need for a
 municipality to reinvent the wheel or assume it’s starting from scratch. Use existing
@@ -286,11 +274,7 @@ enough. Before promoting a layer from a working or draft environment to the prod
 database, the technical team must apply logical validation rules using the GIS client’s
 or database engine’s built-in tools.
 
-![Common errors in spatial data production. Source: Created by the author with generative AI assistance (Google).](/images/fig-3-4.png){#fig-3-4}
-
-::: {.figure-lang-note}
-The text in this figure is in Spanish.
-:::
+![Common errors in spatial data production. Source: Created by the author with generative AI assistance (Google). Figure text translated from the Spanish.](/images/en/fig-3-4.png){#fig-3-4}
 
 Technical audits are a standard part of maintenance and need to recur throughout the
 life of the SDI. Make the SDI coordinator formally responsible for quality control and

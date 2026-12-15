@@ -41,11 +41,7 @@ vão funcionar os fluxos de trabalho e a governança da informação geográfica
 a sustentabilidade da IDE ao longo do tempo dependem dessa resposta, que se resume à
 escolha entre dois modelos de gestão, o *centralizado* e o *descentralizado*.
 
-![Fonte: elaboração própria com o auxílio de inteligência artificial generativa (OpenAI).](/images/fig-2-1.png){#fig-2-1}
-
-::: {.figure-lang-note}
-O texto desta figura está em espanhol.
-:::
+![Fonte: elaboração própria com o auxílio de inteligência artificial generativa (OpenAI). Texto da figura traduzido do espanhol.](/images/pt/fig-2-1.png){#fig-2-1}
 
 ### O modelo centralizado
 
@@ -109,11 +105,7 @@ iniciativa toma na hierarquia[^c2-4].
   operacionais específicas que percebem a necessidade de gerenciar dados espaciais com
   ferramentas adequadas e reconhecem o valor estratégico de abrir a informação pública.
 
-![Como escolher um modelo. Fonte: elaboração própria com o auxílio de inteligência artificial generativa (OpenAI).](/images/fig-2-2.png){#fig-2-2}
-
-::: {.figure-lang-note}
-O texto desta figura está em espanhol.
-:::
+![Como escolher um modelo. Fonte: elaboração própria com o auxílio de inteligência artificial generativa (OpenAI). Texto da figura traduzido do espanhol.](/images/pt/fig-2-2.png){#fig-2-2}
 
 Vejamos as principais situações que orientam essa decisão nos municípios.
 

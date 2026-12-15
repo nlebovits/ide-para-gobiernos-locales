@@ -37,11 +37,7 @@ question to answer. How will it structure workflows and govern geographic inform
 The answer determines whether the SDI will succeed and last, and it comes down to a
 choice between two models, *centralized* and *decentralized*.
 
-![Source: Created by the author with generative AI assistance (OpenAI).](/images/fig-2-1.png){#fig-2-1}
-
-::: {.figure-lang-note}
-The text in this figure is in Spanish.
-:::
+![Source: Created by the author with generative AI assistance (OpenAI). Figure text translated from the Spanish.](/images/en/fig-2-1.png){#fig-2-1}
 
 ### The centralized model
 
@@ -98,11 +94,7 @@ The initiative usually comes from one of two groups[^c2-4].
   operational units that need the right tools to manage spatial data and see the
   strategic value of opening up public information.
 
-![Choosing a model. Source: Created by the author with generative AI assistance (OpenAI).](/images/fig-2-2.png){#fig-2-2}
-
-::: {.figure-lang-note}
-The text in this figure is in Spanish.
-:::
+![Choosing a model. Source: Created by the author with generative AI assistance (OpenAI). Figure text translated from the Spanish.](/images/en/fig-2-2.png){#fig-2-2}
 
 In municipal government, a few common circumstances shape that choice.
 

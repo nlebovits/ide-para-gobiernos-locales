@@ -1,5 +1,23 @@
 # Figures with Spanish text
 
+## Translated figures
+
+These diagrams have a translated image in each edition, at
+`images/<lang>/<figure>.png`. The edition's text points to that image,
+and the figure gets no language note:
+
+`fig-licencia`, `fig-1-1`, `fig-1-2`, `fig-1-3`, `fig-1-6`, `fig-2-1`, `fig-2-2`, `fig-3-1`, `fig-3-2`, `fig-3-3`, `fig-3-4`, `fig-4-4`, `fig-4-5`, `fig-4-6`, `fig-4-11`, `fig-4-12`, `fig-4-13`, `fig-4-16`, `fig-5-2`, `fig-5-4`, `fig-5-5`.
+
+They were regenerated from the Spanish originals with an image
+generation model, which kept the layout, icons, and colors and replaced
+the text. Each one was checked label by label against the original by a
+second reviewer.
+
+## Figures that keep the Spanish image
+
+For the other figures marked **Yes** below, mostly screenshots, the
+edition keeps the Spanish image and adds the language note.
+
 Add the figure language note for every **Yes** in the **Spanish text?** column. The panel letters indicate the order of the images in each Quarto figure. If any panel is marked **Yes**, add one note after the whole figure.
 
 The last column records whether an English image would help readers follow the figure. For screenshots, general menus, browser tabs, search boxes, account controls, attribution links, and map place names are incidental unless the passage relies on them. The table identifies relevant exceptions, such as layer names, query controls, or metadata fields.

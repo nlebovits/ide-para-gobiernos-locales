@@ -19,9 +19,11 @@ original; every other language is a translation of it.
   the terms in `translation/glossary-es-<lang>.md` (English: `en`,
   Brazilian Portuguese: `pt`). Translate from the Spanish. Add new terms
   to the glossary instead of choosing a rendering in one chapter only.
-- Figures whose images contain Spanish text get a
-  `::: {.figure-lang-note}` block in non-Spanish editions. The list is in
-  `translation/figures-with-spanish-text.md`.
+- Diagrams with Spanish text have a translated version per edition in
+  `images/<lang>/`, with the same file name. Other figures with Spanish
+  text, mostly screenshots, keep the Spanish image and get a
+  `::: {.figure-lang-note}` block in non-Spanish editions. Both lists are
+  in `translation/figures-with-spanish-text.md`.
 - The language list lives in `languages.json`. Add a language with
   `scripts/add-language.py`, not by hand.
 

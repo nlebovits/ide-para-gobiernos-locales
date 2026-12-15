@@ -39,11 +39,7 @@ urban trees brings structured, validated field data into the municipal database.
 multiplies the municipality’s capacity to collect data while building support for the
 use of public data.
 
-![The municipality can make agreements with these institutions and organizations to produce and use spatial data. Images from [SVG Repo](https://www.svgrepo.com/collection/responsive-flat-icons/).](/images/fig-5-2.png){#fig-5-2}
-
-::: {.figure-lang-note}
-The text in this figure is in Spanish.
-:::
+![The municipality can make agreements with these institutions and organizations to produce and use spatial data. Images from [SVG Repo](https://www.svgrepo.com/collection/responsive-flat-icons/). Figure text translated from the Spanish.](/images/en/fig-5-2.png){#fig-5-2}
 
 ## Putting the SDI on a lasting footing
 
@@ -116,11 +112,7 @@ From this new philosophical and technological perspective, an SDI turns spatial 
 into information. Putting that information in context and combining it with other tools
 creates a knowledge infrastructure that supports better decisions.
 
-![“Cognitive pyramid for knowledge management.” It shows how data progresses toward wisdom. Source: Created by the author with generative AI assistance (OpenAI).](/images/fig-5-4.png){#fig-5-4}
-
-::: {.figure-lang-note}
-The text in this figure is in Spanish.
-:::
+![“Cognitive pyramid for knowledge management.” It shows how data progresses toward wisdom. Source: Created by the author with generative AI assistance (OpenAI). Figure text translated from the Spanish.](/images/en/fig-5-4.png){#fig-5-4}
 
 It makes sense that this vision is emerging in a world full of sensors and real-time
 information, where people can’t make sense of such vast amounts of data on their own.
@@ -138,11 +130,7 @@ or have systems use contextual information automatically before putting normaliz
 relational databases, up-to-date feature catalogs, and institutional agreements on data
 custody in place is a technocratic fantasy.
 
-![Puzzle showing the UN-IGIF’s “Nine Strategic Pathways.” Source: Translated by the author from the [UN-IGIF framework](https://ggim.un.org/UN-IGIF/documents/IGIF-SP_PARTE%201_ESTRATEGIA%20GLOBAL_SecundaEdicion_FINAL.pdf) with generative AI assistance (OpenAI).](/images/fig-5-5.png){#fig-5-5}
-
-::: {.figure-lang-note}
-The text in this figure is in Spanish.
-:::
+![Puzzle showing the UN-IGIF’s “Nine Strategic Pathways.” Source: Translated by the author from the [UN-IGIF framework](https://ggim.un.org/UN-IGIF/documents/IGIF-SP_PARTE%201_ESTRATEGIA%20GLOBAL_SecundaEdicion_FINAL.pdf) with generative AI assistance (OpenAI). Figure text translated from the Spanish.](/images/en/fig-5-5.png){#fig-5-5}
 
 GKI also opens the door to more advanced applications, including digital twins[^c5-5]
 and integration with building information modeling (BIM).[^c5-6] These tools are beyond

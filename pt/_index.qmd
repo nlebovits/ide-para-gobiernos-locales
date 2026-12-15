@@ -66,11 +66,7 @@ O documento foi produzido para que possa ser reutilizado, adaptado e compartilha
 livremente. Quem o compartilhar deve manter a mesma licença e dar crédito à autoria
 original.
 
-![Licença: [Creative Commons](https://creativecommons.org/licenses/by-sa/4.0/deed.es).](/images/fig-licencia.png){#fig-licencia}
-
-::: {.figure-lang-note}
-O texto desta figura está em espanhol.
-:::
+![Licença: [Creative Commons](https://creativecommons.org/licenses/by-sa/4.0/deed.es). Texto da figura traduzido do espanhol.](/images/pt/fig-licencia.png){#fig-licencia}
 
 ## Versão {.unnumbered}
 

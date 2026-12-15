@@ -42,11 +42,7 @@ acessibilidade urbana ou o estado da arborização, também permite alimentar o 
 dados municipal com levantamentos de campo estruturados e validados. Isso multiplica a
 capacidade de coleta do município e dá legitimidade social ao uso dos dados públicos.
 
-![Instituições e órgãos com os quais é possível firmar acordos institucionais para produzir e usar dados espaciais. Imagens do [SVG Repo](https://www.svgrepo.com/collection/responsive-flat-icons/).](/images/fig-5-2.png){#fig-5-2}
-
-::: {.figure-lang-note}
-O texto desta figura está em espanhol.
-:::
+![Instituições e órgãos com os quais é possível firmar acordos institucionais para produzir e usar dados espaciais. Imagens do [SVG Repo](https://www.svgrepo.com/collection/responsive-flat-icons/). Texto da figura traduzido do espanhol.](/images/pt/fig-5-2.png){#fig-5-2}
 
 ## Consolidação de uma IDE
 
@@ -123,11 +119,7 @@ transforma em informação numa IDE. Quando os dados ganham contexto e são inte
 outras ferramentas, a IDE evolui para uma infraestrutura de conhecimento que permite
 tomar decisões melhores.
 
-![“Pirâmide cognitiva da gestão do conhecimento”. Representa a evolução dos dados rumo à sabedoria. Fonte: elaboração própria com o auxílio de inteligência artificial generativa (OpenAI).](/images/fig-5-4.png){#fig-5-4}
-
-::: {.figure-lang-note}
-O texto desta figura está em espanhol.
-:::
+![“Pirâmide cognitiva da gestão do conhecimento”. Representa a evolução dos dados rumo à sabedoria. Fonte: elaboração própria com o auxílio de inteligência artificial generativa (OpenAI). Texto da figura traduzido do espanhol.](/images/pt/fig-5-4.png){#fig-5-4}
 
 Faz sentido que essa visão surja num cenário saturado de sensores e informações em tempo
 real, em que a capacidade humana é insuficiente para interpretar volumes enormes de
@@ -147,11 +139,7 @@ dar o salto para a inteligência artificial ou para o consumo automatizado de co
 sem antes contar com bancos de dados relacionais normalizados, catálogos de objetos
 geográficos em vigor e acordos institucionais de custódia é uma ilusão tecnocrática.
 
-![Quebra-cabeça das “9 vias estratégicas” do UN-IGIF. Fonte: tradução do autor com base no [Marco UN-IGIF](https://ggim.un.org/UN-IGIF/documents/IGIF-SP_PARTE%201_ESTRATEGIA%20GLOBAL_SecundaEdicion_FINAL.pdf), com o auxílio de inteligência artificial generativa (OpenAI).](/images/fig-5-5.png){#fig-5-5}
-
-::: {.figure-lang-note}
-O texto desta figura está em espanhol.
-:::
+![Quebra-cabeça das “9 vias estratégicas” do UN-IGIF. Fonte: tradução do autor com base no [Marco UN-IGIF](https://ggim.un.org/UN-IGIF/documents/IGIF-SP_PARTE%201_ESTRATEGIA%20GLOBAL_SecundaEdicion_FINAL.pdf), com o auxílio de inteligência artificial generativa (OpenAI). Texto da figura traduzido do espanhol.](/images/pt/fig-5-5.png){#fig-5-5}
 
 Por fim, a perspectiva da GKI abre caminho para consolidar ambientes mais avançados,
 como os que usam gêmeos digitais[^c5-5] ou integram a modelagem da informação da
