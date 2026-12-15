@@ -8,6 +8,7 @@ Quarto book.
 
 - Español: <https://nlebovits.github.io/ide-para-gobiernos-locales/es/>
 - English: <https://nlebovits.github.io/ide-para-gobiernos-locales/en/>
+- Português: <https://nlebovits.github.io/ide-para-gobiernos-locales/pt/>
 
 The Spanish text is the original, converted from the author's PDF
 (`source/`). Other editions are translations of it.
@@ -16,7 +17,7 @@ The Spanish text is the original, converted from the author's PDF
 
 | Path | Contents |
 |------|----------|
-| `es/`, `en/` | One `.qmd` file per chapter. Every language uses the same file names. |
+| `es/`, `en/`, `pt/` | One `.qmd` file per chapter. Every language uses the same file names. |
 | `index.qmd` | Home page. Pulls in `<lang>/_index.qmd` for the edition being rendered. |
 | `_quarto.yml` | Settings shared by every edition. |
 | `_quarto-<lang>.yml` | One Quarto profile per edition: title, language, chapter list. |
@@ -56,19 +57,20 @@ every pull request.
 ## Add a language
 
 ```bash
-python3 scripts/add-language.py pt "Português" pt-BR
+python3 scripts/add-language.py fr "Français" fr-FR
 ```
 
-The script copies the Spanish chapters into `pt/`, creates
-`_quarto-pt.yml`, adds the edition to `index.qmd`, and lists it in
-`languages.json` as a draft. Translate the files in `pt/` in place and
-the titles in `_quarto-pt.yml`. Then remove `"draft": true` from
+The script copies the Spanish chapters into `fr/`, creates
+`_quarto-fr.yml`, adds the edition to `index.qmd`, and lists it in
+`languages.json` as a draft. Translate the files in `fr/` in place and
+the titles in `_quarto-fr.yml`. Then remove `"draft": true` from
 `languages.json`. The build, the deploy, and the language switcher pick up
 the new edition from `languages.json`.
 
-`translation/glossary-es-en.md` and `translation/style-guide-en.md`
-record the choices made for English. A new edition starts from the
-Spanish text but can reuse the same structure and rules.
+Each edition has a glossary and style guide in `translation/`
+(`glossary-es-<lang>.md`, `style-guide-<lang>.md`). A new edition
+translates from the Spanish and can start from the structure and rules
+of an existing one.
 
 ## License
 

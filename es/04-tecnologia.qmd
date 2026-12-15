@@ -1,0 +1,867 @@
+# Tecnología, estándares y despliegue {#sec-tecnologia}
+
+Una vez consolidados el modelo de gobernanza, la taxonomía del dato y los acuerdos
+interdepartamentales, la implementación de la IDE ingresa en su etapa de
+instrumentalización. En este punto, la tecnología deja de ser una discusión metodológica
+y se convierte en la arquitectura física e informática que permite almacenar, procesar,
+publicar y consumir la información territorial.
+
+Sin embargo, el abordaje tecnológico en la administración local exige mantener una
+vigilancia crítica constante: las herramientas informáticas deben supeditarse
+estrictamente a la estrategia institucional, y nunca a la inversa. La historia de la
+gestión municipal está repleta de iniciativas que fracasaron por anteponer la
+adquisición de licencias o el montaje de servidores sobredimensionados sin haber
+resuelto previamente quién, cuándo y bajo qué normas se nutrirían esas plataformas. El
+resultado de ese apuro es sistemáticamente el mismo: un «cascarón vacío» de costo
+elevado y nula utilidad operativa.
+
+Este capítulo constituye una guía de despliegue pragmático para la selección e
+integración de la pila tecnológica. A lo largo de sus secciones se analizará el valor
+del software libre y abierto (FOSS) para garantizar la soberanía tecnológica municipal,
+la adopción obligatoria de estándares de interoperabilidad establecidos por la Open
+Geospatial Consortium (OGC)[^1], el dimensionamiento realista de la infraestructura de
+servidores y la hoja de ruta para la puesta en marcha progresiva del geoportal.
+
+## Cómo gestionar la información geoespacial
+
+La selección del software cliente de escritorio constituye el primer punto de contacto
+técnico entre los agentes municipales y la información espacial. En esta etapa, la
+administración local suele oscilar entre la adopción de herramientas profesionales
+abiertas o la recaída en vicios metodológicos que confunden herramientas de dibujo o
+visores comerciales con verdaderos Sistemas de Información Geográfica (SIG).
+
+### SIGs de escritorio {#sec-sig-escritorio}
+
+Para el trabajo técnico de escritorio, «QGIS»[^2] se ha consolidado como la alternativa
+insustituible en la gestión pública local. Su recomendación no responde a una mera
+preferencia de mercado, sino a razones estratégicas de soberanía e independencia
+tecnológica. Por un lado la inexistencia de barreras presupuestarias[^3] elimina los
+costos recurrentes de licencias comerciales y evita la práctica riesgosa e ilegal del
+uso de software no autorizado en dependencias públicas.
+
+Por su diseño, abierto y comunitario, posee soporte nativo de estándares OGC, lo cual
+garantiza la lectura y edición directa de bases de datos espaciales (PostGIS), archivos
+vectoriales modernos y geoservicios web sin necesidad de conversores intermedios. Por
+otra parte su ecosistema modular y su comunidad de usuarios activa pone a disposición un
+catálogo de complementos (plugins) en constante desarrollo que resuelve problemáticas
+concretas de todo tipo (desde la estructuración catastral hasta la descarga de
+cartografía colaborativa).
+
+Otro pilar de QGIS es que ha sido desarrollado desde un principio como «Código
+abierto»[^4] por una gran comunidad de programadores e informáticos de alrededor de todo
+el mundo, y esto hace que su desarrollo sea ágil y actualizado, con versiones estables
+periódicas. La utilización del lenguaje «Python», ampliamente utilizado en el mundo
+«geo» para el desarrollo de herramientas de análisis espacial, es también uno de sus
+grandes aciertos.
+
+![Captura de pantalla del software SIG de escritorio «QGIS», con el mapa de Argenmap de fondo. Las capas de provincias y gobiernos locales se muestran mediante el estándar OGC WMS. Todas ellas provenientes del IGN Argentina.](/images/fig-4-1.png){#fig-4-1}
+
+Existen alternativas libres válidas como «gvSIG»[^5], de similares características que
+QGIS. También se puede mencionar la herramienta «GeoLibre»[^6], de reciente aparición en
+el ecosistema SIG global con un acelerado ritmo de lanzamientos. Y del mismo
+desarrollador, la pieza de software «RustGIS»[^7] que promete ser una gran herramienta
+geoespacial, moderna y con gran integración con asistentes «IA».
+
+::: {#fig-4-2 layout-ncol=3}
+![](/images/fig-4-2a.png)
+
+![](/images/fig-4-2b.png)
+
+![](/images/fig-4-2c.png)
+
+Capturas de pantalla de las aplicaciones SIG de escritorio gvSIG, GeoLibre y RustGIS.
+:::
+
+Es preciso recomendar que, más allá de las opciones de software SIG cliente, será
+necesario concentrar la capacitación municipal en un único SIG, de forma que se logre
+unificar aprendizajes y procedimientos, facilitando la movilidad de técnicos y datos
+entre las distintas secretarías.
+
+### Qué no es un SIG
+
+**Visores geoespaciales**
+
+Un error frecuente en las dependencias municipales es asumir que georreferenciar puntos
+sobre plataformaos o visores geoespaciales como «Google Earth» o consultar itinerarios
+en «Google Maps» equivale a operar un SIG o una IDE. Esta confusión genera una falsa
+ilusión de modernización que oculta restricciones severas, entre las que podemos contar:
+
+- Ausencia de inteligencia de base de datos, puesto que Google Earth es un visor
+  cartográfico, no un gestor de bases de datos relacionales, que además no nació con el
+  objetivo de ser un SIG aunque algunas de sus funcionalidades se compartan. Resulta
+  incapaz de ejecutar consultas analíticas complejas y cruces temáticos automatizados. Y
+  sobre todo no trabaja bajo las normas OGC recomendadas.
+
+- Aislamiento e inoperabilidad. Los archivos producidos (.kml / .kmz) carecen de la
+  estructura que exigen los estándares de interoperabilidad (WMS, WFS), impidiendo su
+  consumo automático por parte de otros sistemas municipales.
+
+Estas herramientas pueden resultar útiles en determinados casos, complementarias al
+trabajo con datos espaciales, pero definitivamente no son SIG.
+
+**Programas de Diseño Asistido por Computadora (CAD)**
+
+En las áreas que se ocupan de la gestión de construcciones particulares o privadas
+(inspección y aprobación de planos de obras de edificaciones), la herramienta
+predominante suele ser el diseño asistido por computadora (CAD, como AutoCAD o la
+reciente [Open CAD Studio](https://www.opencadstudio.com/es-ES/)), debido a que los
+planos digitales generalmente se entregan en formatos vectoriales de edición DWG o
+DXF[^8]. Sin embargo, el CAD no es un SIG ni puede constituir la base de datos de una
+IDE, aunque puede servir de ayuda en la digitalización de algunas capas que requieren
+precisión extrema.
+
+![Captura de pantalla de Open CAD Studio. Parcelario en formato DXF.](/images/fig-4-3.png){#fig-4-3}
+
+Mantener la información del territorio confinada en planos CAD genera feudos de
+información debido a algunas situaciones conflictivas, entre las que podemos describir:
+
+- En CAD se representan líneas y geometrías orientadas a la impresión en papel. En un
+  SIG, cada elemento es un objeto espacial vinculado a una tabla de atributos
+  estructurada, capaz de conectarse con sistemas tributarios, de salud o de desarrollo
+  social.
+
+- Los planos CAD suelen dibujarse en coordenadas locales o arbitrarias (sin proyección
+  oficial como por ejemplo POSGAR 2007 en Argentina), lo que imposibilita su
+  superposición precisa con el resto de las capas municipales.
+
+- La ausencia de validación topológica en archivos CAD puede generar líneas no
+  conectadas, polígonos abiertos y geometrías superpuestas que impiden el procesamiento
+  automatizado en una base de datos geográfica.
+
+Si se necesita trabajar con CAD en áreas catastrales o en áreas donde se generen planos
+de proyectos de obra, se recomienda hacerlo en algún formato compatible como DXF sobre
+la base consolidada de la IDE: calles, cursos de agua, parcelario, etc. De esta forma no
+se pierde la compatibilidad georreferencial entre ambos sistemas de información.
+
+**Desarrollos ad-hoc y sistemas estancos**
+
+Otro vicio habitual en la gestión municipal consiste en encargar o implementar sistemas
+informáticos web que incluyen mapas incrustados para resolver una necesidad puntual,
+como por ejemplo, un módulo interno o público para visualizar las obras públicas
+ejecutadas, los reclamos urbanos o los comercios habilitados.
+
+Aunque estos desarrollos suelen presentarse como avances hacia la modernización digital,
+un visor web aislado no es un SIG ni constituye una IDE. Lejos de impulsar la gestión
+territorial, esta práctica impone limitaciones importantes:
+
+- Al tratarse de bases de datos cerradas y diseñadas para un único propósito, los datos
+  representados (como los puntos de obras) quedan totalmente aislados. Resulta imposible
+  cruzar esa información con el resto de las capas municipales (como la vulnerabilidad
+  social, la zonificación tributaria o las cuencas de drenaje) para realizar análisis
+  espaciales complejos.
+
+- Al no estar construidos sobre estándares de interoperabilidad (OGC), estos sistemas no
+  sirven la información mediante geoservicios (WMS/WFS) ni permiten la descarga en
+  formatos abiertos. El dato queda cautivo dentro de la aplicación, obligando a los
+  técnicos a duplicar cargas de trabajo si desean utilizar la información en un cliente
+  SIG como QGIS.
+
+- Un mapa estático e interactivo en una página web ofrece una fachada de apertura, pero
+  si la ciudadanía o los profesionales no pueden consumir o descargar los datos
+  estructurados subyacentes, la iniciativa no cumple con los principios de gobierno
+  abierto ni aporta valor reutilizable.
+
+La premisa de arquitectura informática debe ser clara y categórica, cuando el municipio
+cuenta con un repositorio espacial montado sobre una base de datos relacional y robusta
+como PostGIS, son los sistemas informáticos verticales y ad-hoc los que deben conectarse
+y adaptarse a ella, y jamás al revés. Pretender que el SIG municipal persiga, adapte o
+replique las estructuras de datos fragmentadas de cada aplicación aislada destruye la
+estandarización, duplica esfuerzos de mantenimiento e invierte la lógica del sistema
+porque degrada a la base de datos geográfica central (que debería actuar como la fuente
+única de verdad territorial) a un mero parche informático supeditado a las políticas del
+desarrollo de turno que podría ser interna al municipio o contratada (compra de paquetes
+informáticos).
+
+![La IDE municipal como fuente de datos. Fuente: elaboración propia con asistencia de inteligencia artificial generativa (Google).](/images/fig-4-4.png){#fig-4-4}
+
+## Dónde y cómo almacenar la información geoespacial
+
+### Formatos de almacenamiento local
+
+El almacenamiento de la información geoespacial constituye la columna vertebral sobre la
+cual se sostiene la perdurabilidad de una IDE municipal. En las fases iniciales, cuando
+la comuna aún no ha desplegado un servidor de bases de datos relacionales, la elección
+del formato de archivo vectorial para el intercambio entre técnicos resulta
+determinante. Durante décadas, el formato Shapefile funcionó como la norma no escrita en
+la cartografía digital (y aún perdura en algunas oficinas SIG). Sin embargo, en la
+gestión pública moderna su empleo representa una práctica obsoleta que acarrea serios
+inconvenientes técnicos. Entre sus principales limitaciones destacan la fragmentación
+del dato en múltiples archivos sueltos, la restricción arbitraria a diez caracteres en
+los nombres de los atributos y la habitual corrupción de caracteres especiales en
+idiomas locales[^9], como tildes y eñes.
+
+Para superar estas deficiencias, se recomienda que la administración municipal adopte el
+estándar abierto GeoPackage, que por supuesto es 100% compatible con QGIS, está basado
+en un contenedor SQLite compacto y es ampliamente documentado por el OGC. Este formato
+permite almacenar múltiples capas vectoriales, tablas no espaciales y datos ráster
+dentro de un único archivo. Su implementación elimina la pérdida de información por
+truncamiento de campos, preserva la integridad de las descripciones administrativas y
+garantiza una interoperabilidad fluida entre distintos programas de escritorio sin
+requerir licencias de terceros.
+
+![El tradicional formato Shapefile versus el actual GeoPackage. Fuente: elaboración propia con asistencia de inteligencia artificial generativa (Google).](/images/fig-4-5.png){#fig-4-5}
+
+No toda la información producida por las secretarías municipales posee una geometría
+explícita desde su origen. Diversas áreas administrativas gestionan registros en
+planillas de cálculo tradicionales que contienen valiosa información territorial, como
+padrones tributarios, listados de inspecciones o expedientes de desarrollo social. Para
+que estos datos puedan integrarse al ecosistema espacial de una IDE, las dependencias
+deben abandonar el uso de planillas formateadas con celdas combinadas o encabezados
+decorativos y adoptar el formato plano CSV cuando envíen estos datos para ser trabajados
+en el ámbito geoespacial. La correcta estandarización de un campo clave unívoco, tal
+como la nomenclatura catastral o el código de arteria, permite enlazar automáticamente
+estos listados con las capas geométricas del municipio dentro del programa cliente.
+
+### Repositorio centralizado
+
+A medida que la infraestructura evoluciona y se consolida la edición simultánea por
+parte de múltiples nodos dentro de la IDE, el almacenamiento basado en archivos
+individuales demuestra sus límites. El salto cualitativo se logra mediante la
+implementación de una base de datos relacional espacial compuesta por PostgreSQL y su
+extensión PostGIS. Esta combinación, ampliamente integrada en suites institucionales
+como GeoNode, actúa como el repositorio centralizado del municipio. Su arquitectura
+ofrece un entorno de almacenamiento multi-usuario robusto, con gestión fina de permisos,
+control de transacciones y capacidad de ejecutar consultas espaciales complejas
+directamente en el servidor.
+
+![En el mundillo «geo» con software libre y abierto (FOSS) el estándar para bases de datos es PostgreSQL con la extensión espacial PostGIS. Fuente: elaboración propia con asistencia de inteligencia artificial generativa (Google).](/images/fig-4-6.png){#fig-4-6}
+
+Finalmente, la estructura de cada tabla dentro de PostGIS o GeoPackage debe responder a
+las definiciones fijadas en el Catálogo de Objetos Geográficos municipal, asegurando que
+la nomenclatura de campos y los dominios de atributos se mantengan coherentes en todo el
+ciclo de vida de la información.
+
+### Marcos de referencia
+
+Un aspecto crítico que suele subestimarse en la gestión local es la adopción explícita
+de un «Sistema de Referencia de Coordenadas (SRC)» único, establecido desde las
+normativas que los organismos geográficos del país determinen. Un Marco de Referencia
+Geodésico[^10] es la representación del modelo matemático que define la posición exacta
+de los objetos sobre la superficie terrestre. A efectos prácticos y con la intención de
+no entrar en detalles técnicos diremos que en un municipio, cuando la secretaría de
+Catastro dibuja las parcelas bajo una proyección plana local y el área de Medio Ambiente
+captura puntos con receptores GPS en coordenadas geográficas globales, la falta de una
+transformación homogénea provoca que las capas no coincidan espacialmente, generando
+desplazamientos de decenas de metros entre sistemas. Esto lo saben muy bien los
+profesionales de la Agrimensura, quienes son especialistas en SRC debido a que es
+intrínseco a sus labores de campo.
+
+Cualquier estrategia de almacenamiento carece de validez si los datos no están fijados
+en el sistema oficial de coordenadas de la jurisdicción. En el caso argentino, es
+obligatorio adoptar el sistema de referencia geodésico POSGAR 2007[^11], evitando la
+proliferación de capas guardadas en coordenadas locales arbitrarias o en proyecciones
+globales que distorsionan las mediciones locales. Es preciso indicar que los gobiernos
+locales no deben inventar nada estrafalario en estos casos, ya que estos marcos están
+fijados desde las instituciones nacionales de geodesia, solo es cuestión de conocer las
+normativas al respecto.
+
+### Metadatos: el dato del dato
+
+![Representación icónica de búsqueda de metadatos «geo». Imágenes de [SVGRepo](https://www.svgrepo.com/collection/responsive-flat-icons/).](/images/fig-4-7.png){#fig-4-7}
+
+Definir los marcos de referencia y estructurar el catálogo de objetos carece de
+trascendencia si la capa geográfica producida se distribuye en la administración como un
+archivo anónimo del cual se desconoce el origen, la precisión, la fecha o responsable
+del levantamiento. Los metadatos constituyen los «datos acerca de los datos»,
+funcionando como un verdadero pasaporte técnico que documenta el quién, qué, cuándo,
+dónde, cómo y por qué de un recurso espacial:
+
+«Los metadatos espaciales se pueden definir como un conjunto estructurado de información
+que describe y documenta las características, el origen, la calidad, la condición y la
+ubicación de los datos geográficos o servicios de un Sistema de Información
+Geográfica.»[^12]
+
+Un ejemplo claro sobre la necesidad de conocer los descriptores de los datos espaciales
+sucede cuando la secretaría de obras públicas recibe un archivo digital con el tendido
+de la red de agua. Sin metadatos, resulta imposible determinar si las líneas
+corresponden a una obra ejecutada el mes pasado con alta precisión geodésica o a un
+anteproyecto trazado hace una década sobre una imagen distorsionada. La presencia de
+metadatos evita decisiones erróneas, previene la duplicación de relevamientos costosos y
+otorga certeza técnica al uso de la cartografía pública.
+
+En el plano operativo municipal, la gestión de metadatos suele convertirse en una trampa
+burocrática cuando se pretende replicar exigencias de organismos nacionales sin evaluar
+la capacidad real del equipo local. Para un municipio que implementa su infraestructura
+sobre una suite como GeoNode, las herramientas nativas que incluye la plataforma
+satisfacen sobradamente las necesidades de edición, catálogo y búsqueda. Embarcarse en
+la instalación y mantenimiento de un gestor de metadatos independiente y complejo como
+GeoNetwork[^13]
+
+representa una sofisticación innecesaria en la etapa inicial de una IDE local. La
+integración de este tipo de software particular de metadatos solo se justifica en fases
+avanzadas de madurez institucional, cuando el volumen de información o la especificidad
+de los nodos exijan un catálogo dedicado de alta complejidad.
+
+::: {#fig-4-8 layout-ncol=3}
+![](/images/fig-4-8a.png)
+
+![](/images/fig-4-8b.png)
+
+![](/images/fig-4-8c.png)
+
+Distintas capturas de pantalla del software GeoNetwork para la gestión de metadatos
+espaciales. Fuente: Página web de
+[GeoNetwork](https://geonetwork-opensource.org/gallery/gallery.html).
+:::
+
+Por el contrario, cuando la administración comunal aún no dispone de un servidor de
+mapas ni de una plataforma web desplegada, la documentación del dato jamás debe
+postergarse. En esta fase preliminar, el programa cliente QGIS incluye un sistema
+integrado de metadatos básicos en las propiedades de la capa que permite registrar el
+título, la autoría, el resumen técnico, la fecha y las licencias de uso. Completar este
+esquema mínimo en el entorno de escritorio garantiza que el pasaporte del dato viaje
+embebido dentro del propio archivo GeoPackage, evitando que la información pierda su
+trazabilidad durante el intercambio cotidiano entre técnicos.
+
+![Pestaña de metadatos para una capa ráster de Natural Earth en QGIS 4.2. Fuente: Elaboración propia.](/images/fig-4-9.png){#fig-4-9}
+
+Para complementar la estrategia de documentación de metadatos, existen alternativas en
+software libre y abierto (FOSS) orientadas a resolver necesidades intermedias o
+específicas de catalogación. En el ámbito de escritorio, aplicaciones dedicadas como
+[CatMDEdit](https://catmdedit.sourceforge.io/) permiten a los técnicos estructurar y
+validar fichas de metadatos bajo perfiles normalizados de manera previa a su
+publicación, facilitando el trabajo técnico fuera de línea.
+
+Por su parte, cuando se busca implementar un servicio de catálogo web liviano y de alto
+rendimiento que no requiera la compleja infraestructura de una suite pesada, soluciones
+como [pycsw](https://pycsw.org/) ofrecen un motor CSW desarrollado en Python que
+responde con agilidad a consultas estandarizadas. Asimismo, las plataformas integradas
+como GeoNode aprovechan internamente estos componentes ágiles para gestionar el catálogo
+de forma transparente, permitiendo que el municipio disponga de capacidades de búsqueda
+e interoperabilidad de metadatos directamente sobre la web sin añadir costos de
+mantenimiento ni capas de gestión adicionales.
+
+![Metadatos para la capa de Suelos de Villa Mercedes, San Luis, en el software GeoNode. Fuente: captura de pantalla del [geoportal](https://geo-backend.inta.gob.ar/datasets/httpsgeo-nodo15intagobargeoserverwms:geonode:villamercedes_v0/metadata_detail) INTA.](/images/fig-4-10.png){#fig-4-10}
+
+## Marco legal y licencias de los datos
+
+Publicar conjuntos de datos en un geoportal o mediante servicios web OGC sin un marco
+legal explícito (licencia) que indique qué está permitido hacer con ellos no es un tema
+menor, y se recomienda resolverlo antes de comenzar a publicarlos. Es necesario aclarar
+que la mera disponibilidad técnica de un archivo descargable no otorga derechos
+automáticos de uso, reutilización o transformación del dataset, y si un municipio no
+declara de forma transparente bajo qué reglas jurídicas entrega estos datos, genera una
+zona de penumbra e inseguridad que desmotiva la innovación privada, traba la
+investigación académica e impide la integración con otras plataformas. La gestión del
+dato espacial exige definir y publicar reglas de juego claras mediante el uso de
+licencias estandarizadas e internacionales. Al definir explícitamente los alcances y las
+exenciones de responsabilidad, el municipio resguarda la validez de su patrimonio
+geográfico al mismo tiempo que formaliza la apertura del dato.
+
+### Datos públicos y datos sensibles
+
+El entusiasmo por la apertura de datos no puede sobrepasar los límites de la legalidad.
+Uno de los mayores riesgos operativos en la gestión de una IDE municipal es la
+publicación inadvertida de información protegida por normativas nacionales e
+internacionales de privacidad. En Argentina, la *Ley N.° 25.326* de Protección de Datos
+Personales regula estrictamente el tratamiento de la información asentada en archivos o
+bases de datos públicas, prohibiendo la difusión de datos personales sin consentimiento
+explícito o sin un proceso previo de disociación. Asimismo, en el ámbito de la
+información geoestadística, la *Ley N.° 17.622* (Secreto Estadístico) exige que la
+información recopilada por el INDEC o los organismos locales no pueda ser divulgada de
+forma que identifique, directa o indirectamente, a personas físicas o jurídicas. El
+municipio debe actuar con extrema cautela: vulnerar estas leyes no solo destruye la
+confianza ciudadana en la plataforma, sino que expone a la administración a severas
+sanciones administrativas y judiciales.
+
+Para operar con seguridad jurídica, el equipo técnico debe comprender la distinción
+conceptual entre ambos dominios:
+
+**Dato público:** Comprende toda información producida, administrada o custodiada por el
+Estado local en ejercicio de sus funciones que no afecte la intimidad de las personas ni
+encuadre en excepciones legales de seguridad. Ejemplos: La trama vial, la geometría de
+parcelas catastrales, las redes de alumbrado público, los códigos de zonificación
+urbana, las rutas de transporte público y la ubicación de equipamientos comunitarios
+(escuelas, centros de salud, plazas).
+
+**Dato privado o sensible:** Aquella información que refiere a aspectos íntimos de las
+personas o que permite su individualización, así como datos económicos o sociales que
+vulneren la privacidad del contribuyente. Ejemplos: Fichas de asistencia social con
+nombre y apellido georreferenciadas en la vivienda del beneficiario, registros de deudas
+del Impuesto Inmobiliario/Tasas asociadas al DNI del titular, o mapas epidemiológicos
+puntuales con identificación del paciente. Se recomienda que el municipio se asesore
+legalmente en aquellos casos donde tenga dudas si un dato a publicar es sensible o no.
+
+![Ejemplos de datos abiertos y datos restringidos. Fuente: elaboración propia con asistencia de inteligencia artificial generativa (Google).](/images/fig-4-11.png){#fig-4-11}
+
+La estrategia para resolver la tensión entre transparencia y privacidad no es ocultar la
+información, sino aplicar técnicas de agregación territorial. Mientras que los datos
+sensibles deben custodiarse estrictamente en la base de datos interna y visualizarse
+únicamente mediante capas puntuales con acceso restringido para los agentes municipales
+autorizados (Intranet), la publicación abierta hacia la ciudadanía (Internet) debe
+realizarse de forma anonimizada, agrupando la información por unidades geoestadísticas
+superiores (como la manzana, el radio o la fracción censal).
+
+Finalmente, cualquier conjunto de datos que posea restricciones de acceso o que sea de
+uso exclusivo interdepartamental no puede quedar flotando en la informalidad verbal. El
+nivel de confidencialidad y el alcance de los permisos deben declararse explícitamente
+en los metadatos de la capa. Documentar en el catálogo de metadatos si una capa es de
+«Acceso Público», «Uso Interno Municipal» o «Confidencial/Restringido» garantiza que
+cualquier usuario del sistema conozca de inmediato los límites legales de consulta,
+redistribución y custodia de la información territorial. Para la oficina de coordinación
+IDE es de suma importancia solicitar por vía formal[^14] tanto la autorización de
+publicación como des-publicación de una capa de datos que le pertenece.
+
+### Licencias consolidadas
+
+Una vez resueltos cuáles datos son públicos y abiertos, se puede avanzar en la licencia
+de los datasets a publicar en la IDE. Para el ámbito de los geodatos destacan dos
+conjuntos de licencias consolidadas: Creative Commons (CC) y Open Data Commons (ODC).
+
+![Comparativa entre las dos licencias de datos recomendadas para una IDE. Fuente: elaboración propia con asistencia de inteligencia artificial generativa (Google).](/images/fig-4-12.png){#fig-4-12}
+
+**Creative Commons**
+
+En el caso de las licencias [Creative Commons](https://creativecommons.org/), aunque
+nacieron enfocadas en la propiedad intelectual y contenidos creativos, se han convertido
+en el estándar global de la gestión pública. La opción más abierta es *CC0* (Dominio
+Público), que libera la información de toda restricción legal para su modificación y
+redistribución. Sin embargo, la recomendación mayoritaria para los gobiernos
+locales[^15] es la adopción de Creative Commons Atribución 4.0 Internacional (*CC BY
+4.0*). Este esquema otorga libertad total para compartir, adaptar y explotar los datos,
+incluso con fines comerciales, imponiendo una única condición lógica e institucional:
+reconocer explícitamente la autoría de la fuente municipal e indicar si se introdujeron
+modificaciones. Para aquellos casos en que la comuna busque garantizar que los
+desarrollos derivados mantengan la misma apertura, la variante *CC BY-SA*
+(CompartirIgual) exige que cualquier producto elaborado a partir de la capa original se
+publique bajo una licencia idéntica.
+
+**Open Data Commons**
+
+Por otro lado, las licencias [Open Data Commons](https://opendatacommons.org/) fueron
+diseñadas específicamente para proteger la estructura de las bases de datos. Entre ellas
+sobresalen PDDL (equivalente al Dominio Público), *ODC-BY* (atribución) y la Open
+Database License (*ODbL*). Esta última cobra especial relevancia por ser la licencia que
+rige el proyecto OpenStreetMap (OSM,\ [-@sec-osm]).[^16]
+
+**Licencia a medida**
+
+Frente a la tentación burocrática de elaborar una «licencia a medida» mediante decretos
+o redactados complejos en asesoría letrada, la regla de gestión es tajante: hay que
+evitar la ingeniería jurídica propia. Inventar términos de uso particulares en etapas
+tempranas de un proyecto IDE sólo añade complejidad, puede generar inconsistencias o
+vacíos legales y demanda un esfuerzo desproporcionado. Disponiendo de estándares
+internacionales probados, redactar una licencia propia resulta ineficiente e
+innecesario.
+
+Por último, debe remarcarse una advertencia crítica contra el uso de cláusulas
+restrictivas de tipo No Comercial (*NC*) o Sin Derivadas (*ND*) en el ámbito público.
+Imponer la restricción *NC* contradice el principio fundamental del dato abierto como
+motor de desarrollo económico local, impidiendo que emprendedores, empresas de servicios
+o desarrolladores utilicen la cartografía oficial para crear aplicaciones o agregar
+valor sobre el territorio. Por su parte, la restricción *ND* anula la utilidad analítica
+del dato espacial, ya que prohíbe reproyectar, cruzar o transformar las geometrías para
+producir nuevos datasets o mapas temáticos. Salvo excepciones legales vinculadas a la
+privacidad o la seguridad, el dato público municipal debe nacer y permanecer abierto sin
+restricciones operativas.
+
+Esta condición legal no puede quedar soterrada en un documento administrativo, debe ser
+explícita en los metadatos de cada capa publicada y figurar de manera visible en el
+geoportal. Por ello, se dice que el metadato es la cédula de identidad del dato, porque
+es allí donde el usuario debe verificar de forma inmediata quién produjo la información
+y bajo qué términos legales está autorizado a utilizarla.
+
+## Infraestructura geoespacial, stack tecnológico
+
+La consolidación de una IDE municipal requiere montar la arquitectura servidora que
+permitirá publicar y consumir la información territorial a través de la red. En esta
+instancia, la «pila» o «stack» tecnológico[^17] debe garantizar que los datos guardados
+en repositorios centrales se transformen en servicios web dinámicos, accesibles tanto
+para la gestión municipal como para la ciudadanía. Para que este flujo de información
+ocurra de manera fluída, se recomienda que la arquitectura se articule bajo los
+estándares internacionales fijados por el [Open Geospatial Consortium
+(OGC)](https://www.ogc.org/). La implementación de estándares OGC constituye uno de los
+pilares de la geomática moderna, ya que anulan posibles aislamientos tecnológicos e
+impiden que el municipio quede cautivo de un proveedor informático específico.
+
+### Servicios estandarizados
+
+Antes de comenzar con el desarrollo y descripción de las diferentes opciones de stack
+tecnológico, es conveniente volver sobre los conceptos de los geoservicios
+estandarizados [OGC](https://www.ogc.org/standards/), esta vez de forma más detallada,
+para entender cuál es el rol que ocupan dentro de la elección del software geoespacial
+para una IDE. Dentro de esta familia de normas, tres geoservicios destacan por su
+impacto directo en la gestión pública local:
+
+- El servicio de mapas web conocido como WMS actúa como el estándar primario de
+  visualización, entregando al cliente una imagen georreferenciada comprimida que
+  representa los datos espaciales con una simbología previamente configurada en el
+  servidor. Su uso es idóneo para la consulta rápida en visores web y aplicaciones
+  móviles, ya que exige un consumo mínimo de ancho de banda y no expone las geometrías
+  originales ni la estructura interna de la base de datos.
+
+- Cuando la necesidad operativa exige consultar los atributos alfanuméricos, ejecutar
+  filtros temáticos o editar la geometría de las capas desde el programa QGIS en cada
+  secretaría, el servicio de visualización resulta insuficiente. Para estos escenarios
+  se adopta el estándar WFS, el cual transmite directamente las entidades vectoriales
+  con su geometría y tabla de atributos en formatos estructurados. La variante básica de
+  este servicio permite la descarga e inspección de objetos espaciales, mientras que su
+  modalidad transaccional habilita la edición descentralizada directamente sobre la base
+  de datos central, permitiendo que cada área edite sus capas en origen sin duplicar
+  archivos.
+
+- Para la distribución de información ráster, tales como modelos digitales de elevación,
+  mapas de pendientes o imágenes satelitales, se implementa el servicio WCS. A
+  diferencia de WMS, que entrega una simple imagen de fondo, WCS transfiere los valores
+  numéricos reales de cada celda o píxel, permitiendo que el técnico realice análisis
+  físicos y mediciones altimétricas directamente en su cliente de escritorio.
+
+### Stack empaquetado o modular
+
+Con la definición de los servicios OGC resulta necesario seleccionar la combinación de
+programas que sostendrá la plataforma. La administración municipal debe evaluar, en
+principio, dos caminos arquitectónicos según la capacidad técnica de su personal
+informático. La primera opción consiste en adoptar una suite integrada como
+[GeoNode](https://geonode.org/), una plataforma integral que empaqueta en una sola
+instalación la base de datos espacial, el servidor de mapas, la gestión de usuarios con
+roles diferenciados, el catálogo de metadatos y el visor web interactivo. Esta
+alternativa minimiza los tiempos de despliegue y alivia la carga de programación,
+convirtiéndose en la recomendación natural para comunas que buscan poner en marcha su
+geoportal con equipos de sistemas reducidos.
+
+La segunda opción responde a una arquitectura modular independiente, compuesta por la
+combinación de una base de datos [PostGIS](https://postgis.net/), un servidor de mapas
+dedicado como [GeoServer](https://geoserver.org/) y un visor web desarrollado a medida
+mediante librerías en JavaScript como [Leaflet](https://leafletjs.com/) u
+[OpenLayers](https://openlayers.org/).
+
+Si bien este esquema exige un mayor esfuerzo de configuración, administración de
+servidores y desarrollo de software por parte del municipio, ofrece un control absoluto
+sobre el rendimiento del sistema, mayor flexibilidad para personalizar interfaces
+institucionales y la capacidad de integrar la cartografía con sistemas preexistentes de
+la administración municipal.
+
+![Dos posibles opciones de Stack tecnológico para una IDE. Estos desarrollos se montan sobre servidores «[GNU/Linux](https://es.wikipedia.org/wiki/GNU/Linux)», generalmente utilizando metodologías de contenedores como «[Docker](https://www.docker.com/)». Fuente: edición propia con íconos obtenidos de los sitios webs de los respectivos desarrollos.](/images/fig-4-13.png){#fig-4-13}
+
+### Stack en la nube
+
+Existe una tercera vía cada vez más extendida en el ámbito local, consistente en la
+adopción de la infraestructura geoespacial como un servicio en la nube. Diversas
+jurisdicciones provinciales (en Argentina), como Córdoba a través de
+[IDECOR](https://www.idecor.gob.ar/) o Buenos Aires mediante
+[IDEBA](https://ideba.gba.gob.ar/) ofrecen a los municipios plataformas preconfiguradas
+y listas para la carga de datos espaciales, generalmente suscritos como convenios de
+adhesión. La ventaja indiscutible de este esquema radica en que democratiza el acceso a
+la tecnología, permitiendo que gobiernos locales sin servidores propios ni personal
+especializado en administración de sistemas puedan disponer de un portal geográfico
+funcional de forma prácticamente inmediata. Asimismo existe una gran cantidad de
+empresas que se dedican a la implementación de tecnologías geoespaciales también ofrecen
+este tipo de servicio en la nube mediante desarrollos propios o como hosting web a
+medida, con el plus del geoprocesamiento y la integración de IA en sus plataformas.
+
+Nobleza obliga, es necesario advertir que esta modalidad presenta una contrapartida en
+materia de soberanía tecnológica y continuidad institucional que puede o no ser un
+problema a largo plazo, dependiendo de la solidez de las empresas u organismos que
+prestan el servicio y de la madurez del municipio en el cumplimiento de políticas
+públicas continuas respecto a las contrataciones. A pesar de que estas plataformas
+suelen estar construidas sobre herramientas de software libre y abierto (FOSS), la
+comuna queda supeditada a la voluntad de un tercero. Si el municipio discontinuase el
+pago del servicio privado o si la provincia decidiese reestructurar sus programas de
+asistencia y retirar el soporte técnico, la administración local corre el riesgo directo
+de ver interrumpida su infraestructura espacial, demostrando que la mera utilización de
+este tipo de software no garantiza la autonomía si no se posee el control efectivo sobre
+los repositorios y la infraestructura.
+
+::: {#fig-4-14 layout-ncol=2}
+![](/images/fig-4-14a.png)
+
+![](/images/fig-4-14b.png)
+
+Portales web de IDECOR e IDEBA, de las provincias de Córdoba y Buenos Aires (Argentina).
+Fuente: Capturas de pantalla de los sitios web respectivos.
+:::
+
+En este sentido, para no caer en una falsa sensación de soberanía tecnológica, toda
+contratación externa debe incorporar dos conceptos clave: «transferencia tecnológica» y
+«know how». La *transferencia tecnológica* es el proceso mediante el cual se traspasan
+conocimientos, resultados de diagnósticos iniciales, innovaciones o tecnología desde
+quien los crea (como una universidad, centro de investigación, empresa u organismo
+institucional) hacia un tercero para su aplicación comercial o social, en este caso el
+gobierno local. En cambio el *know-how* (traducido como «saber hacer») es el conjunto de
+conocimientos prácticos, técnicas, experiencias y configuraciones que permiten realizar
+una actividad o negocio de manera eficiente. La responsabilidad va por partida doble,
+por un lado la institución u organismo que implementa la IDE en formato «nube», debe
+garantizar que sea factible la aplicación de estos dos conceptos, y por otro, el
+gobierno comunal debe exigir y designar los agentes municipales que oficien de custodios
+de estos conocimientos.
+
+### Nubes estáticas
+
+Últimamente ha comenzado a emerger una arquitectura basada en el paradigma de datos
+geoespaciales nativos de la nube (Cloud-Native Geospatial), la cual emplea formatos
+optimizados como [GeoParquet](https://geoparquet.org/) o PMTiles hospedados en
+almacenamiento estático de bajo costo[^18]. Esta opción representa una alternativa
+pragmática para municipios con presupuesto cero y nula (o baja) capacidad técnica, ya
+que elimina la necesidad de mantener servidores activos de bases de datos o de mapas,
+reduciendo el costo operativo a niveles mínimos mientras ofrece una velocidad de lectura
+sorprendente en clientes como QGIS o visores web, en particular si los datos a publicar
+son más bien estáticos.
+
+Sin embargo, una mirada crítica sobre la gestión pública exige remarcar sus
+restricciones. Este esquema funciona únicamente como una vitrina de publicación estática
+mediante copias congeladas del dato, pero no resuelve la producción operativa, la
+edición transaccional ni la concurrencia entre secretarías en el trabajo diario.
+Asimismo, prescindir de los geoservicios OGC tradicionales (como WMS o WFS) en favor de
+archivos estáticos puede generar incompatibilidades cuando nodos provinciales o
+nacionales intenten consumir la información bajo los esquemas normativos vigentes. Se
+trata de una solución de divulgación muy astuta para contextos de escasez, pero que
+todavía no reemplaza al consolidado stack tradicional para la gestión de datos
+espaciales.
+
+![El formato «GeoParquet» es uno de los pilares de este paradigma. Fuente: Logo oficial del proyecto.](/images/fig-4-15.png){#fig-4-15}
+
+### Pensar la sustentabilidad
+
+Independientemente de la opción elegida, ya sea la adopción de una suite integrada como
+GeoNode o el montaje de una arquitectura modular a medida, la sustentabilidad del
+proyecto exige que la administración municipal garantice la asignación explícita de
+recursos presupuestarios e institucionales para sostener el rol del administrador del
+sistema.
+
+La tecnología no opera en el vacío, por lo que la aplicación de parches de seguridad, la
+gestión de copias de respaldo, el monitoreo del rendimiento de los servidores y el
+control de accesos requieren un perfil técnico con dedicación continua. Asimismo, cada
+alternativa demanda un plan de capacitación diferenciado acorde a su naturaleza.
+
+Mientras que en el esquema modular la formación debe profundizar en la administración de
+bases de datos relacionales, la configuración de servidores de mapas y el desarrollo
+web, en el entorno de GeoNode la capacitación se enfoca en la gestión operativa del
+portal, la administración de usuarios y la gobernanza del catálogo de contenidos. Omitir
+este compromiso con el capital humano condena a la plataforma a una rápida degradación,
+convirtiendo la inversión tecnológica en un esfuerzo estéril.
+
+![La sustentabilidad puede representarse como la solidez de las políticas de estado a través del tiempo: Las IDE no escapan a esa lógica. Fuente: elaboración propia con asistencia de inteligencia artificial generativa (Google).](/images/fig-4-16.png){#fig-4-16}
+
+## OpenStreetMap como base de datos para una IDE {#sec-osm}
+
+El proyecto colaborativo [OpenStreetMap (OSM)](https://www.openstreetmap.org) representa
+una oportunidad extraordinaria para los gobiernos locales, ofreciendo un nivel de
+detalle territorial que probablemente ninguna otra jurisdicción gubernamental, sea
+provincial o nacional, logra alcanzar y mantener. Mientras los organismos de mayor
+escala producen cartografía con coberturas generales y tiempos de actualización
+burocráticos, la escala municipal exige capturar la micro-realidad urbana. OSM resuelve
+de forma inmediata esta necesidad al mapear la trama vial con sus sentidos de
+circulación, la numeración domiciliaria punto a punto, la infraestructura peatonal y los
+equipamientos de barrio con un grado de precisión granular único.
+
+::: {#fig-4-17 layout-ncol=2}
+![](/images/fig-4-17a.png)
+
+![](/images/fig-4-17b.png)
+
+Izq.: El mundo según el proyecto OSM. Der.: Ciudad Autónoma de Buenos Aires y parte del
+Conurbano Bonaerense. Mayores niveles de detalle aparecen a medida que hacemos «zoom» en
+el mapa. Fuente: Capturas de pantalla de la [web](https://www.openstreetmap.org/).
+:::
+
+Lejos de funcionar como un simple mapa de fondo, OSM constituye una base de datos
+geográfica abierta y viva que la comuna puede explotar sin incurrir en costos de
+infraestructura propia. En su faceta de insumo, resuelve el problema de la cartografía
+base de referencia. Al encontrarse alojados en la nube global, estos datos se consumen
+de manera directa desde el cliente QGIS o se integran en visores web, reduciendo a cero
+la exigencia de almacenamiento local para las capas generales. Asimismo, el ecosistema
+de herramientas asociadas a la plataforma, como las aplicaciones de geocodificación,
+extracción de datos y ruteo mediante [Nominatim](https://nominatim.org/),
+[Overpass](https://overpass-turbo.eu/) u [OpenRouteService
+(ORS)](https://maps.openrouteservice.org/#/) respectivamente, permite dotar a los
+sistemas municipales de capacidades analíticas avanzadas de movilidad y localización sin
+requerir la programación de algoritmos complejos.
+
+::: {#fig-4-18 layout-ncol=3}
+![](/images/fig-4-18a.png)
+
+![](/images/fig-4-18b.png)
+
+![](/images/fig-4-18c.png)
+
+Izq.: QGIS con mapa base de OSM centrado en la Ciudad de Rosario, Argentina. Cen.:
+Plugin QuickOSM en QGIS configurado para la descarga de calles sobre la extensión del
+lienzo. Der.: Líneas con la etiqueta «highway:\*» de OSM sobre la zona céntrica de la
+Ciudad de Rosario. Fuente: Capturas de pantalla de QGIS con datos de OSM.
+:::
+
+El salto cualitativo ocurre cuando la administración local adopta el mapeo institucional
+en OSM. Cuando los técnicos municipales editan y vuelcan la información oficial de las
+arterias, plazas o servicios públicos en la plataforma, el dato geográfico se transforma
+en información validada y respaldada por el Estado local. Esta práctica fortalece la
+gobernanza y genera una retroalimentación virtuosa donde la comuna enriquece el
+patrimonio de datos abiertos mientras asegura que los servicios comerciales y la
+ciudadanía naveguen sobre una cartografía municipal precisa.
+
+::: {#fig-4-19 layout-ncol=2}
+![](/images/fig-4-19a.png)
+
+![](/images/fig-4-19b.png)
+
+Izq.: Editor iD nativo del proyecto OSM, la forma más fácil y rápida de editar. Der.:
+Editor JOSM, preferido por la comunidad OSM debido a su capacidad de edición avanzada.
+Fuente: Capturas de pantalla de la web de iD-OSM y el software
+[JOSM](https://josm.openstreetmap.de/).
+:::
+
+Sin embargo, la perspectiva crítica de gestión exige delimitar las fronteras operativas
+de este modelo. OSM es una base de datos abierta de referencia urbana y jamás debe
+confundirse con el repositorio catastral, tributario o dominial del municipio. La
+información confidencial de los contribuyentes, las deudas de bienes inmuebles o los
+registros sensibles de asistencia social deben custodiarse estrictamente en la base de
+datos relacional interna de la comuna, como PostGIS.
+
+La estrategia idónea para la infraestructura local consiste en emplear esta plataforma
+de mapas colaborativos como la matriz espacial pública sobre la cual se acoplan y
+analizan las capas temáticas producidas por la gestión municipal. Asimismo, hay que
+decir que el proyecto gestiona los datos espaciales con normativas y formatos propios,
+tanto desde la catalogación de sus etiquetas como en la forma que se relacionan los
+objetos vectoriales, lo que hace que sea imposible respetar los estándares OGC si no se
+crea una capa de compatibilidad cuidadosamente pensada para tal fin[^19].
+
+## Tecnologías de recolección de datos
+
+Una de las formas tradicionales de generación y/o actualización de la información
+territorial es el relevamiento mediante planillas en papel, donde una vez recolectado el
+dato debe ser digitalizado de alguna forma manual en alguna oficina o dependencia
+municipal. Este formato constituye una de las mayores fuentes de distorsión, error y
+atraso para la cartografía digital municipal por motivos evidentes. El error humano
+incide fuertemente en el proceso de tipeo, los expedientes pueden quedar traspapelados
+en los vehículos de traslado o en oficinas burocráticas, las fichas incompletas por
+negligencia de los operarios y la imposibilidad de verificar las coordenadas exactas en
+el momento del relevamiento terminan degradando la calidad del dato y destruyendo la
+confianza técnica en los registros de la comuna. Para romper esta ineficiencia, la
+infraestructura municipal debe extender su alcance hacia otras formas de recolección
+digital del dato, como son los dispositivos móviles con soluciones de captura digital en
+terreno.
+
+![Caricatura que refleja dos formas prácticamente antagónicas de recolección del dato: papel vs. digital. Fuente: Imagen generada con IA (Google).](/images/fig-4-20.png){#fig-4-20}
+
+En el ecosistema de software libre y abierto (FOSS) existen variadas herramientas para
+dispositivos móviles que transforman los teléfonos inteligentes y tabletas de los
+inspectores y agentes municipales en unidades semi-automáticas de recolección de datos
+georreferenciados. Por un lado se encuentran las plataformas centradas en formularios
+alfanuméricos como [OpenDataKit](https://opendatakit.org/) (ODK) o
+[KoboToolbox](https://www.kobotoolbox.org/), ideales para censos socioeconómicos,
+encuestas de hogares o relevamientos de equipamiento donde predomina la carga de
+atributos condicionales[^20].
+
+::: {#fig-4-21 layout-ncol=2}
+![](/images/fig-4-21a.png)
+
+![](/images/fig-4-21b.png)
+
+Izq.: OpenDataKit, encuesta en el teléfono y planilla de recolección de los datos ODK
+Central. Der.: Imagen similar de KoboToolbox, un proyecto que nace a partir de ODK.
+Fuente: Capturas de pantalla de ambos sitios web.
+:::
+
+Por otro lado, aplicaciones estrictamente geográficas como [QField](https://qfield.org/)
+o [Mergin Maps](https://es.merginmaps.com/) permiten llevar las capas vectoriales
+creadas en QGIS[^21] directamente al terreno, posibilitando la edición de geometrías, el
+ajuste de vértices parcelarios y la actualización de atributos sin perder la estructura
+del proyecto original.
+
+::: {#fig-4-22 layout-ncol=2}
+![](/images/fig-4-22a.png)
+
+![](/images/fig-4-22b.png)
+
+Ambos sistemas son prácticos y potentes para editar datos georreferenciados asociados a
+proyectos preexistentes en QGIS. Requieren personal con mayor capacitación técnica para
+su uso.
+:::
+
+La verdadera ventaja estratégica de estas tecnologías no reside en la mera
+digitalización de la planilla, sino en la capacidad de imponer reglas de validación
+lógica en tiempo real y, en lo posible, automatizar la sincronización con la base de
+datos central. Al definir campos obligatorios, dominios cerrados, fotografías
+georreferenciadas adjuntas y posicionamiento GPS automático, la aplicación impide que el
+operador registre datos fuera de norma. Posteriormente, al recuperar conectividad, la
+información recolectada se transfiere de forma transparente hacia la base de datos
+utilizada en el proyecto de QGIS. Este flujo continuo elimina el tipeo manual en
+gabinete, reduce drásticamente los tiempos de actualización del catastro, la carga de
+luminarias o la gestión del arbolado urbano, y garantiza que la información que nutre la
+IDE mantenga su integridad técnica desde el instante en que se captura en la calle.
+
+![Un posible formulario para el relevamiento mínimo y puntual de luminarias de alumbrado público. Fuente: Imagen generada con IA (Google).](/images/fig-4-23.png){#fig-4-23}
+
+Para cerrar esta sección, es fundamental advertir contra la tentación habitual de
+encargar desarrollos informáticos «a medida» para la recolección en terreno. Para un
+equipo de sistemas convencional resulta técnicamente sencillo programar una aplicación
+móvil genérica que capture formularios y registre la coordenada puntual de un teléfono
+inteligente. Sin embargo, este enfoque simplista choca rápidamente con la complejidad
+del territorio. La información geográfica no se reduce a puntos aislados; comprende
+redes de infraestructura y parcelas poligonales que exigen validaciones topológicas
+complejas, reglas de ajuste (snapping) e integridad geométrica que las aplicaciones
+genéricas no pueden resolver. Reinventar la rueda mediante desarrollos desde cero solo
+por la comodidad del programador de turno genera una costosa dependencia y entrega
+sistemas frágiles, cerrados en sí mismos. La estrategia prudente, entonces, consiste en
+adoptar las soluciones maduras que el ecosistema geoespacial libre lleva años
+perfeccionando y testeando, garantizando la compatibilidad nativa con los estándares de
+la infraestructura municipal.
+
+[^1]: Véase [OGC](https://es.wikipedia.org/wiki/Open_Geospatial_Consortium).
+
+[^2]: Véase [QGIS](https://qgis.org/). En el sitio web
+    [archive](https://archive.org/details/introduccion-qgis) se guarda una copia de un
+    libro introductorio a los SIG con QGIS de mi autoría.
+
+[^3]: QGIS es gratuito para cualquiera: personas, organizaciones gubernamentales y
+    empresas.
+
+[^4]: Su licencia es GNU GPL v2. Véase [licence](https://qgis.org/license/).
+
+[^5]: Véase [gvSIG](https://www.gvsig-services.com/productos/gvsig-desktop).
+
+[^6]: Un SIG nativo para navegadores web. Véase [GeoLibre](https://geolibre.app/).
+
+[^7]: Diseñada en lenguaje RUST parece ser un SIG robusto. Véase
+    [RustGIS](https://rustgis.app/).
+
+[^8]: Véase el artículo de [DWG](https://es.wikipedia.org/wiki/DWG) en Wikipedia para
+    entender mejor cómo se define.
+
+[^9]: Entiéndase «Español», pero en general para cualquier otro idioma que no sea el
+    «Inglés».
+
+[^10]: Ver [Marcos de referencia geodésicos: el soporte invisible de la precisión en la
+    Argentina](https://www.ign.gob.ar/odc-14-Carbonetti).
+
+[^11]: Véase [disposición
+    oficial](https://www.ign.gob.ar/NuestrasActividades/Geodesia/Posgar/faq) del IGN
+    Argentino.
+
+[^12]: Ver [Perfil de Metadatos en
+    IDERA](https://www.idera.gob.ar/index.php/recursos/perfil-de-metadatos).
+
+[^13]: Véase [GeoNetwork](https://geonetwork-opensource.org/).
+
+[^14]: Puede ser nota impresa con firma analógica, nota digital con su correspondiente
+    firma, o correo electrónico institucional.
+
+[^15]: Alineada con las guías oficiales de apertura de datos públicas, al menos en
+    [Argentina](https://www.argentina.gob.ar/paquete-de-apertura/guia-para-la-apertura-de-datos-en-gobiernos-provinciales-y-locales/que-son-los).
+
+[^16]: Al articular la IDE municipal con OSM, el equipo técnico debe prestar especial
+    atención a las reglas de compatibilidad: la naturaleza «viral» y de reciprocidad de
+    la ODbL exige que, si el municipio incorpora datos extraídos de OSM a su plataforma
+    o aporta capas locales hacia la comunidad global, exista una autorización explícita
+    y coherente que evite conflictos de relicenciamiento entre ambas estructuras.
+
+[^17]: Conjunto de lenguajes de programación, frameworks, librerías, bases de datos,
+    servidores y herramientas que se combinan para desarrollar y ejecutar una aplicación
+    o sistema informático.
+
+[^18]: En particular, destaca el desarrollo de este tipo de arquitectura a través de
+    iniciativas como [Portolan](https://www.portolan-sdi.org/es).
+
+[^19]: Solo por poner un ejemplo, en OSM el nombre de una calle se almacena como
+    «name:Ovidio Lagos», y para un municipio podría ser «NAM=Ovidio Lagos». La consulta
+    de este atributo sobre un objeto se hace mediante una API propia en servidores
+    externos como [Overpass](https://overpass-api.de/api/) de forma muy diferente
+    respecto a las que se realizan según la OGC a un servicio WFS de un servidor de
+    mapas tradicional como GeoServer.
+
+[^20]: Estas aplicaciones respetan el estándar OpenRosa / XForms para la creación de
+    formularios. Es lo que permite que funcionen las condiciones lógicas (saltos de
+    preguntas), las validaciones, las restricciones y los cálculos automáticos dentro de
+    las aplicaciones.
+
+[^21]: Otras suites como gvSIG poseen herramientas similares de recolección de datos
+    «geo» para dispositivos móviles.

@@ -1,0 +1,74 @@
+*Hoja de ruta para los primeros pasos en la implementación de una Infraestructura de
+Datos Espaciales municipal.*
+
+Este libro ha sido pensado como una especie de hoja de ruta metodológica y organizativa
+para que los gobiernos locales construyan su soberanía territorial a partir de la
+implementación de una Infraestructura de Datos Espaciales (IDE). Diseñado desde la
+propia experiencia en la gestión municipal, el texto demuestra críticamente que
+implementar una plataforma de este tipo no depende de presupuestos tecnológicos
+inaccesibles, sino de la estructuración de procedimientos de trabajo definidos, la
+adopción temprana de estándares que garanticen la interoperabilidad de la información y
+la consolidación de una verdadera cultura de la información espacial dentro de la
+administración pública. A través de la lógica interna de geoprocesos aplicados al
+planeamiento, el parcelario catastral y la dinámica demográfica, esta guía enseña a
+integrar bases de datos heterogéneas y dispersas para transformarlas en una herramienta
+de utilidad analítica y estratégica real en la toma de decisiones y en el ordenamiento
+del municipio.
+
+## Agradecimientos {.unnumbered}
+
+A mis hermanas *Guillermina* y *Luciana*, quienes han sido un faro en mi vida tanto
+desde lo afectivo como en lo académico. A mis superiores en la Municipalidad de
+Pergamino (especialmente a Andrea) quienes me dieron la oportunidad y responsabilidad de
+hacerme cargo de la IDE local. A los Geoinquietos, un grupo humano excepcional, quienes
+me brindaron consejos y aprendizajes desinteresadamente.
+
+## Dedicaciones {.unnumbered}
+
+A *Charo* y *Emma*, mis hijas, quienes sin saberlo compartieron parte de su tiempo para
+la escritura de este libro.
+
+## Revisores {.unnumbered}
+
+Los siguientes «Geoinquietos» revisaron el texto preliminar aportando correcciones e
+ideas. Un gran agradecimiento a ellos:
+
+- Nissim Lebovits
+- Daniel Bellomo
+- Matías Pose
+- Cristián Petracchi
+
+## Sobre el autor {.unnumbered}
+
+Soy profesor de Matemática y Técnico Maestro Mayor de Obras, pero por sobre todo, un
+apasionado de la tecnología libre y los datos abiertos. Actualmente reparto mi tiempo
+entre las clases en el Instituto 122 de Pergamino y mi rol como Director de Sistemas de
+Información Georreferenciada en la Municipalidad, donde coordino la IDE Pergamino ([IDE
+Pergamino](http://ide.pergamino.gob.ar)).
+
+Mi viaje en el «mundo geo» empezó allá por el 2013, cuando me crucé con la versión 2 de
+*QGIS*. Desde entonces, no paré de aprender sobre datos espaciales y teledetección,
+siempre con la filosofía del Open Source como bandera. Me encanta la vida en comunidad,
+por eso participo activamente en «[Geoinquietos de
+Argentina](https://t.me/geoinquietosar)», en el grupo de usuarios de «[QGIS
+Argentina](https://t.me/QgisArgentina)» y en la comunidad de mapeo colaborativo
+[OpenStreetMap Argentina](https://t.me/osm_ar). Creo en la libertad del conocimiento,
+pero sobre todo en que su valor real surge al ser compartido.
+
+## Cafecito {.unnumbered}
+
+Si te gusta lo que escribo puedes ayudarme invitándome un café en *cafecito.app:*
+
+[`https://cafecito.app/federicogazaba`](https://cafecito.app/federicogazaba)
+
+## Licencia de uso {.unnumbered}
+
+El documento fue producido con la idea de que pueda reutilizarse, adaptarse y
+compartirse libremente, siempre y cuando se comparta con igual licencia y citando la
+autoría original.
+
+![Licencia: [Creative Commons](https://creativecommons.org/licenses/by-sa/4.0/deed.es).](/images/fig-licencia.png){#fig-licencia}
+
+## Versión {.unnumbered}
+
+1.0

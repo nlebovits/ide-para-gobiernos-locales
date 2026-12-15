@@ -1,0 +1,50 @@
+# Guia de estilo para a tradução em português do Brasil
+
+O português deve soar como o texto de quem trabalha com IDE no Brasil e escreve com fluência. Traduza diretamente do espanhol, com liberdade para escolher o vocabulário e a sintaxe naturais no Brasil. A proximidade entre as línguas aumenta o risco de falsos cognatos e de construções calcadas no original. Preserve cada afirmação, exemplo e nuance, assim como a primeira pessoa e o registro do autor. O conteúdo deve permanecer integral.
+
+## Voz, redação e convenções
+
+- Escreva para autoridades eleitas e equipes técnicas municipais. Preserve o **eu** quando Gazaba fala da própria experiência e o **nós** quando inclui a equipe ou o leitor. Mantenha as perguntas diretas, as avaliações de quem conhece a rotina municipal e as passagens de tom coloquial.
+- Reorganize a sintaxe dentro de cada parágrafo. Em português brasileiro, prefira *quando o município se organiza* a *quando o município organiza-se*. Use gerúndio para ação simultânea ou em curso e desenvolva em outra oração uma consequência do tipo *o que reduz o prazo*. Divida períodos longos nos pontos em que muda a ação ou o sujeito. Quando o agente estiver claro, prefira verbos a substantivos abstratos, como *levantar os dados existentes* para *realizar un relevamiento de los datos existentes*. Preserve as relações de causa, condição e contraste, bem como o grau de certeza e de obrigação.
+- Siga a grafia brasileira do Acordo Ortográfico vigente. Use, por exemplo, *infraestrutura*, *georreferenciamento*, *geosserviço* e *semiautomático*. Use **caixa de frase** nos títulos e rótulos, com maiúscula inicial e as maiúsculas próprias de nomes e siglas. Use os títulos do [glossário](glossary-es-pt.md) literalmente, inclusive em links que citem a seção pelo nome. [Acordo Ortográfico da Língua Portuguesa](https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm).
+- Converta « » em “ ” e use ‘ ’ em citações internas. Retire aspas ornamentais de nomes de software, linguagens e produtos, como QGIS, Python e GeoLibre, inclusive se estiverem junto de um link. Preserve as aspas que sinalizam citações, máximas, expressões do autor, termos apresentados como termos e valores ou rótulos citados.
+- Use `1.000`, `2,5`, `100%` e `10 m` em prosa. Escreva datas como **19 de novembro de 2026**. Preserve unidades, magnitudes, versões, números de leis, códigos, nomes de campos e demais identificadores literais. Nas tabelas que reproduzem dicionários de dados, mantenha os dígitos, separadores e precisão dos valores numéricos. Traduza cabeçalhos, descrições, unidades por extenso e rótulos de domínio. Em `tbl-3-2`, mantenha `2.00 a 30.00`, `tipo_lampara` e `vial_eje_calle`. Traduza `Sodio` por `Sódio`.
+- Na primeira ocorrência em prosa de cada capítulo, escreva o nome por extenso seguido da sigla. Título, legenda e tabela seguem sua própria redação e a sigla ali usada ainda deve ser apresentada na prosa. Para órgãos e programas argentinos, traduza o nome quando o glossário indicar e preserve a sigla argentina. Escreva *catálogo de objetos geográficos* por extenso na apresentação e no título, deixando **COG** como chave de consulta do original. No texto, siga o glossário para glosas na primeira menção.
+- Conserve os referentes argentinos. Use *Câmara Municipal (Concejo Deliberante)* e *lei municipal (ordenanza)* como traduções funcionais nas primeiras menções. Use nomes como INDE, IBGE, SIRGAS 2000 e LGPD como referências internas da equipe. Uma comparação explícita com o Brasil na edição depende de decisão do coordenador.
+- Traduza as citações de documentos oficiais, inclusive as definições da IDERA. Preserve aspas, ênfase, atribuição e referências. A formulação portuguesa é tradução do trecho citado. Mantenha em espanhol o título que identifica uma edição bibliográfica citada, como *Economía y sociedad* na nota sobre Weber.
+
+## Leituras e correções do original
+
+Corrija os lapsos abaixo somente na tradução. Preserve o teor e o alcance das afirmações técnicas, jurídicas e institucionais do autor. Encaminhe divergências de legenda, dúvidas factuais e novas ambiguidades ao coordenador.
+
+| Local no original | Como proceder |
+| --- | --- |
+| `_index.qmd`, dedicatória | Em *compartieron parte de su tiempo*, as filhas cederam, sem perceber, parte do tempo que teriam com o autor para que ele escrevesse o livro. |
+| `introduccion.qmd`, 2º parágrafo | Leia *los foros que asisto* como *los foros a los que asisto* e use *fóruns de que participo*. |
+| `01-concepto-ide.qmd`, `fig-1-1`; `02-gobernanza.qmd`, `fig-2-2`; `03-gestion-operativa.qmd`, `fig-3-1`; `05-sostenibilidad.qmd`, `fig-5-4` e `fig-5-5` | Corrija `OpenIA` para `OpenAI` nos créditos. |
+| `01-concepto-ide.qmd`, recursos, obscurantismo e notas 4 e 7 | Leia *casos de usos específicos* como *casos de uso específicos*, `instituticiones` como `instituciones` e `linea` como `línea`. Traduza a denominação *Redes de Saneamiento Sanitarios* por *Redes de Saneamento*. |
+| `01-concepto-ide.qmd`, obscurantismo e pretextos | A complexidade técnica alegada é que inexiste. No exemplo das redes, preserve tanto os traçados quanto os materiais dos cabos e das tubulações. Mantenha a atribuição a Weber, inclusive *Dienstwissen*. |
+| `02-gobernanza.qmd`, modelos, escolha e evolução | Retire o ponto que vem depois de *geográfica?*. Leia *cada dependencia, que deciden cómo y cuando* no singular, com *cuándo* acentuado. No exemplo do Cadastro, os fins são fiscais e de ordenamento territorial. *Áreas técnica-administrativas* são *áreas técnicas e administrativas*. O *techo* limita até onde se pode chegar com uma iniciativa só técnica. A *base gráfica* é a base cartográfica que o setor central atualiza para o visualizador. |
+| `03-gestion-operativa.qmd`, papéis e primeiros dados | Em *para la fiscalidad municipal*, o contexto é a capacidade do orçamento municipal de contratar pessoal. Faça *sobre el cual* concordar com *base*, ou escreva *na qual*. Leia *provinciales y estatales* como *provinciais e nacionais*. |
+| `03-gestion-operativa.qmd`, catálogo de objetos | Leia *tabla descripción* como *ficha descritiva* e *ficha propia de atributos objeto geográfico* como *ficha de atributos do objeto geográfico*. No exemplo de luminárias, *Apagada* e *Fora de serviço* são dois valores de um atributo. Na nota 6, leia `catálago` como `catálogo`. |
+| `04-tecnologia.qmd`, SIGs e metadados | Leia `plataformaos` como `plataformas` e escreva *Rust* na nota 7. Em *mapa estático e interactivo*, preserve a ideia de um mapa estático com controles interativos. Mantenha a divisão em dois parágrafos junto de GeoNetwork e a nota 13 junto ao nome. Feche a primeira frase ali e retome a instalação e a manutenção na frase a seguir. |
+| `04-tecnologia.qmd`, §4.3, dados e licenças | *Capas puntuales* são camadas de pontos. O setor de coordenação da IDE pede autorização formal à área responsável pela camada para publicá-la ou retirá-la de publicação. A camada pertence a essa área. Mantenha a nota 14 junto a *por via formal*. Na nota 15, leia *datos públicas* como *datos públicos*. Na `fig-4-12`, as duas opções são as famílias Creative Commons e Open Data Commons. |
+| `04-tecnologia.qmd`, §4.4 e §4.6 | Leia `fluída` como `fluida` e escreva *know-how*. Em *generalmente suscritos*, entenda que a adesão à plataforma costuma ser formalizada por convênio. Use *Open Data Kit (ODK)* e mantenha o link. Em `fig-4-23`, *relevamiento mínimo y puntual* é o levantamento dos dados básicos de cada luminária. |
+| `05-sostenibilidad.qmd`, divulgação e conhecimento geoespacial | Leia *visores de obras públicas, servicios urbanos* como visualizadores de obras públicas e de serviços urbanos. Na nota 4, a iniciativa da W3C é a web semântica, conforme o título do link. |
+
+Mantenha as versões e descrições que constam do original enquanto o coordenador avalia as divergências da `fig-4-9` (legenda QGIS 4.2 e tela QGIS 4.0) e da `fig-4-2` (legenda de SIGs de desktop e exemplo de GeoLibre descrito como nativo do navegador na nota 6). A mesma regra vale para as afirmações sobre edição de geosserviços no QGIS, KML/KMZ e interoperabilidade, POSGAR no exemplo de CAD, metadados no GeoPackage, governança federada no UN-IGIF e alcance de leis e licenças.
+
+## Markdown e Quarto
+
+- Use os mesmos nomes de arquivo e preserve níveis de títulos, ordem, limites de parágrafos, listas, tabelas e trechos em negrito ou itálico. Copie literalmente os atributos dos títulos, como `{#sec-...}` e `{.unnumbered}`. Conserve os rótulos em negrito na forma Markdown original.
+- Preserve os rótulos das notas, como `[^1]`, no mesmo ponto do argumento, junto ao termo ou à afirmação correspondente. Deixe as definições no fim de cada arquivo, na ordem do original.
+- Preserve IDs de figuras e tabelas, como `{#fig-2-1}` e `{#tbl-3-1}`, referências cruzadas como `@sec-osm` e `[-@sec-osm]` e chaves de citação como `@sabatier1986`. Copie literalmente `(OSM,\ [-@sec-osm])`, com a barra invertida seguida de espaço que produz o espaço inquebrável.
+- Mantenha a estrutura das tabelas. Use **Tabela** como rótulo pt-BR para *Cuadro*. Traduza as legendas e os textos alternativos existentes. Preserve caminhos de imagens e URLs dos links, inclusive caminhos relativos, âncoras e destinos em espanhol. Traduza os textos descritivos dos links e mantenha nomes próprios e URLs quando forem o rótulo visível. Traduza uma indicação já existente como *(en inglés)* por *(em inglês)* ou *(en español)* por *(em espanhol)* quando essa informação ajudar o leitor.
+- Nas figuras com vários painéis, copie a abertura `::: {#fig-... layout-ncol=N}`, a ordem e as entradas individuais das imagens, a posição da legenda e o fechamento `:::`.
+- Para cada figura marcada **Yes** na coluna **Spanish text?** do [inventário de figuras](figures-with-spanish-text.md), insira o bloco abaixo imediatamente após a figura, com uma linha em branco antes dele. Se algum painel estiver marcado **Yes**, insira um único bloco após o `:::` que fecha a figura inteira.
+
+  ```markdown
+  ::: {.figure-lang-note}
+  O texto desta figura está em espanhol.
+  :::
+  ```

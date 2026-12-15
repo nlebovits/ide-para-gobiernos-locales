@@ -1,0 +1,826 @@
+# Technology, standards, and deployment {#sec-tecnologia}
+
+Once the governance model, data classification, and interdepartmental agreements are in
+place, the work of implementing the spatial data infrastructure (SDI) moves into
+technical deployment. Technology goes from a question of method to the hardware and
+software architecture that lets the municipality store, process, publish, and use its
+spatial information.
+
+Local governments need to keep a critical eye on their technology choices. The
+institutional strategy must govern every decision about tools. Municipal administrations
+have a long history of initiatives that failed because they bought licenses or set up
+oversized servers before deciding who would supply the data, when they’d supply it, and
+what rules they’d follow. The result is always an expensive “empty shell” with no
+practical use.
+
+This chapter is a practical guide to choosing, integrating, and deploying a technology
+stack. We’ll look at the role of free and open-source software (FOSS) in ensuring
+municipal technological sovereignty, why the interoperability standards of the Open
+Geospatial Consortium (OGC)[^1] must be adopted, how to size server infrastructure
+realistically, and how to roll out a geoportal in stages.
+
+## How to manage geospatial information
+
+The desktop client is the first tool municipal employees use to work with spatial
+information. At this stage, local governments often waver between adopting professional
+open-source tools and falling back into the habit of mistaking drawing software or
+commercial map viewers for a full-fledged geographic information system (GIS).
+
+### Desktop GIS {#sec-sig-escritorio}
+
+For technical work on the desktop, QGIS[^2] has become indispensable in local
+government. My recommendation goes beyond software preferences. QGIS gives local
+governments technological sovereignty and independence. Because QGIS is free of
+charge[^3], municipalities avoid recurring commercial license fees and the risks of
+using unauthorized software, an illegal practice in public offices.
+
+QGIS’s open, community-built design gives it native support for OGC standards. Staff can
+read and edit spatial databases (PostGIS), modern vector files, and geospatial web
+services directly, without intermediate conversion tools. Its modular design and active
+user community also provide a growing catalog of plugins for all sorts of practical
+tasks, from structuring cadastral data to downloading collaborative mapping data.
+
+QGIS has been “open source”[^4] from the start. A worldwide community of programmers and
+other computing professionals keeps development moving quickly and the software current
+through regular stable releases. Another choice that has served QGIS well is Python, a
+language widely used in the geospatial world to build spatial analysis tools.
+
+![Screenshot of the QGIS desktop GIS, with Argenmap as the basemap. The province and local government layers are displayed using the OGC’s Web Map Service standard. Both layers come from Argentina’s National Geographic Institute.](/images/fig-4-1.png){#fig-4-1}
+
+::: {.figure-lang-note}
+The text in this figure is in Spanish.
+:::
+
+There are good free and open-source alternatives. gvSIG[^5] offers many of the same
+features as QGIS. GeoLibre[^6] is a recent arrival on the global GIS scene, with
+releases coming out in quick succession. From the same developer, RustGIS[^7] looks
+promising as a modern geospatial tool with tight integration with artificial
+intelligence (AI) assistants.
+
+::: {#fig-4-2 layout-ncol=3}
+![](/images/fig-4-2a.png)
+
+![](/images/fig-4-2b.png)
+
+![](/images/fig-4-2c.png)
+
+Screenshots of the desktop GIS applications gvSIG, GeoLibre, and RustGIS.
+:::
+
+Whichever GIS client you choose, train municipal staff on a single GIS. That way
+everyone learns the same skills and follows the same procedures, making it easier for
+technicians and data to move between departments.
+
+### What a GIS isn’t
+
+**Geospatial viewers**
+
+A common mistake in municipal offices is to assume that georeferencing points in a
+platform or map viewer like Google Earth or looking up directions in Google Maps amounts
+to running a GIS or an SDI. It gives the impression that the municipality has modernized
+while concealing serious limits.
+
+- Google Earth is a map viewer with no tools for managing relational databases. It
+  shares some features with a GIS, although it was built for a different purpose. It
+  can’t run complex analytical queries or automatically combine data from thematic
+  layers. Above all, it doesn’t work with the recommended OGC standards.
+
+- Isolation and lack of interoperability. The resulting files (.kml / .kmz) lack the
+  structure required by interoperability standards such as Web Map Service (WMS) and Web
+  Feature Service (WFS), so other municipal systems can’t use them automatically.
+
+These tools can complement spatial data work in some situations. They’re still map
+viewers.
+
+**Computer-aided design (CAD) software**
+
+Offices that oversee private construction, including inspecting and approving building
+plans, generally rely on computer-aided design (CAD) software such as AutoCAD or the
+newer [Open CAD Studio](https://www.opencadstudio.com/es-ES/). That’s because digital
+plans usually come in DWG or DXF[^8], both editable vector formats. CAD software can
+help digitize layers that require extremely high precision, but it lacks the functions
+of a GIS and cannot serve as an SDI’s database.
+
+![Screenshot of Open CAD Studio showing a parcel map in DXF format.](/images/fig-4-3.png){#fig-4-3}
+
+::: {.figure-lang-note}
+The text in this figure is in Spanish.
+:::
+
+Keeping information about the municipality locked away in CAD drawings creates data
+fiefdoms. Here’s how that happens.
+
+- CAD drawings use lines and shapes laid out for printing on paper. A GIS represents
+  each element as a spatial feature tied to a structured attribute table, which can be
+  linked to tax, health, or social development systems.
+
+- CAD drawings often use local or arbitrary coordinates with no official projection such
+  as POSGAR 2007 (Argentina’s 2007 geodetic reference framework). That makes it
+  impossible to align them accurately with the municipality’s other layers.
+
+- Without topology validation, CAD files can contain disconnected lines, unclosed
+  polygons, and overlapping geometries that prevent automated processing in a spatial
+  database.
+
+If the Cadastral Office or an office that draws up plans for construction projects needs
+to work in CAD, use a compatible format such as DXF and work from the established SDI
+base layers, such as streets, waterways, and the cadastral parcel layer. That keeps the
+two information systems geographically aligned.
+
+**One-off applications and isolated systems**
+
+Municipal administrations often fall into another trap. They commission or deploy web
+applications with embedded maps to meet a single need. Examples include internal or
+public modules for viewing completed public works, complaints about city services, or
+licensed businesses.
+
+These applications are often presented as steps toward digital modernization. It takes
+more than a standalone web map viewer to make a GIS or an SDI. Using one in isolation
+places substantial limits on how the municipality can work with its spatial data.
+
+- Closed, single-purpose databases leave the data shown on the map, such as points
+  marking public works projects, completely isolated. You can’t combine those data with
+  other municipal layers such as social vulnerability, tax zones, or drainage basins to
+  run complex spatial analyses.
+
+- Because these systems aren’t built on OGC interoperability standards, they can’t serve
+  data through geospatial web services (WMS/WFS) or offer downloads in open formats. The
+  data stay locked in the application, forcing staff to do the work twice if they want
+  to use the information in a GIS client such as QGIS.
+
+- A static web map with interactive controls can give the appearance of openness. If the
+  public or professionals can’t use or download the underlying structured data, the
+  project falls short of open government principles and offers nothing they can reuse.
+
+There’s a firm rule for how these systems should fit together. Once a municipality has a
+spatial repository built on a robust relational database such as PostGIS, one-off and
+department-specific applications must connect to it and adapt to its structure. That
+dependency runs in one direction only. Making the municipal GIS chase, adapt to, or
+replicate the fragmented data structures of each isolated application destroys
+standardization and doubles the maintenance work. It also turns the logic of the system
+on its head. The central spatial database should be the single source of truth for
+spatial data. Instead it becomes a stopgap, subject to whatever rules the latest
+application imposes, whether it was built in-house or bought as a software package.
+
+![The municipal SDI as a data source. Source: Created by the author with generative AI assistance (Google).](/images/fig-4-4.png){#fig-4-4}
+
+::: {.figure-lang-note}
+The text in this figure is in Spanish.
+:::
+
+## Where and how to store geospatial information
+
+### Local storage formats
+
+A municipal SDI’s ability to last depends on how it stores geospatial information. Early
+on, before the municipality has deployed a relational database server, the choice of
+vector file format for sharing data between technicians is critical. For decades,
+Shapefile was the unwritten standard in digital mapping, and some GIS offices still use
+it. Today it’s an outdated choice for public administration and brings serious technical
+problems. It splits the data across several separate files, imposes an arbitrary
+ten-character limit on attribute names, and often corrupts special characters in local
+languages[^9], such as accented letters and ñ.
+
+Municipal administrations should adopt the open GeoPackage standard to get around these
+limitations. It’s 100% compatible with QGIS, uses a compact SQLite container, and is
+well documented by the OGC. A single file can hold multiple vector layers, nonspatial
+tables, and raster data. Using this format prevents information loss from truncated
+fields, keeps administrative descriptions intact, and ensures smooth interoperability
+between different desktop applications without third-party licenses.
+
+![The traditional Shapefile format compared with the newer GeoPackage format. Source: Created by the author with generative AI assistance (Google).](/images/fig-4-5.png){#fig-4-5}
+
+::: {.figure-lang-note}
+The text in this figure is in Spanish.
+:::
+
+Some of the information municipal departments produce starts out without an explicit
+geometry. Administrative offices often keep records in ordinary spreadsheets, including
+tax rolls, inspection lists, and social development case files. These hold valuable
+information about the municipality. To bring these data into the SDI, departments must
+switch from formatted spreadsheets with merged cells or decorative headings to plain
+comma-separated values (CSV) files when sending data for geospatial work. Standardizing
+a unique identifier field, such as a cadastral parcel ID or street code, lets the GIS
+client automatically join these lists to the municipality’s spatial layers.
+
+### Centralized repository
+
+As the SDI grows and simultaneous editing by several nodes becomes routine, storing data
+in individual files starts to show its limits. The next big step is a spatial relational
+database using PostgreSQL with the PostGIS extension. This combination is widely
+integrated into institutional software suites such as GeoNode and serves as the
+municipality’s centralized repository. It provides robust multiuser storage with
+fine-grained permissions and transaction control, and runs complex spatial queries
+directly on the server.
+
+![In the geospatial world, the standard database for FOSS users is PostgreSQL with the PostGIS spatial extension. Source: Created by the author with generative AI assistance (Google).](/images/fig-4-6.png){#fig-4-6}
+
+::: {.figure-lang-note}
+The text in this figure is in Spanish.
+:::
+
+Every table in PostGIS or GeoPackage must follow the definitions in the municipal
+feature catalog. That keeps field names and attribute value domains consistent
+throughout the life of the data.
+
+### Reference frames
+
+Local governments often underestimate the importance of explicitly adopting a single
+“coordinate reference system (CRS)” in line with the rules set by the country’s
+geographic agencies. A geodetic reference frame[^10] represents the mathematical model
+that defines the exact location of features on Earth’s surface. Say the Cadastral Office
+draws parcels in a local planar projection and the Environment Department collects
+points in global geographic coordinates using Global Positioning System (GPS) receivers.
+Without a consistent transformation, the layers won’t line up. The result is an offset
+of tens of meters between the two layers. Land surveyors know this well. They specialize
+in working with a CRS because it’s fundamental to their fieldwork.
+
+Any storage strategy depends on the data being tied to the jurisdiction’s official
+coordinate system. In Argentina, municipalities must adopt the POSGAR 2007[^11] geodetic
+reference system. Doing so keeps layers from proliferating in arbitrary local
+coordinates or in global projections that distort local measurements. There’s no need to
+dream up anything exotic. The national geodetic institutions have already established
+these frames. Local governments just need to know the rules that apply.
+
+### Metadata, or data about data
+
+![Icon illustrating a search for spatial metadata. Images from [SVG Repo](https://www.svgrepo.com/collection/responsive-flat-icons/).](/images/fig-4-7.png){#fig-4-7}
+
+Defining reference frames and structuring a feature catalog will achieve little if a
+layer circulates within the administration as an anonymous file. Where did the data come
+from? How accurate are they? When were they collected, and by whom? Metadata are “data
+about data.” They serve as a technical passport that records the who, what, when, where,
+how, and why of a spatial resource.
+
+“Spatial metadata can be defined as a structured set of information that describes and
+documents the characteristics, origin, quality, condition, and location of the
+geographic data or services of a geographic information system.”[^12]
+
+Suppose Public Works receives a digital file showing the layout of the water network.
+Without metadata, there’s no way to tell whether the lines map last month’s completed
+work with high geodetic precision or come from a preliminary design traced a decade ago
+over a distorted image. Metadata prevent bad decisions and costly repeat surveys and
+give users a sound technical basis for relying on public maps.
+
+Metadata management often becomes a bureaucratic trap when a municipality copies
+national agencies’ requirements without considering what its team can handle. If you’re
+using a suite such as GeoNode, its built-in tools give you more than enough for editing,
+cataloging, and searching metadata. When the SDI is just getting started, installing and
+maintaining a complex standalone metadata manager such as GeoNetwork[^13] is overkill.
+
+Dedicated metadata software makes sense only when the institution has matured further
+and the volume of information or the specialized needs of its nodes call for a
+sophisticated, dedicated catalog.
+
+::: {#fig-4-8 layout-ncol=3}
+![](/images/fig-4-8a.png)
+
+![](/images/fig-4-8b.png)
+
+![](/images/fig-4-8c.png)
+
+Screenshots of GeoNetwork software for managing spatial metadata. Source:
+[GeoNetwork](https://geonetwork-opensource.org/gallery/gallery.html) website.
+:::
+
+Even if the municipal administration has yet to deploy a map server or web platform,
+document the data right away. At this early stage, use the built-in metadata tools in
+the QGIS layer properties to record the title, authorship, technical summary, date, and
+licenses for use. Filling in these basic details on the desktop ensures that the data’s
+passport travels inside the GeoPackage itself, keeping the data traceable as staff
+exchange files day to day.
+
+![Metadata tab for a Natural Earth raster layer in QGIS 4.2. Source: Author’s own work.](/images/fig-4-9.png){#fig-4-9}
+
+::: {.figure-lang-note}
+The text in this figure is in Spanish.
+:::
+
+Other FOSS tools can meet intermediate or more specific cataloging needs. Dedicated
+desktop applications such as [CatMDEdit](https://catmdedit.sourceforge.io/) let staff
+structure and validate metadata records against standardized metadata profiles before
+publication, so they can do that technical work offline.
+
+If you need a lightweight, high-performance web catalog service without the complex
+infrastructure of a full software suite, a tool such as [pycsw](https://pycsw.org/)
+provides a Catalogue Service for the Web (CSW) engine written in Python that responds
+quickly to standardized queries. Integrated platforms such as GeoNode also use these
+lightweight components behind the scenes to manage their catalogs. This gives the
+municipality searchable, interoperable metadata directly on the web without adding
+maintenance costs or another layer of administration.
+
+![GeoNode metadata for a layer showing the soils of Villa Mercedes, San Luis. Source: Screenshot from the National Institute of Agricultural Technology (INTA) [geoportal](https://geo-backend.inta.gob.ar/datasets/httpsgeo-nodo15intagobargeoserverwms:geonode:villamercedes_v0/metadata_detail).](/images/fig-4-10.png){#fig-4-10}
+
+::: {.figure-lang-note}
+The text in this figure is in Spanish.
+:::
+
+## Legal framework and data licensing
+
+Before you publish datasets on a geoportal or through OGC geospatial web services,
+decide what the license will allow people to do with the data. Making a file available
+to download doesn’t automatically grant the right to use, reuse, or modify the dataset.
+When a municipality leaves the legal terms unclear, the uncertainty discourages
+private-sector innovation, holds up academic research, and prevents other platforms from
+integrating the data. Managing spatial data means setting clear terms and making them
+public through standard international licenses. Spelling out the license’s scope and
+disclaimers of liability helps the municipality safeguard the legal validity of its
+geographic data assets while formally opening the data for use.
+
+### Public and sensitive data
+
+Enthusiasm for opening up data has to stay within the bounds of the law. One of the
+biggest operational risks for a municipal SDI is accidentally publishing information
+protected by national and international privacy regulations. In Argentina, the Personal
+Data Protection Law (*Law No. 25.326*) strictly regulates how information held in public
+records or databases is handled. It prohibits releasing personal data without explicit
+consent or prior de-identification. For geostatistical information, *Law No. 17.622*
+(statistical confidentiality) requires that information collected by the National
+Institute of Statistics and Censuses (INDEC) or local agencies be disclosed only in ways
+that cannot directly or indirectly identify individuals or legal entities.
+Municipalities must be extremely careful. Breaking these laws destroys public trust in
+the platform and exposes the administration to severe administrative and judicial
+penalties.
+
+To operate on sound legal footing, the technical team needs to understand the difference
+between the two categories.
+
+**Public data:** This includes any information that the local government produces,
+manages, or holds in the course of its work, provided it does not infringe on personal
+privacy or fall under a legal exemption for security reasons. Examples include the
+street network, cadastral parcel geometry, street lighting networks, urban zoning codes,
+public transit routes, and the locations of community facilities such as schools, health
+centers, and public squares.
+
+**Private or sensitive data:** This includes information about people’s private lives or
+information that could identify them, as well as economic or social data that would
+violate taxpayers’ privacy. Examples include social assistance records that give
+recipients’ full names and are georeferenced to their homes, records of unpaid property
+tax or municipal fees linked to the owner’s national ID number (DNI), and
+epidemiological point maps that identify individual patients. The municipality should
+seek legal advice whenever it is unsure whether data it plans to publish is sensitive.
+
+![Examples of open and restricted data. Source: Created by the author with generative AI assistance (Google).](/images/fig-4-11.png){#fig-4-11}
+
+::: {.figure-lang-note}
+The text in this figure is in Spanish.
+:::
+
+Spatial aggregation lets the municipality protect privacy while still sharing
+information. Keep sensitive data under strict custody in the internal database and
+display them only as point layers on the intranet, with access limited to authorized
+municipal staff. For open publication on the internet, anonymize the data by grouping
+them into larger geostatistical units such as city blocks, census areas (radio censal),
+or census districts (fracción censal).
+
+Finally, any dataset with access restrictions or reserved for sharing between
+departments needs more than a word-of-mouth agreement. Specify the confidentiality level
+and the scope of permissions in the layer’s metadata. When the metadata catalog labels a
+layer “Public access,” “Internal municipal use,” or “Confidential/restricted,” users
+know right away what they may legally access or redistribute and how they must handle
+the spatial information in their custody. It is essential for the SDI coordination
+office to request authorization through official channels[^14] from the department that
+owns the data layer, both to publish it and to unpublish it.
+
+### Established licenses
+
+Once you know which data are public and open, you can choose a license for the datasets
+you’ll publish through the SDI. Two established families stand out for geospatial data.
+They are Creative Commons (CC) and Open Data Commons (ODC).
+
+![Comparison of the two data licensing options recommended for an SDI. Source: Created by the author with generative AI assistance (Google).](/images/fig-4-12.png){#fig-4-12}
+
+::: {.figure-lang-note}
+The text in this figure is in Spanish.
+:::
+
+**Creative Commons**
+
+[Creative Commons](https://creativecommons.org/) licenses were originally designed with
+intellectual property and creative works in mind, and they have become the global
+standard in public administration. The most open option is *CC0* (public domain), which
+removes all legal restrictions on modifying and redistributing the information. The most
+widely recommended license for local governments[^15] is Creative Commons Attribution
+4.0 International (*CC BY 4.0*). It allows people to share, adapt, and use the data
+freely, including for commercial purposes, with one straightforward requirement. They
+must explicitly credit the municipality as the source and indicate whether they made
+changes. If the municipality wants to ensure that derivative works stay just as open,
+the *CC BY-SA* (ShareAlike) variant requires users to release anything they create from
+the original layer under an identical license.
+
+**Open Data Commons**
+
+[Open Data Commons](https://opendatacommons.org/) licenses were designed specifically to
+protect the structure of databases. They include the Public Domain Dedication and
+License (PDDL, equivalent to the public domain), *ODC-BY* (attribution), and the Open
+Database License (*ODbL*). The ODbL is particularly relevant because it governs
+OpenStreetMap (OSM,\ [-@sec-osm]).[^16]
+
+**Custom license**
+
+Municipal officials may be tempted to issue a decree or ask legal counsel to draft
+elaborate language for a “custom license.” The rule is clear. Avoid drafting your own
+legal terms. Coming up with special terms of use in the early stages of an SDI project
+adds complexity, can create inconsistencies or legal gaps, and takes more effort than it
+warrants. With proven international standards available, writing your own license is
+inefficient and unnecessary.
+
+One last warning for public agencies. Avoid restrictive clauses such as NonCommercial
+(*NC*) or NoDerivatives (*ND*). An *NC* restriction runs counter to the basic principle
+that open data should drive local economic development. It keeps entrepreneurs, service
+companies, and developers from using official mapping to build applications or create
+value locally. An *ND* restriction makes spatial data useless for analysis because it
+bars users from reprojecting, overlaying, or transforming geometries to create new
+datasets or thematic maps. Except where privacy or security laws require otherwise,
+public municipal data must be open from the start and stay open, with no restrictions on
+how people can work with it.
+
+Make the licensing terms explicit in the metadata for every published layer and display
+them prominently on the geoportal, where users can find them without digging through an
+administrative document. The metadata record serves as the data’s ID card. Users should
+be able to see at a glance who produced the information and under what legal terms they
+may use it.
+
+## Geospatial infrastructure and the technology stack
+
+To establish a municipal SDI, you need the server infrastructure that lets you publish
+and use spatial information over a network. At this stage, the technology stack[^17]
+must turn data stored in central repositories into dynamic web services that municipal
+staff and the public can access. To keep that information flowing smoothly, the
+architecture should follow the international standards set by the
+[OGC](https://www.ogc.org/). Implementing OGC standards is a cornerstone of modern
+geomatics. They prevent systems from becoming isolated and keep municipalities from
+getting locked into a single technology vendor.
+
+### Standardized services
+
+Before looking at the different options for the stack, it’s worth returning to
+[OGC](https://www.ogc.org/standards/) geospatial web services in more detail.
+Understanding what they do helps you choose the software for an SDI. Three services
+stand out for their direct impact on local government operations.
+
+- WMS is the main standard for viewing maps. It sends the client a compressed,
+  georeferenced image of the spatial data using styles already configured on the server.
+  It’s ideal for quick lookups in web map viewers and mobile apps because it uses very
+  little bandwidth and keeps the original geometries and the internal database structure
+  hidden.
+
+- A service that only displays maps falls short when staff in each department need to
+  use QGIS to look up alphanumeric attributes, apply thematic filters, or edit layer
+  geometries. Use WFS for these tasks. It sends the vector features directly in
+  structured formats, complete with their geometries and attribute tables. The basic
+  service lets staff download and inspect spatial features. Transactional WFS lets
+  departments work independently and edit their layers at the source, directly in the
+  central database, without duplicating files.
+
+- Use Web Coverage Service (WCS) to distribute raster data such as digital elevation
+  models, slope maps, or satellite imagery. A WMS supplies a simple background image.
+  WCS delivers the actual numeric value of each cell or pixel, so technicians can
+  analyze physical characteristics and measure elevations directly in their desktop GIS
+  client.
+
+### Integrated or modular stack
+
+Once you’ve decided which OGC services you need, choose the software that will support
+the platform. The municipality should start by weighing two approaches based on the
+technical capacity of its information technology (IT) staff. The first is to adopt an
+integrated suite like [GeoNode](https://geonode.org/). A single installation includes
+the spatial database, map server, user management with distinct roles, metadata catalog,
+and interactive web map viewer. This keeps deployment time to a minimum and cuts down on
+programming, making it the natural choice for municipalities that want to get a
+geoportal running with a small IT team.
+
+A modular stack uses a [PostGIS](https://postgis.net/) database, a dedicated map server
+such as [GeoServer](https://geoserver.org/), and a custom web map viewer built using
+JavaScript libraries such as [Leaflet](https://leafletjs.com/) or
+[OpenLayers](https://openlayers.org/).
+
+The municipality has to do more work to configure the setup, administer servers, and
+develop software. In return, it gains full control over system performance, more
+flexibility to customize interfaces for its own use, and the ability to integrate maps
+with existing municipal systems.
+
+![Two possible technology stacks for an SDI. These systems run on [GNU/Linux](https://es.wikipedia.org/wiki/GNU/Linux) servers and are usually deployed in containers using tools such as [Docker](https://www.docker.com/). Source: Created by the author using icons from the respective project websites.](/images/fig-4-13.png){#fig-4-13}
+
+::: {.figure-lang-note}
+The text in this figure is in Spanish.
+:::
+
+### Cloud-hosted stack
+
+A third option is becoming more common in local government. The municipality can use
+geospatial infrastructure as a cloud service. In Argentina, several provinces offer
+municipalities preconfigured platforms ready for spatial data uploads, typically under a
+participation agreement. Examples include Córdoba Province’s Spatial Data Infrastructure
+([IDECOR](https://www.idecor.gob.ar/)) and Buenos Aires Province’s Spatial Data
+Infrastructure ([IDEBA](https://ideba.gba.gob.ar/)). The clear advantage is that the
+arrangement makes the technology more widely accessible. Local governments without
+servers of their own or staff who specialize in systems administration can get a working
+geoportal almost immediately. Many companies that implement geospatial technologies also
+offer cloud services, either on platforms they build themselves or through custom web
+hosting, with the added benefits of geoprocessing and AI integration.
+
+To be fair, this approach involves a trade-off in technological sovereignty and
+institutional continuity. Whether it becomes a problem in the long run depends on how
+stable the provider is and how well the municipality can follow consistent public
+procurement policies over time. These platforms are often built on FOSS, but the
+municipality is still at the mercy of a third party. If the municipality stops paying a
+private provider, or if the province reorganizes its assistance programs and withdraws
+technical support, the municipality risks having its spatial infrastructure disrupted.
+Even when it uses FOSS, the municipality still needs effective control of the
+repositories and infrastructure to be autonomous.
+
+::: {#fig-4-14 layout-ncol=2}
+![](/images/fig-4-14a.png)
+
+![](/images/fig-4-14b.png)
+
+IDECOR and IDEBA web portals for the provinces of Córdoba and Buenos Aires, Argentina.
+Source: Screenshots from the respective websites.
+:::
+
+::: {.figure-lang-note}
+The text in this figure is in Spanish.
+:::
+
+To avoid a false sense of technological sovereignty, every contract with an outside
+provider must account for two things, “technology transfer” and “know-how.” *Technology
+transfer* is how knowledge, initial assessment findings, innovations, or technology move
+from their creators, such as a university, research center, company, or agency, to a
+third party for commercial or social use. Here, that third party is the local
+government. *Know-how* is the practical knowledge, techniques, experience, and
+configurations needed to carry out an activity or run a business efficiently. Both sides
+have responsibilities. The organization that sets up the cloud-hosted SDI must make it
+possible to transfer technology and put the know-how to use. The municipal government
+must require both and designate municipal employees as custodians of that knowledge.
+
+### Static cloud hosting
+
+An architecture based on cloud-native geospatial data has recently begun to emerge. It
+uses optimized formats such as [GeoParquet](https://geoparquet.org/) or PMTiles hosted
+on low-cost static storage.[^18] It is a practical option for municipalities with no
+budget and little or no technical capacity. It removes the need to keep database or map
+servers running, minimizes operating costs, and gives clients such as QGIS and web map
+viewers surprisingly fast read speeds, especially for data that rarely change.
+
+Local governments still need to weigh its limitations. This setup serves only to publish
+static snapshots of the data. It leaves day-to-day data production, transactional
+editing, and concurrent work across departments unaddressed. Using static files in place
+of traditional OGC geospatial web services such as WMS or WFS can also create
+compatibility problems when provincial or national nodes try to use the information
+under existing standards. It’s a clever way to share data when resources are scarce. It
+can’t yet replace a traditional stack for managing spatial data.
+
+![The GeoParquet format is a cornerstone of this approach. Source: Official project logo.](/images/fig-4-15.png){#fig-4-15}
+
+### Planning for sustainability
+
+Whether it adopts an integrated suite like GeoNode or puts together a custom modular
+stack, the municipal administration needs to explicitly commit funding and institutional
+resources to sustain the system administrator role over the life of the project.
+
+Technology doesn’t run itself. Assign a technician ongoing responsibility for security
+patches, backups, server performance monitoring, and access control. Each option also
+needs a training plan suited to how it works.
+
+With a modular stack, staff need in-depth training in relational database
+administration, map server configuration, and web development. With GeoNode, the focus
+is on running the portal, managing users, and setting and enforcing rules for the
+content catalog. Without that investment in staff, the platform will quickly deteriorate
+and the investment in technology will go to waste.
+
+![You can see sustainability in how well long-term public policies hold up over time. The same applies to SDIs. Source: Created by the author with generative AI assistance (Google).](/images/fig-4-16.png){#fig-4-16}
+
+::: {.figure-lang-note}
+The text in this figure is in Spanish.
+:::
+
+## OpenStreetMap as a database for an SDI {#sec-osm}
+
+The collaborative [OpenStreetMap](https://www.openstreetmap.org) project offers an
+extraordinary opportunity for local governments. It gives them access to a level of
+detail that probably no provincial or national jurisdiction can match and keep up to
+date. Larger agencies produce broad-coverage maps on bureaucratic update cycles, while
+municipalities need to see what’s happening at street level. OSM meets that need right
+away by mapping the street network and directions of travel, house numbers as individual
+points, pedestrian infrastructure, and neighborhood facilities in uniquely fine detail.
+
+::: {#fig-4-17 layout-ncol=2}
+![](/images/fig-4-17a.png)
+
+![](/images/fig-4-17b.png)
+
+Left: The world according to OSM. Right: The Autonomous City of Buenos Aires and part of
+the Greater Buenos Aires suburbs. More detail appears as we “zoom in” on the map.
+Source: Screenshots from the [website](https://www.openstreetmap.org/).
+:::
+
+OSM is an open, continually updated spatial database that the municipality can use
+without paying for infrastructure of its own. It provides the underlying basemap data as
+well as a map that can be displayed in the background. Because the data are hosted in
+the cloud globally, staff can access them directly from QGIS or integrate them into web
+map viewers. The municipality needs no local storage for those general-purpose layers.
+The tools built around the platform include [Nominatim](https://nominatim.org/) for
+geocoding, [Overpass](https://overpass-turbo.eu/) for data extraction, and
+[OpenRouteService (ORS)](https://maps.openrouteservice.org/#/) for routing. They give
+municipal systems advanced mobility and location analysis capabilities without having to
+program complex algorithms.
+
+::: {#fig-4-18 layout-ncol=3}
+![](/images/fig-4-18a.png)
+
+![](/images/fig-4-18b.png)
+
+![](/images/fig-4-18c.png)
+
+Left: QGIS with an OSM basemap centered on the city of Rosario, Argentina. Center: The
+QuickOSM plugin in QGIS set up to download streets within the map canvas extent. Right:
+Lines tagged “highway:\*” in OSM in central Rosario. Source: Screenshots from QGIS with
+OSM data.
+:::
+
+::: {.figure-lang-note}
+The text in this figure is in Spanish.
+:::
+
+The real step forward comes when the local government starts contributing to OSM in an
+official capacity. When municipal technicians edit the map and add official information
+on streets, public squares, or public services, they give users geographic information
+that the local government has validated and stands behind. This strengthens governance
+and creates a positive feedback loop. The municipality adds to the shared body of open
+data and makes sure that commercial services and the public can navigate using an
+accurate map of the municipality.
+
+::: {#fig-4-19 layout-ncol=2}
+![](/images/fig-4-19a.png)
+
+![](/images/fig-4-19b.png)
+
+Left: OSM’s built-in iD editor, the fastest and easiest way to edit. Right: The JOSM
+editor, favored by the OSM community for its advanced editing capabilities. Source:
+Screenshots from the OSM iD website and the [JOSM](https://josm.openstreetmap.de/)
+software.
+:::
+
+::: {.figure-lang-note}
+The text in this figure is in Spanish.
+:::
+
+The municipality needs to draw clear lines around how it uses this model. OSM serves as
+an open reference database for the urban area. It must always stay separate from the
+municipal repository for the cadastre, tax rolls, and property ownership records.
+Confidential taxpayer information, debts tied to real estate, and sensitive social
+assistance records must remain under strict custody in the municipality’s internal
+relational database, such as PostGIS.
+
+The best approach for a local SDI is to use this collaborative mapping platform as the
+public spatial base on which to overlay and analyze thematic layers produced by the
+municipality. Keep in mind that the project uses its own standards and formats for
+spatial data, from how it classifies tags to how it relates vector features. Without a
+carefully designed compatibility layer, there’s no way to meet OGC standards.[^19]
+
+## Data collection tools
+
+One traditional way to create or update spatial information about the municipality is to
+collect it on paper forms and then have someone in a municipal office enter it by hand.
+For obvious reasons, this is one of the biggest sources of distortion, errors, and
+delays in municipal digital mapping. People make mistakes when typing, case files can go
+astray in vehicles or municipal offices, and carelessness can leave forms incomplete.
+Staff also have no way to verify exact coordinates in the field. Together, these
+problems degrade data quality and destroy the technical team’s trust in the
+municipality’s records. To break out of this inefficient process, extend the municipal
+infrastructure to support other ways of collecting data digitally, such as using mobile
+devices to capture it in the field.
+
+![A cartoon contrasting two very different ways to collect data, on paper and digitally. Source: AI-generated image (Google).](/images/fig-4-20.png){#fig-4-20}
+
+FOSS tools can turn the smartphones and tablets used by inspectors and other municipal
+employees into semiautomated devices for collecting georeferenced data. Platforms such
+as [Open Data Kit](https://opendatakit.org/) (ODK) and
+[KoboToolbox](https://www.kobotoolbox.org/) focus on alphanumeric forms. They’re ideal
+for socioeconomic censuses, household surveys, or inventories of facilities where most
+of the work involves entering attributes based on conditional rules.[^20]
+
+::: {#fig-4-21 layout-ncol=2}
+![](/images/fig-4-21a.png)
+
+![](/images/fig-4-21b.png)
+
+Left: An Open Data Kit survey on a phone and its submissions table in ODK Central.
+Right: A similar view of KoboToolbox, a project that grew out of ODK. Source:
+Screenshots from both websites.
+:::
+
+Tools built specifically for mapping, such as [QField](https://qfield.org/) and [Mergin
+Maps](https://es.merginmaps.com/), let staff take the vector layers they’ve created in
+QGIS[^21] straight into the field. They can edit geometries, snap parcel vertices, and
+update attributes while keeping the original project structure intact.
+
+::: {#fig-4-22 layout-ncol=2}
+![](/images/fig-4-22a.png)
+
+![](/images/fig-4-22b.png)
+
+Both tools are practical and powerful for editing georeferenced data tied to existing
+QGIS projects. Staff need more technical training to use them.
+:::
+
+The real advantage goes beyond swapping paper forms for screens. These tools can enforce
+logical validation rules in real time and, where possible, sync automatically with the
+central database. Set up the app with required fields, closed value domains,
+georeferenced photo attachments, and automatic location capture using GPS. The app then
+keeps staff from entering data that falls outside the rules. Once the device is back
+online, the collected information flows seamlessly into the database used by the QGIS
+project. This continuous workflow eliminates manual data entry back at the office and
+dramatically speeds up cadastral updates, light fixture data entry, and urban tree
+management. It also keeps the data going into the SDI technically sound from the moment
+staff collect them in the field.
+
+![One possible form for collecting basic street lighting data, fixture by fixture. Source: AI-generated image (Google).](/images/fig-4-23.png){#fig-4-23}
+
+::: {.figure-lang-note}
+The text in this figure is in Spanish.
+:::
+
+One final warning. It’s tempting to commission “custom” software for field data
+collection. A typical IT team can easily build a generic mobile app that collects form
+responses and records a smartphone’s location as a point. That simplistic approach
+quickly runs up against the complexity of what the municipality needs to map. Geographic
+information includes infrastructure networks and parcel polygons as well as individual
+points. Networks and polygons call for complex topology validation, snapping rules, and
+checks on geometric integrity that generic apps can’t handle. Reinventing the wheel for
+the programmer’s convenience creates an expensive dependency and leaves the municipality
+with fragile, closed systems. The prudent approach is to adopt mature tools that
+contributors to free and open-source geospatial software have refined and tested for
+years. That gives the municipality native compatibility with the standards its
+infrastructure uses.
+
+[^1]: See [OGC](https://es.wikipedia.org/wiki/Open_Geospatial_Consortium).
+
+[^2]: See [QGIS](https://qgis.org/). The [Internet
+    Archive](https://archive.org/details/introduccion-qgis) holds a copy of a book I
+    wrote introducing GIS with QGIS.
+
+[^3]: QGIS is free of charge for everyone, including individuals, government
+    organizations, and businesses.
+
+[^4]: It’s licensed under the GNU General Public License version 2 (GNU GPL v2). See the
+    [license](https://qgis.org/license/).
+
+[^5]: See [gvSIG](https://www.gvsig-services.com/productos/gvsig-desktop).
+
+[^6]: A GIS built to run natively in web browsers. See
+    [GeoLibre](https://geolibre.app/).
+
+[^7]: It’s written in Rust and looks like a robust GIS. See
+    [RustGIS](https://rustgis.app/).
+
+[^8]: See the Wikipedia article on [DWG](https://es.wikipedia.org/wiki/DWG) for a fuller
+    definition.
+
+[^9]: Think Spanish, though this generally applies to any language other than English.
+
+[^10]: See [Geodetic reference frames: The unseen basis for precision in
+    Argentina](https://www.ign.gob.ar/odc-14-Carbonetti).
+
+[^11]: See the [official
+    provision](https://www.ign.gob.ar/NuestrasActividades/Geodesia/Posgar/faq) from
+    Argentina’s National Geographic Institute (IGN).
+
+[^12]: See the [metadata profile from Argentina’s Spatial Data Infrastructure
+    (IDERA)](https://www.idera.gob.ar/index.php/recursos/perfil-de-metadatos).
+
+[^13]: See [GeoNetwork](https://geonetwork-opensource.org/).
+
+[^14]: This can be a printed letter signed by hand, a digitally signed letter, or an
+    email from an official account.
+
+[^15]: This recommendation is in line with official guidelines for opening public data,
+    at least in
+    [Argentina](https://www.argentina.gob.ar/paquete-de-apertura/guia-para-la-apertura-de-datos-en-gobiernos-provinciales-y-locales/que-son-los).
+
+[^16]: When linking the municipal SDI with OSM, the technical team must pay close
+    attention to license compatibility. Because the ODbL is reciprocal and “viral,” if
+    the municipality brings data from OSM into its own platform or contributes local
+    layers to the global community, it needs explicit, consistent permission to avoid
+    relicensing conflicts between the two systems.
+
+[^17]: The combination of programming languages, frameworks, libraries, databases,
+    servers, and tools used to develop and run an application or computer system.
+
+[^18]: Initiatives such as [Portolan](https://www.portolan-sdi.org/es) stand out for
+    their work on this type of architecture.
+
+[^19]: As one example, OSM stores a street name as “name:Ovidio Lagos” where a
+    municipality might use “NAM=Ovidio Lagos” in its own system. To look up that
+    attribute on a feature, you use a platform-specific application programming
+    interface (API) on an external server such as
+    [Overpass](https://overpass-api.de/api/). This works very differently from an
+    OGC-standard query to a WFS endpoint on a traditional map server such as GeoServer.
+
+[^20]: These applications follow the OpenRosa / XForms standard for building forms.
+    That’s what lets them use conditional logic to skip questions, validate entries,
+    enforce constraints, and perform calculations automatically.
+
+[^21]: Other suites, such as gvSIG, have similar geospatial data collection tools for
+    mobile devices.

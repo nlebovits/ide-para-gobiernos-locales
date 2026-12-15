@@ -1,0 +1,30 @@
+# Agent notes for ide-para-gobiernos-locales
+
+A Quarto book with one edition per language. Spanish (`es/`) is the
+original; every other language is a translation of it.
+
+## Rules
+
+- `es/` holds the author's text as published. Do not edit its wording.
+  Fix only conversion errors, checked against `source/*.pdf`.
+- Every edition uses the same file names as `es/`. Keep heading levels,
+  heading attributes (`{#sec-...}`, `{.unnumbered}`), footnote labels,
+  figure and table IDs, image paths, cross-references, citation keys, and
+  link URLs identical across languages. `python3 scripts/check-structure.py`
+  enforces this.
+- Each translation follows `translation/style-guide-<lang>.md` and uses
+  the terms in `translation/glossary-es-<lang>.md` (English: `en`,
+  Brazilian Portuguese: `pt`). Translate from the Spanish. Add new terms
+  to the glossary instead of choosing a rendering in one chapter only.
+- Figures whose images contain Spanish text get a
+  `::: {.figure-lang-note}` block in non-Spanish editions. The list is in
+  `translation/figures-with-spanish-text.md`.
+- The language list lives in `languages.json`. Add a language with
+  `scripts/add-language.py`, not by hand.
+
+## Commands
+
+- Build: `scripts/build.sh [lang ...]`
+- Preview: `quarto preview --profile <lang>`
+- Checks: `pre-commit run --all-files` and
+  `python3 scripts/check-structure.py`

@@ -1,0 +1,7 @@
+# Panache configuration for Quarto documents
+# https://panache.bz/user-guide/configuration.html
+
+flavor = "quarto"
+
+[format]
+line-width = 88

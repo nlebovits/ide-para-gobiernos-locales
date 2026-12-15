@@ -1,0 +1,19 @@
+// Dark-mode overrides for theme.scss.
+
+/*-- scss:defaults --*/
+$primary: #8db4f0;
+$link-color: #8db4f0;
+$body-bg: #161b24;
+$body-color: #d9dee7;
+$headings-color: #eef2f8;
+$sidebar-bg: #1b2230;
+$sidebar-fg: #c3cad6;
+$rule-color: #2c3647;
+$caption-color: #9aa4b5;
+$cover-panel: #2a4673;
+
+/*-- scss:rules --*/
+.lang-menu .dropdown-item.active {
+  color: #0f1520;
+  background-color: #8db4f0;
+}

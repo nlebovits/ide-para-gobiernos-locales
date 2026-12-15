@@ -1,0 +1,65 @@
+<script>
+// Language switcher. Every edition uses the same file names
+// (es/02-gobernanza.qmd, en/02-gobernanza.qmd, ...), so the
+// menu links to the same page in each language. Pages render to
+// <site>/<lang>/<lang>/<page>.html and the home page to
+// <site>/<lang>/index.html. The language list comes from
+// languages.json at the site root.
+(function () {
+  const parts = window.location.pathname.split("/");
+  const current = document.documentElement.lang.slice(0, 2);
+  let k = -1;
+  let double = false;
+  for (let j = parts.length - 2; j >= 0; j--) {
+    if (parts[j] === current) {
+      k = j;
+      double = parts[j - 1] === current;
+      if (double) k = j - 1;
+      break;
+    }
+  }
+  if (k < 0) return;
+  const root = parts.slice(0, k).join("/") + "/";
+  fetch(root + "languages.json")
+    .then((r) => r.json())
+    .then((langs) => {
+      // A translate icon among the sidebar tools opens a menu of
+      // editions. Uses the Bootstrap dropdown that Quarto ships.
+      const titles = { es: "Idioma", en: "Language", pt: "Idioma" };
+      const menu = document.createElement("div");
+      menu.className = "dropdown lang-menu";
+      const btn = document.createElement("a");
+      btn.href = "#";
+      btn.className = "quarto-navigation-tool px-1 dropdown-toggle";
+      btn.setAttribute("data-bs-toggle", "dropdown");
+      btn.setAttribute("aria-expanded", "false");
+      btn.title = titles[current] || "Language";
+      btn.setAttribute("aria-label", btn.title);
+      btn.innerHTML = '<i class="bi bi-translate"></i>';
+      const list = document.createElement("ul");
+      list.className = "dropdown-menu";
+      langs.forEach((l) => {
+        const p = parts.slice();
+        p[k] = l.code;
+        if (double) p[k + 1] = l.code;
+        const a = document.createElement("a");
+        a.className = "dropdown-item";
+        a.textContent = l.label;
+        a.hreflang = l.code;
+        a.lang = l.code;
+        a.href = p.join("/");
+        if (l.code === current) {
+          a.classList.add("active");
+          a.setAttribute("aria-current", "true");
+        }
+        const li = document.createElement("li");
+        li.append(a);
+        list.append(li);
+      });
+      menu.append(btn, list);
+      const tools = document.querySelector("#quarto-sidebar .sidebar-tools-main");
+      if (tools) tools.prepend(menu);
+    })
+    .catch(() => {});
+})();
+</script>

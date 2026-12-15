@@ -1,0 +1,44 @@
+# Introdução {.unnumbered}
+
+Do que trata este livro? A ideia é acompanhar os municípios que querem implantar uma
+infraestrutura de dados espaciais (IDE). Como indica o subtítulo, este é um guia técnico
+e operacional para dar os primeiros passos, fruto direto da minha experiência à frente
+da gestão de uma IDE no governo local.
+
+Ao longo dos anos, perdi a conta das consultas que recebi de representantes de governos
+locais que estiveram nas apresentações e nos fóruns de que participo, tanto online
+quanto presenciais. Algumas perguntas sempre voltam. Como começar? De que perfil
+profissional o município precisa e com que orçamento pode contar? Que infraestrutura
+tecnológica ou “máquinas” são necessárias? Que rotinas de trabalho vale a pena adotar?
+Como coletar e atualizar os dados no dia a dia? As diferentes áreas da prefeitura
+colaboram mesmo na inserção dos dados? E, afinal, para que serve uma IDE?
+
+São perguntas variadas que muitas vezes levam às mesmas respostas. Por isso, decidi
+reunir o que aprendi na prática, com base também nas normas e nos padrões aplicáveis, em
+um guia que pode ser lido de ponta a ponta ou consultado em módulos independentes, já
+que nem toda gestão precisa começar do zero.
+
+Estou convencido de que todo município deve gerenciar as informações sobre seu
+território com as ferramentas adequadas, os sistemas de informações geográficas (SIG). A
+partir de certo porte ou grau de complexidade urbana, todo governo local precisa dar um
+passo adiante e consolidar sua própria IDE. Hoje, cobra-se das instituições públicas
+transparência e dados abertos. Uma IDE responde a esse mesmo imperativo democrático, com
+foco em conjuntos de dados espaciais estruturados de acordo com normas e padrões de
+interoperabilidade.
+
+O que leva um município a construir uma IDE? O que realmente o motiva? Este livro busca
+responder a essas perguntas de forma organizada. Foi pensado tanto para autoridades
+políticas com poder de decisão quanto para gestores de perfil técnico. Vai das
+definições conceituais básicas e das decisões sobre governança e estrutura institucional
+até a gestão operacional, a escolha do software e a consolidação de uma plataforma que
+se sustente ao longo do tempo.
+
+De modo algum este livro substitui a bibliografia acadêmica. Também não funciona como um
+manual técnico a seguir à risca para implantar uma IDE. Tampouco pretende oferecer uma
+doutrina exaustiva e infalível. É uma síntese de uma experiência de gestão que continua
+viva, sempre aberta a melhorias e enriquecida pelas trocas com colegas que abriram
+caminho antes de mim. Se estas páginas ajudarem um município a tomar uma decisão ou a
+evitar um tropeço na execução, terão cumprido plenamente seu propósito. Com essa
+expectativa, encerro com uma recomendação central para a gestão. No fim das contas, o
+sucesso de uma IDE depende de três fatores inegociáveis, qualquer que seja a tecnologia.
+São eles a constância, a capacitação e a decisão política.
