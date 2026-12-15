@@ -12,6 +12,9 @@ original; every other language is a translation of it.
   figure and table IDs, image paths, cross-references, citation keys, and
   link URLs identical across languages. `python3 scripts/check-structure.py`
   enforces this.
+- Footnote labels carry their chapter number (`[^c2-1]` is chapter 2,
+  note 1). The PDF joins every chapter into one document, where plain
+  `[^1]` labels would collide.
 - Each translation follows `translation/style-guide-<lang>.md` and uses
   the terms in `translation/glossary-es-<lang>.md` (English: `en`,
   Brazilian Portuguese: `pt`). Translate from the Spanish. Add new terms

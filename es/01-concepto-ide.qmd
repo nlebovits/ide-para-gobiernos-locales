@@ -9,10 +9,10 @@ la Infraestructura de Datos Espaciales del municipio», o de forma más simplist
 aproximación al trabajo cotidiano sobre el territorio. No es sencillo explicar qué es
 una IDE a alguien que nunca ha visto una; es decir, ¿cómo explicar este concepto a quien
 desconoce un portal de datos espaciales, un mapa web o el trabajo con datos
-territoriales mediante un Sistema de Información Geográfica (SIG) como QGIS[^1]?
+territoriales mediante un Sistema de Información Geográfica (SIG) como QGIS[^c1-1]?
 
 Por definición formal, la Infraestructura de Datos Espaciales de la República Argentina
-(IDERA[^2]) establece que una IDE es:
+(IDERA[^c1-2]) establece que una IDE es:
 
 *«Un conjunto articulado de tecnologías, políticas, acuerdos institucionales, recursos y
 procedimientos estandarizados de trabajo, cuya meta principal es asegurar la cooperación
@@ -53,11 +53,11 @@ recomendación técnica es adoptar normativas y estándares internacionales o na
 previamente consolidados. Esto implica diseñar la arquitectura de los flujos de
 información, la normalización de las capas de datos y la estructuración de los
 metadatos. En este punto, resulta clave definir qué modelo de gestión y gobernanza
-adoptará la IDE municipal[^3].
+adoptará la IDE municipal[^c1-3].
 
 **Meta.** Representa el rumbo estratégico de la infraestructura. La institución debe
 formular con claridad su *misión, visión y objetivos*, alineándose por lo general con
-las reglas y normativas de IDE ya consolidadas[^4]. No obstante, esta meta puede
+las reglas y normativas de IDE ya consolidadas[^c1-4]. No obstante, esta meta puede
 adaptarse según los factores desencadenantes que originaron la iniciativa en la gestión
 local, respondiendo a dos preguntas esenciales: ¿por qué y para qué necesita el
 municipio una IDE?
@@ -202,14 +202,14 @@ gestión pública.
 Este comportamiento ha sido ampliamente teorizado en la ciencia política y la
 administración pública:
 
-- El secreto burocrático (*Dienstwissen*): Ya Max Weber[^5] advertía que las burocracias
-  tienden intrínsecamente a preservar su autoridad mediante el secreto profesional o
-  burocrático, transformando el conocimiento técnico exclusivo en una barrera opaca para
-  evitar el control externo.
+- El secreto burocrático (*Dienstwissen*): Ya Max Weber[^c1-5] advertía que las
+  burocracias tienden intrínsecamente a preservar su autoridad mediante el secreto
+  profesional o burocrático, transformando el conocimiento técnico exclusivo en una
+  barrera opaca para evitar el control externo.
 
 - El «feudalismo de la información»: En la literatura sobre políticas públicas y
-  propiedad del conocimiento[^6], se acuñó este término para describir la tendencia de
-  ciertos actores u organismos a acaparar datos como si fuesen feudos privados.
+  propiedad del conocimiento[^c1-6], se acuñó este término para describir la tendencia
+  de ciertos actores u organismos a acaparar datos como si fuesen feudos privados.
 
 En la práctica se observan comportamientos concretos que no solo padecen los
 funcionarios proactivos dentro de las propias instituticiones, sino también los
@@ -260,7 +260,7 @@ inercia institucional, el temor a exponer la desactualización de los registros 
 el deseo de conservar el monopolio del dato frente al resto del municipio.
 
 Esta retención genera ineficiencias operativas graves, ya que si por ejemplo el área de
-Servicios Sanitarios[^7] necesita ejecutar una excavación para reparar o extender una
+Servicios Sanitarios[^c1-7] necesita ejecutar una excavación para reparar o extender una
 red de agua en una esquina, se ve obligada a iniciar un trámite burocrático en papel o a
 realizar consultas presenciales para averiguar por dónde pasan los cables subterráneos.
 Bajo la lógica de una IDE, ese dato no necesita ser de acceso público masivo si existen
@@ -313,27 +313,27 @@ capítulo se analizan las distintas dinámicas de implementación, desde los enf
 descentralizados, ofreciendo un marco analítico para determinar la arquitectura
 organizativa más conveniente para cada etapa de la gestión municipal.
 
-[^1]: Véase [QGIS](https://www.qgis.org). Se habla de SIG en la sección
+[^c1-1]: Véase [QGIS](https://www.qgis.org). Se habla de SIG en la sección
     [-@sec-sig-escritorio] en este libro.
 
-[^2]: Véase
+[^c1-2]: Véase
     [IDERA](https://www.idera.gob.ar/index.php/implementacion-de-una-ide/introduccion-a-las-ide).
 
-[^3]: Véase [Modelo de gobernanza](02-gobernanza.qmd).
+[^c1-3]: Véase [Modelo de gobernanza](02-gobernanza.qmd).
 
-[^4]: Sobre todo en la misma linea de acción de las IDE de niveles jerárquicos
+[^c1-4]: Sobre todo en la misma linea de acción de las IDE de niveles jerárquicos
     superiores, como las provinciales, nacionales, regionales, etc.
 
-[^5]: Max Weber (1922) define el «secreto del servicio» (Dienstwissen) como el mecanismo
-    mediante el cual la burocracia convierte el saber técnico en un monopolio cerrado
-    para eludir el control externo y preservar su posición de autoridad. Véase Weber, M.
-    (1944), Economía y sociedad, Fondo de Cultura Económica, Cap. IX, § 2.
+[^c1-5]: Max Weber (1922) define el «secreto del servicio» (Dienstwissen) como el
+    mecanismo mediante el cual la burocracia convierte el saber técnico en un monopolio
+    cerrado para eludir el control externo y preservar su posición de autoridad. Véase
+    Weber, M. (1944), Economía y sociedad, Fondo de Cultura Económica, Cap. IX, § 2.
 
-[^6]: El concepto de «feudalismo de la información» (information feudalism) fue
+[^c1-6]: El concepto de «feudalismo de la información» (information feudalism) fue
     desarrollado por Peter Drahos y John Braithwaite (2002) para explicar cómo la
     apropiación, el acaparamiento y la fragmentación del conocimiento por parte de
     ciertos actores restringen el acceso público y democrático a la información. Véase
     Drahos, P. y Braithwaite, J. (2002), Information Feudalism, Earthscan, Cap. 1.
 
-[^7]: También llamado Obras Sanitarias o Redes de Saneamiento Sanitarios, que se ocupan
-    de administrar el servicio de red de agua corriente y red cloacal.
+[^c1-7]: También llamado Obras Sanitarias o Redes de Saneamiento Sanitarios, que se
+    ocupan de administrar el servicio de red de agua corriente y red cloacal.

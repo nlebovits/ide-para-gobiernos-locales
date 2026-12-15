@@ -6,7 +6,7 @@ infrastructure (SDI).
 ## Deciding how to organize
 
 To see why a local government needs to agree on an organizational structure, consider
-how Argentina’s Spatial Data Infrastructure (IDERA[^1]) describes the way SDIs are
+how Argentina’s Spatial Data Infrastructure (IDERA[^c2-1]) describes the way SDIs are
 organized.
 
 *“SDIs were created to share spatial data and services so that any type of user can use
@@ -45,10 +45,10 @@ The text in this figure is in Spanish.
 
 ### The centralized model
 
-For midsize municipalities[^2] and smaller ones, a centralized model is a common choice
-when staffing is limited but the organization is well disciplined. One office serves all
-departments and runs all SDI operations, from capturing and cleaning data to creating
-metadata and publishing the results on public, open spatial data platforms.
+For midsize municipalities[^c2-2] and smaller ones, a centralized model is a common
+choice when staffing is limited but the organization is well disciplined. One office
+serves all departments and runs all SDI operations, from capturing and cleaning data to
+creating metadata and publishing the results on public, open spatial data platforms.
 
 The other departments serve only as providers of raw data, meaning alphanumeric records
 associated with spatial data. For example, when a new land survey in the municipality is
@@ -74,12 +74,12 @@ with local geographic information system (GIS) tools.
 
 The central SDI office provides strategic support within the administration. Its main
 jobs are to provide ongoing technical training to municipal employees, audit compliance
-with standards[^3], and run the web infrastructure for publishing standardized services.
-This arrangement takes pressure off the SDI coordination office and fosters a genuine
-“culture of using and sharing spatial information” throughout the administration. It
-takes exceptionally strong backing from senior management to keep departments from
-turning into data fiefdoms that disregard shared standards and isolate municipal
-information all over again.
+with standards[^c2-3], and run the web infrastructure for publishing standardized
+services. This arrangement takes pressure off the SDI coordination office and fosters a
+genuine “culture of using and sharing spatial information” throughout the
+administration. It takes exceptionally strong backing from senior management to keep
+departments from turning into data fiefdoms that disregard shared standards and isolate
+municipal information all over again.
 
 ## Choosing a model
 
@@ -88,7 +88,7 @@ circumstances at hand. When local administrations start building an SDI, they ra
 have a clear enough picture to weigh their ambitions against their actual operational
 capacity.
 
-The initiative usually comes from one of two groups[^4].
+The initiative usually comes from one of two groups[^c2-4].
 
 - *Driven by political leadership (top-down).* Senior officials order the creation of an
   SDI to follow the example of other administrations. They see a political opportunity
@@ -122,7 +122,7 @@ In municipal government, a few common circumstances shape that choice.
   capacity and take initiative, especially when political backing from municipal leaders
   brings dedicated resources to each department. The departments then manage their own
   spatial data in a desktop GIS or web-based GIS. The central SDI team runs platforms
-  for catalogs and geospatial web services, such as GeoNode[^5]. It manages roles and
+  for catalogs and geospatial web services, such as GeoNode[^c2-5]. It manages roles and
   access permissions and sets policies on who can see what. Each department runs its own
   operations and decides how and when to publish its data.
 
@@ -139,7 +139,7 @@ Otherwise, the office with the strongest technical capabilities can temporarily 
 responsibility for running the municipal SDI under a centralized model.
 
 A decentralized, federated model is the standard recommendation of international
-geospatial governance bodies[^6]. The guiding principle is that the institution or
+geospatial governance bodies[^c2-6]. The guiding principle is that the institution or
 department that produces the data must manage it. Municipalities can work toward this
 over time. A municipality may need to start with a centralized setup for practical
 reasons and can shift gradually to a decentralized model as local teams build their
@@ -167,10 +167,10 @@ administration.
 Another trap I’ve often seen is the “empty shell” that comes from a rush to show
 immediate results. Municipalities often end up buying “turnkey” technology packages from
 vendors. These packages transfer technology, but municipal staff are left without the
-*know-how* or the ability to run the SDI themselves[^7]. The risk is the same with
-proprietary software or free and open-source software (FOSS)[^8]. If the people who run
-an SDI never make its own standards part of their work, the result is a flashy online
-map viewer with outdated data that’s useless for making decisions.
+*know-how* or the ability to run the SDI themselves[^c2-7]. The risk is the same with
+proprietary software or free and open-source software (FOSS)[^c2-8]. If the people who
+run an SDI never make its own standards part of their work, the result is a flashy
+online map viewer with outdated data that’s useless for making decisions.
 
 The municipality’s existing structure shapes how it starts. Its governance model must be
 able to change as the SDI matures. That often means moving gradually from a centralized
@@ -183,23 +183,23 @@ replicate in a municipality that is rural or has a mix of urban and rural areas.
 information priorities, land management needs, and scale of public works are completely
 different.
 
-[^1]: See
+[^c2-1]: See
     [IDERA](https://www.idera.gob.ar/index.php/implementacion-de-una-ide/introduccion-a-las-ide#objetivos).
 
-[^2]: Also called intermediate cities.
+[^c2-2]: Also called intermediate cities.
 
-[^3]: As noted earlier, the standards are set at higher levels, such as by provincial
+[^c2-3]: As noted earlier, the standards are set at higher levels, such as by provincial
     and national SDIs.
 
-[^4]: For more on *top-down* and *bottom-up* approaches to implementing public policy,
-    see @sabatier1986 and @lipsky1980. For their application to SDIs as sociotechnical
-    systems that need to balance political authority and operational capacity, see
-    @olaya2014.
+[^c2-4]: For more on *top-down* and *bottom-up* approaches to implementing public
+    policy, see @sabatier1986 and @lipsky1980. For their application to SDIs as
+    sociotechnical systems that need to balance political authority and operational
+    capacity, see @olaya2014.
 
-[^5]: See [GeoNode](https://geonode.org/). It’s an integrated FOSS platform for
+[^c2-5]: See [GeoNode](https://geonode.org/). It’s an integrated FOSS platform for
     cataloging, managing, and serving geospatial data in SDIs.
 
-[^6]: The Integrated Geospatial Information Framework
+[^c2-6]: The Integrated Geospatial Information Framework
     ([UN-IGIF](https://www.un.org/globalgeospatial/en/united-nations-integrated-geospatial-information-framework-un-igif)),
     developed by the United Nations Committee of Experts on Global Geospatial
     Information Management (UN-GGIM, 2018), establishes distributed, federated
@@ -213,10 +213,10 @@ different.
     governments. I also recommend reading and following them as your local SDI takes
     shape, to help improve the quality of the spatial data you publish.
 
-[^7]: This can stem from the municipality’s lack of resolve or from the vendor’s
+[^c2-7]: This can stem from the municipality’s lack of resolve or from the vendor’s
     policies.
 
-[^8]: Proprietary software restricts users’ access to the source code and their ability
-    to modify it. FOSS makes the code publicly available for anyone to use, study, and
-    improve collaboratively under various types of licenses. See
+[^c2-8]: Proprietary software restricts users’ access to the source code and their
+    ability to modify it. FOSS makes the code publicly available for anyone to use,
+    study, and improve collaboratively under various types of licenses. See
     [Wikipedia](https://es.wikipedia.org/wiki/Software_libre_y_de_c%C3%B3digo_abierto).

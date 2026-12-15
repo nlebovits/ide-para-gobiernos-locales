@@ -41,6 +41,13 @@ jobs:
       - uses: actions/checkout@v4
 
       - uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          tinytex: true
+
+      # Quarto installs most LaTeX packages on demand, but it asks for
+      # hyphen-brazilian for pt-BR, which does not exist.
+      - name: Install hyphenation patterns
+        run: ~/.TinyTeX/bin/x86_64-linux/tlmgr install hyphen-spanish hyphen-portuguese
 
       - name: Render all editions
         run: scripts/build.sh

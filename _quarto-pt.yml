@@ -4,6 +4,7 @@ project:
 lang: pt-BR
 
 book:
+  output-file: "ide-gobiernos-locales"
   title: "Infraestrutura de dados espaciais para governos locais"
   subtitle: "Roteiro para os primeiros passos na implantação de uma IDE municipal"
   cover-image-alt: "Capa do livro: camadas de dados espaciais empilhadas sobre uma cidade."

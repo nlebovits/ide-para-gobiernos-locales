@@ -41,7 +41,7 @@ sustain it, the infrastructure deteriorates. One way to assign responsibilities 
 follows.
 
 1. SDI coordinator/administrator: Makes sure standards are followed, administers the SDI
-   platform[^1], and coordinates across departments.
+   platform[^c3-1], and coordinates across departments.
 
 2. Editing nodes: Technical staff in each department who enter and update their own data
    at the source.
@@ -75,7 +75,7 @@ and keep their rules up to date. To learn faster, they need to take an active pa
 both formal and informal peer networks.
 
 Join the organizations that coordinate SDI work at the provincial and national
-levels[^2]. Their technical working groups give municipalities access to current
+levels[^c3-2]. Their technical working groups give municipalities access to current
 standards and let them compare their practices with solutions other municipalities have
 already tested. Attending SDI events regularly serves two purposes. Early on, it’s
 almost all learning. The local government gets training and know-how directly from these
@@ -87,7 +87,7 @@ Alongside those formal networks, open, informal communities such as local
 [Geoinquietos](https://geoinquietos.org/) groups and geospatial forums for free and
 open-source software (FOSS) give staff a quick way to get help from peers with everyday
 technical problems. Volunteer communities also support an entire ecosystem of
-collaborative mapping. Its best-known example, OpenStreetMap (OSM)[^3], provides a
+collaborative mapping. Its best-known example, OpenStreetMap (OSM)[^c3-3], provides a
 living source of spatial information and practical guidance for municipal data work.
 
 ## Identifying and classifying municipal spatial data
@@ -155,7 +155,7 @@ results.
 
 Work in stages, starting with the essentials. Urban planning and cadastral data form the
 indispensable base layer, and their components make up the basic and fundamental
-geospatial data (DByF)[^4]. The cadastral parcel layer and street network are the
+geospatial data (DByF)[^c3-4]. The cadastral parcel layer and street network are the
 municipality’s “geographic backbone.” Linking health, social development, finance, or
 public services layers accurately depends on that geometry being sound and up to date.
 The rule is firm: get the cadastral and urban base in order first, then add the other
@@ -176,9 +176,9 @@ The text in this figure is in Spanish.
 
 Build in stages around a solid base of parcel and street data. There’s no need for a
 municipality to reinvent the wheel or assume it’s starting from scratch. Use existing
-data, such as the collaborative mapping from OSM[^5] or vector datasets from provincial
-and national governments, to put a working base in place quickly. Then add the
-municipality’s own information over time.
+data, such as the collaborative mapping from OSM[^c3-5] or vector datasets from
+provincial and national governments, to put a working base in place quickly. Then add
+the municipality’s own information over time.
 
 Whatever organizational model and data priorities you choose, technical maturity and
 political buy-in will vary from department to department. Start with the offices that
@@ -207,7 +207,7 @@ each department.
 Start from an established catalog, such as the [feature catalog from Argentina’s Spatial
 Data Infrastructure
 (IDERA)](https://www.idera.gob.ar/index.php/recursos/catalogo-de-og-y-dbyf) or the
-catalog of the relevant provincial SDI. Adapt it to meet local needs[^6]. The table
+catalog of the relevant provincial SDI. Adapt it to meet local needs[^c3-6]. The table
 shows how different geometry types fit into the same classification system.
 
   | Feature name                       | IDERA code | Class                | Subclass         | Geometry | Short definition                                                                                                                                             |
@@ -299,22 +299,22 @@ information about the municipality technically accurate and preserves its legal 
 over time. If the checks turn up problems, the data must go back to the producer for
 review and reprocessing.
 
-[^1]: Administering the platform includes technical support for the frontend and
+[^c3-1]: Administering the platform includes technical support for the frontend and
     backend, as well as general system administration tasks.
 
-[^2]: In Argentina, for example, there’s Buenos Aires Province’s Spatial Data
+[^c3-2]: In Argentina, for example, there’s Buenos Aires Province’s Spatial Data
     Infrastructure (IDEBA) at the provincial level and IDERA at the federal level.
 
-[^3]: See [OpenStreetMap](https://www.openstreetmap.org), a project we cover in its own
-    section ([-@sec-osm]) in this book.
+[^c3-3]: See [OpenStreetMap](https://www.openstreetmap.org), a project we cover in its
+    own section ([-@sec-osm]) in this book.
 
-[^4]: See [IDERA’s
+[^c3-4]: See [IDERA’s
     DByF](https://www.idera.gob.ar/images/stories/downloads/catalogo/Descripci%C3%B3n_DByF_IDERA_V2.1.pdf).
 
-[^5]: “[OpenStreetMap as a database for an SDI](04-tecnologia.qmd#sec-osm)” explains how
-    to use this open data in your own work and how to contribute to the collaborative
-    mapping project.
+[^c3-5]: “[OpenStreetMap as a database for an SDI](04-tecnologia.qmd#sec-osm)” explains
+    how to use this open data in your own work and how to contribute to the
+    collaborative mapping project.
 
-[^6]: In Argentina, IDERA is updating its catalog to cover geographic features at the
+[^c3-6]: In Argentina, IDERA is updating its catalog to cover geographic features at the
     municipal level. The expanded catalog had yet to be published when this book came
     out.

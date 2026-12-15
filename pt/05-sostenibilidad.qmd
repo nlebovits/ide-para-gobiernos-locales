@@ -84,9 +84,9 @@ Estado local.
 ### O que não se mostra não existe
 
 Em segundo lugar, para que o sistema perdure, é preciso aplicar a máxima “publicar ou
-perecer”[^1]. Se a infraestrutura ficar restrita ao uso interno da burocracia, torna-se
-invisível para as autoridades responsáveis pelas decisões e dispensável diante de
-eventuais cortes no orçamento. Uma agenda ativa de comunicação transforma esse insumo
+perecer”[^c5-1]. Se a infraestrutura ficar restrita ao uso interno da burocracia,
+torna-se invisível para as autoridades responsáveis pelas decisões e dispensável diante
+de eventuais cortes no orçamento. Uma agenda ativa de comunicação transforma esse insumo
 técnico em um ativo para a comunidade. As redes sociais, os blogs institucionais, os
 encontros e as publicações acadêmicas e educativas são canais para divulgar mapas
 temáticos, visualizadores de obras públicas e de serviços urbanos, além de dados
@@ -106,22 +106,22 @@ facilitar o diálogo.
 
 ### Da IDE ao conhecimento geoespacial
 
-O avanço do que se conhece como Quarta Revolução Industrial[^2], em especial dos modelos
-de inteligência artificial, da automação e do protocolo de contexto para modelos de
-linguagem ([MCP](https://es.wikipedia.org/wiki/Protocolo_de_Contexto_de_Modelo)),
-impulsionou um novo conceito. As infraestruturas de conhecimento geoespacial (GKI)[^3]
-combinam essas ferramentas com grandes conjuntos de dados. A GKI propõe ir além de
-fornecer e exibir camadas de dados, o foco tradicional das IDEs, para oferecer
+O avanço do que se conhece como Quarta Revolução Industrial[^c5-2], em especial dos
+modelos de inteligência artificial, da automação e do protocolo de contexto para modelos
+de linguagem ([MCP](https://es.wikipedia.org/wiki/Protocolo_de_Contexto_de_Modelo)),
+impulsionou um novo conceito. As infraestruturas de conhecimento geoespacial
+(GKI)[^c5-3] combinam essas ferramentas com grandes conjuntos de dados. A GKI propõe ir
+além de fornecer e exibir camadas de dados, o foco tradicional das IDEs, para oferecer
 *conhecimento contextualizado sob demanda*, que possa ser processado tanto por
 operadores humanos quanto por agentes de software.
 
 As IDEs organizam e fornecem dados interoperáveis por meio de padrões, serviços e
-metadados. As GKIs se apoiam nessa base e combinam essas informações com semântica[^4],
-modelos e processos automatizados para transformar dados em decisões contextualizadas.
-Nessa nova perspectiva filosófica e tecnológica, o dado espacial se transforma em
-informação numa IDE. Quando os dados ganham contexto e são integrados a outras
-ferramentas, a IDE evolui para uma infraestrutura de conhecimento que permite tomar
-decisões melhores.
+metadados. As GKIs se apoiam nessa base e combinam essas informações com
+semântica[^c5-4], modelos e processos automatizados para transformar dados em decisões
+contextualizadas. Nessa nova perspectiva filosófica e tecnológica, o dado espacial se
+transforma em informação numa IDE. Quando os dados ganham contexto e são integrados a
+outras ferramentas, a IDE evolui para uma infraestrutura de conhecimento que permite
+tomar decisões melhores.
 
 ![“Pirâmide cognitiva da gestão do conhecimento”. Representa a evolução dos dados rumo à sabedoria. Fonte: elaboração própria com o auxílio de inteligência artificial generativa (OpenAI).](/images/fig-5-4.png){#fig-5-4}
 
@@ -154,37 +154,37 @@ O texto desta figura está em espanhol.
 :::
 
 Por fim, a perspectiva da GKI abre caminho para consolidar ambientes mais avançados,
-como os que usam gêmeos digitais[^5] ou integram a modelagem da informação da construção
-(BIM)[^6]. Embora essas ferramentas ultrapassem o escopo inicial de uma administração
-local, elas são o ponto de convergência natural para o qual a IDE municipal poderá
-evoluir quando chegar à maturidade técnica e institucional.
+como os que usam gêmeos digitais[^c5-5] ou integram a modelagem da informação da
+construção (BIM)[^c5-6]. Embora essas ferramentas ultrapassem o escopo inicial de uma
+administração local, elas são o ponto de convergência natural para o qual a IDE
+municipal poderá evoluir quando chegar à maturidade técnica e institucional.
 
-[^1]: A expressão “Publish or perish” vem do meio acadêmico anglófono. Ela se
+[^c5-1]: A expressão “Publish or perish” vem do meio acadêmico anglófono. Ela se
     popularizou em meados do século XX para descrever a pressão sobre os pesquisadores
     científicos para que publiquem trabalhos continuamente se quiserem manter seus
     postos, financiamento e relevância.
 
-[^2]: Também conhecida como [Indústria
+[^c5-2]: Também conhecida como [Indústria
     4.0](https://es.wikipedia.org/wiki/Cuarta_Revoluci%C3%B3n_Industrial), a Quarta
     Revolução Industrial é uma proposta para explicar uma nova etapa da
     industrialização, impulsionada principalmente por tecnologias de computação.
 
-[^3]: Veja o artigo [Geospatial Knowledge
+[^c5-3]: Veja o artigo [Geospatial Knowledge
     Infrastructure](https://geospatialworld.net/gki/) (em inglês) para entender melhor
     as características da GKI.
 
-[^4]: A web semântica é uma proposta do World Wide Web Consortium (W3C) para que as
+[^c5-4]: A web semântica é uma proposta do World Wide Web Consortium (W3C) para que as
     máquinas também possam interpretar e processar a informação com facilidade. Veja
     [Web semântica](https://es.wikipedia.org/wiki/Web_sem%C3%A1ntica).
 
-[^5]: É uma representação ou réplica virtual estruturada de elementos, infraestruturas e
-    processos do mundo real, concebida para simular e entender seu comportamento. Veja
-    [Gêmeo digital](https://es.wikipedia.org/wiki/Gemelo_digital).
+[^c5-5]: É uma representação ou réplica virtual estruturada de elementos,
+    infraestruturas e processos do mundo real, concebida para simular e entender seu
+    comportamento. Veja [Gêmeo digital](https://es.wikipedia.org/wiki/Gemelo_digital).
 
-[^6]: É uma metodologia de trabalho colaborativo para criar e gerenciar digitalmente um
-    projeto de edificação ou obra de infraestrutura durante todo o seu ciclo de vida. O
-    objeto BIM se distingue de um desenho feito em um programa de desenho assistido por
-    computador (CAD) ou de um modelo 3D convencional por ser paramétrico. Cada elemento
-    da edificação integra informações físicas, técnicas, econômicas e de manutenção.
-    Veja
+[^c5-6]: É uma metodologia de trabalho colaborativo para criar e gerenciar digitalmente
+    um projeto de edificação ou obra de infraestrutura durante todo o seu ciclo de vida.
+    O objeto BIM se distingue de um desenho feito em um programa de desenho assistido
+    por computador (CAD) ou de um modelo 3D convencional por ser paramétrico. Cada
+    elemento da edificação integra informações físicas, técnicas, econômicas e de
+    manutenção. Veja
     [BIM](https://es.wikipedia.org/wiki/Modelado_de_informaci%C3%B3n_de_construcci%C3%B3n).

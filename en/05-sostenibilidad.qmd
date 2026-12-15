@@ -79,15 +79,15 @@ genuine long-term public policy for the municipality.
 
 ### If no one sees it, it doesn’t exist
 
-The next step in making the system last is to follow the maxim “publish or perish.”[^1]
-An infrastructure kept entirely for internal use by the bureaucracy becomes invisible to
-decision-makers and expendable if budgets are cut. Keep up an active communications
-effort on social media and municipal blogs, take part in events, and publish academic or
-educational materials. Sharing thematic maps, map viewers for public works and urban
-services, and open data through those channels turns a technical resource into an asset
-for the community. One approach that often works is to publish and communicate jointly
-with other municipal departments or organizations. Acting together gives the work more
-institutional legitimacy.
+The next step in making the system last is to follow the maxim “publish or
+perish.”[^c5-1] An infrastructure kept entirely for internal use by the bureaucracy
+becomes invisible to decision-makers and expendable if budgets are cut. Keep up an
+active communications effort on social media and municipal blogs, take part in events,
+and publish academic or educational materials. Sharing thematic maps, map viewers for
+public works and urban services, and open data through those channels turns a technical
+resource into an asset for the community. One approach that often works is to publish
+and communicate jointly with other municipal departments or organizations. Acting
+together gives the work more institutional legitimacy.
 
 When residents, the press, professionals, and local institutions make the SDI part of
 their daily routines, the platform gains public legitimacy. That legitimacy is its
@@ -101,19 +101,19 @@ conversation.
 
 ### From SDI to geospatial knowledge
 
-Advances in what is known as the Fourth Industrial Revolution,[^2] especially in
+Advances in what is known as the Fourth Industrial Revolution,[^c5-2] especially in
 artificial intelligence (AI) models, automation, and the Model Context Protocol
 ([MCP](https://es.wikipedia.org/wiki/Protocolo_de_Contexto_de_Modelo)), have given rise
 to a new concept that combines these tools with large datasets. It is called geospatial
-knowledge infrastructure (GKI).[^3] The idea is to move beyond the SDI’s traditional
+knowledge infrastructure (GKI).[^c5-3] The idea is to move beyond the SDI’s traditional
 role of supplying and displaying data layers and instead deliver *knowledge in context,
 on demand*, in a form that both human operators and software agents can process.
 
 SDIs use standards, services, and metadata to organize and provide interoperable data.
-GKI builds on that foundation by combining this information with semantics,[^4] models,
-and automated processes to turn data into decisions that account for context. From this
-new philosophical and technological perspective, an SDI turns spatial data into
-information. Putting that information in context and combining it with other tools
+GKI builds on that foundation by combining this information with semantics,[^c5-4]
+models, and automated processes to turn data into decisions that account for context.
+From this new philosophical and technological perspective, an SDI turns spatial data
+into information. Putting that information in context and combining it with other tools
 creates a knowledge infrastructure that supports better decisions.
 
 ![“Cognitive pyramid for knowledge management.” It shows how data progresses toward wisdom. Source: Created by the author with generative AI assistance (OpenAI).](/images/fig-5-4.png){#fig-5-4}
@@ -144,34 +144,34 @@ custody in place is a technocratic fantasy.
 The text in this figure is in Spanish.
 :::
 
-GKI also opens the door to more advanced applications, including digital twins[^5] and
-integration with building information modeling (BIM).[^6] These tools are beyond the
-scope of a municipal SDI in its early stages. Once the SDI reaches technical and
+GKI also opens the door to more advanced applications, including digital twins[^c5-5]
+and integration with building information modeling (BIM).[^c5-6] These tools are beyond
+the scope of a municipal SDI in its early stages. Once the SDI reaches technical and
 institutional maturity, it could evolve naturally to support them.
 
-[^1]: “Publish or perish” comes from English-speaking academia. It caught on in the
+[^c5-1]: “Publish or perish” comes from English-speaking academia. It caught on in the
     mid-twentieth century as a way to describe the pressure on scientists to keep
     publishing if they want to hold on to their jobs, funding, and standing in their
     fields.
 
-[^2]: Also known as [Industry
+[^c5-2]: Also known as [Industry
     4.0](https://es.wikipedia.org/wiki/Cuarta_Revoluci%C3%B3n_Industrial), the concept
     helps explain a new stage of industrialization driven primarily by computing
     technologies.
 
-[^3]: See [Geospatial Knowledge Infrastructure](https://geospatialworld.net/gki/) for
+[^c5-3]: See [Geospatial Knowledge Infrastructure](https://geospatialworld.net/gki/) for
     more detail on its features.
 
-[^4]: The World Wide Web Consortium (W3C) proposed the Semantic Web to make information
-    easy for machines as well as people to interpret and process. See the [Semantic
-    Web](https://es.wikipedia.org/wiki/Web_sem%C3%A1ntica).
+[^c5-4]: The World Wide Web Consortium (W3C) proposed the Semantic Web to make
+    information easy for machines as well as people to interpret and process. See the
+    [Semantic Web](https://es.wikipedia.org/wiki/Web_sem%C3%A1ntica).
 
-[^5]: A digital twin is a structured virtual representation or replica of real-world
+[^c5-5]: A digital twin is a structured virtual representation or replica of real-world
     elements, infrastructure, and processes, designed to simulate their behavior and
     help us understand it. See [Digital
     twin](https://es.wikipedia.org/wiki/Gemelo_digital).
 
-[^6]: BIM is a collaborative way to create and manage a building or infrastructure
+[^c5-6]: BIM is a collaborative way to create and manage a building or infrastructure
     project digitally throughout its life cycle. A BIM object differs from a
     conventional computer-aided design (CAD) drawing or 3D model because it is
     parametric. Each building element contains integrated physical, technical,

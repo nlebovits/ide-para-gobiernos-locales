@@ -1,0 +1,8 @@
+% The author's cover as the first page of the PDF edition, before the
+% title page. Loaded in the preamble; typeset when the document begins.
+\AtBeginDocument{%
+  \begin{titlepage}
+    \centering
+    \includegraphics[width=\textwidth,height=0.95\textheight,keepaspectratio]{images/cover.jpg}
+  \end{titlepage}%
+}

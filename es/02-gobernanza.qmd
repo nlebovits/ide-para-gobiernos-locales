@@ -7,7 +7,7 @@ técnicos.
 ## La decisión de organizarse
 
 Para comprender por qué el gobierno local debe acordar una arquitectura institucional
-resulta esclarecedor analizar la definición organizativa que establece IDERA[^1]:
+resulta esclarecedor analizar la definición organizativa que establece IDERA[^c2-1]:
 
 *«Las IDE surgen con el objetivo de poner en común datos espaciales y servicios para que
 sean utilizados por cualquier tipo de usuario y en todo tipo de aplicaciones. Son
@@ -47,7 +47,7 @@ entre dos esquemas de gestión: los modelos *centralizado* y *descentralizado*.
 
 ### El modelo centralizado
 
-El modelo centralizado es la respuesta habitual en municipios de tamaño medio[^2] o
+El modelo centralizado es la respuesta habitual en municipios de tamaño medio[^c2-2] o
 pequeños con recursos humanos limitados pero con una fuerte disciplina organizativa. En
 este esquema, una única oficina transversal asume la totalidad de las tareas operativas
 de la IDE: desde la captura y depuración del dato hasta la creación de metadatos y la
@@ -81,7 +81,7 @@ información utilizando herramientas SIG locales.
 
 La oficina IDE central posee, de esta forma, el rol burocrático de ente de soporte
 estratégico. Sus funciones principales pasan a ser la capacitación técnica continua de
-los agentes municipales, la auditoría del cumplimiento de estándares[^3] y la
+los agentes municipales, la auditoría del cumplimiento de estándares[^c2-3] y la
 administración de la infraestructura web para la publicación de los servicios
 normalizados. Este esquema descentralizado alivia la carga de la oficina de coordinación
 IDE y fomenta una verdadera «cultura de la información espacial» en toda la
@@ -98,7 +98,7 @@ claridad conceptual necesaria para ponderar sus verdaderas aspiraciones frente a
 capacidades operativas reales.
 
 En la práctica, la génesis de este proceso suele responder a dos dinámicas diferenciadas
-desde la iniciativa vertical[^4]:
+desde la iniciativa vertical[^c2-4]:
 
 - *Por impulso político (top-down)*: Las máximas autoridades instruyen la creación de la
   IDE motivadas por la emulación de experiencias observadas en otras gestiones,
@@ -133,8 +133,8 @@ decisión en el ámbito municipal:
   un respaldo político institucional que asigne recursos específicos a cada área, las
   secretarías asumen la gestión gráfica de sus datos mediante SIG de escritorio o WEB.
   En este esquema, el núcleo IDE central administra plataformas de catálogo y
-  geoservicios (como GeoNode[^5]), gestionando roles, permisos de acceso y políticas de
-  visibilidad sin interferir en la operativa interna de cada dependencia, que deciden
+  geoservicios (como GeoNode[^c2-5]), gestionando roles, permisos de acceso y políticas
+  de visibilidad sin interferir en la operativa interna de cada dependencia, que deciden
   cómo y cuando publicar sus datos.
 
 - Oportunidad técnica y existencia de información SIG. Es habitual que algunas
@@ -151,12 +151,12 @@ técnica puede asumir temporalmente la responsabilidad de gestionar la IDE munic
 un modelo centralizado.
 
 El modelo descentralizado y federado constituye la recomendación estándar de los
-organismos internacionales de gobernanza geoespacial[^6], bajo el principio fundamental
-de que el dato debe ser gestionado por la institución o área que lo genera. No obstante,
-esta premisa no exige una estructura rígida desde el día uno, puesto que un municipio
-puede iniciar su trayectoria mediante un esquema centralizado por simple necesidad
-operativa y luego migrar progresivamente hacia un modelo descentralizado a medida que se
-consolidan las capacidades técnicas locales.
+organismos internacionales de gobernanza geoespacial[^c2-6], bajo el principio
+fundamental de que el dato debe ser gestionado por la institución o área que lo genera.
+No obstante, esta premisa no exige una estructura rígida desde el día uno, puesto que un
+municipio puede iniciar su trayectoria mediante un esquema centralizado por simple
+necesidad operativa y luego migrar progresivamente hacia un modelo descentralizado a
+medida que se consolidan las capacidades técnicas locales.
 
 ## Sostenibilidad, aprendizaje y evolución del modelo
 
@@ -183,10 +183,10 @@ Entre las lecciones de la propia práctica también se observa con frecuencia la
 del «cascarón vacío», que surge de la prisa por mostrar resultados inmediatos. Esto
 lleva frecuentemente a adquirir paquetes tecnológicos «llave en mano» de empresas
 proveedoras. Estas soluciones transfieren tecnología pero no dejan *know-how* ni
-capacidades operativas en el personal municipal[^7]. Independientemente de si se utiliza
-software propietario o de código abierto y libre[^8], una IDE que no internaliza sus
-propios estándares termina convertida en un visor en línea vistoso pero con datos
-desactualizados e inútiles para la toma de decisiones.
+capacidades operativas en el personal municipal[^c2-7]. Independientemente de si se
+utiliza software propietario o de código abierto y libre[^c2-8], una IDE que no
+internaliza sus propios estándares termina convertida en un visor en línea vistoso pero
+con datos desactualizados e inútiles para la toma de decisiones.
 
 Las condiciones organizativas iniciales fijan el punto de partida, pero el esquema de
 gobernanza debe ser dinámico. La maduración de una IDE suele implicar un tránsito
@@ -200,23 +200,24 @@ e ineficiente para un municipio con un territorio de matriz rural o mixta, donde
 prioridades de información, la gestión del suelo y la escala de las obras responden a
 dinámicas completamente distintas.
 
-[^1]: Véase
+[^c2-1]: Véase
     [IDERA](https://www.idera.gob.ar/index.php/implementacion-de-una-ide/introduccion-a-las-ide#objetivos).
 
-[^2]: También llamadas ciudades intermedias.
+[^c2-2]: También llamadas ciudades intermedias.
 
-[^3]: Dispuestos, como ya se ha dicho, desde jurisdicciones de nivel superior como las
-    IDE provinciales y nacionales.
+[^c2-3]: Dispuestos, como ya se ha dicho, desde jurisdicciones de nivel superior como
+    las IDE provinciales y nacionales.
 
-[^4]: Para profundizar en los enfoques *top-down* y *bottom-up* en la implementación de
-    políticas públicas, véase @sabatier1986 y @lipsky1980. Sobre su aplicación
+[^c2-4]: Para profundizar en los enfoques *top-down* y *bottom-up* en la implementación
+    de políticas públicas, véase @sabatier1986 y @lipsky1980. Sobre su aplicación
     específica a las IDE como sistemas socio-técnicos que requieren equilibrar autoridad
     política y capacidad operativa, véase @olaya2014.
 
-[^5]: Véase [GeoNode](https://geonode.org/). Es una solución integral FOSS diseñada para
-    catalogar, administrar y servir geodatos en Infraestructuras de Datos Espaciales.
+[^c2-5]: Véase [GeoNode](https://geonode.org/). Es una solución integral FOSS diseñada
+    para catalogar, administrar y servir geodatos en Infraestructuras de Datos
+    Espaciales.
 
-[^6]: El Marco Integrado de Información Geoespacial
+[^c2-6]: El Marco Integrado de Información Geoespacial
     ([UN-IGIF](https://www.un.org/globalgeospatial/en/united-nations-integrated-geospatial-information-framework-un-igif)),
     desarrollado por el Comité de Expertos de las Naciones Unidas en Gestión Global de
     la Información Geoespacial (UN-GGIM, 2018), establece como principio estructural la
@@ -232,11 +233,12 @@ dinámicas completamente distintas.
     y seguimiento a medida que la IDE local se va haciendo una realidad, de forma que
     pueda contribuir a la calidad de los datos espaciales que se publican.
 
-[^7]: Ya sea por falta de determinación propia del municipio o por políticas
+[^c2-7]: Ya sea por falta de determinación propia del municipio o por políticas
     empresariales.
 
-[^8]: El software propietario restringe el acceso al código fuente y su modificación por
-    parte de los usuarios, mientras que el Free and Open Source Software (código abierto
-    y libre) ofrece el código público para que cualquiera pueda usarlo, estudiarlo y
-    mejorarlo de forma colaborativa con distintos tipos de licenciamientos. Véase
+[^c2-8]: El software propietario restringe el acceso al código fuente y su modificación
+    por parte de los usuarios, mientras que el Free and Open Source Software (código
+    abierto y libre) ofrece el código público para que cualquiera pueda usarlo,
+    estudiarlo y mejorarlo de forma colaborativa con distintos tipos de licenciamientos.
+    Véase
     [Wikipedia](https://es.wikipedia.org/wiki/Software_libre_y_de_c%C3%B3digo_abierto).

@@ -19,8 +19,8 @@ Este capítulo constituye una guía de despliegue pragmático para la selección
 integración de la pila tecnológica. A lo largo de sus secciones se analizará el valor
 del software libre y abierto (FOSS) para garantizar la soberanía tecnológica municipal,
 la adopción obligatoria de estándares de interoperabilidad establecidos por la Open
-Geospatial Consortium (OGC)[^1], el dimensionamiento realista de la infraestructura de
-servidores y la hoja de ruta para la puesta en marcha progresiva del geoportal.
+Geospatial Consortium (OGC)[^c4-1], el dimensionamiento realista de la infraestructura
+de servidores y la hoja de ruta para la puesta en marcha progresiva del geoportal.
 
 ## Cómo gestionar la información geoespacial
 
@@ -32,12 +32,13 @@ visores comerciales con verdaderos Sistemas de Información Geográfica (SIG).
 
 ### SIGs de escritorio {#sec-sig-escritorio}
 
-Para el trabajo técnico de escritorio, «QGIS»[^2] se ha consolidado como la alternativa
-insustituible en la gestión pública local. Su recomendación no responde a una mera
-preferencia de mercado, sino a razones estratégicas de soberanía e independencia
-tecnológica. Por un lado la inexistencia de barreras presupuestarias[^3] elimina los
-costos recurrentes de licencias comerciales y evita la práctica riesgosa e ilegal del
-uso de software no autorizado en dependencias públicas.
+Para el trabajo técnico de escritorio, «QGIS»[^c4-2] se ha consolidado como la
+alternativa insustituible en la gestión pública local. Su recomendación no responde a
+una mera preferencia de mercado, sino a razones estratégicas de soberanía e
+independencia tecnológica. Por un lado la inexistencia de barreras
+presupuestarias[^c4-3] elimina los costos recurrentes de licencias comerciales y evita
+la práctica riesgosa e ilegal del uso de software no autorizado en dependencias
+públicas.
 
 Por su diseño, abierto y comunitario, posee soporte nativo de estándares OGC, lo cual
 garantiza la lectura y edición directa de bases de datos espaciales (PostGIS), archivos
@@ -48,19 +49,19 @@ concretas de todo tipo (desde la estructuración catastral hasta la descarga de
 cartografía colaborativa).
 
 Otro pilar de QGIS es que ha sido desarrollado desde un principio como «Código
-abierto»[^4] por una gran comunidad de programadores e informáticos de alrededor de todo
-el mundo, y esto hace que su desarrollo sea ágil y actualizado, con versiones estables
-periódicas. La utilización del lenguaje «Python», ampliamente utilizado en el mundo
-«geo» para el desarrollo de herramientas de análisis espacial, es también uno de sus
-grandes aciertos.
+abierto»[^c4-4] por una gran comunidad de programadores e informáticos de alrededor de
+todo el mundo, y esto hace que su desarrollo sea ágil y actualizado, con versiones
+estables periódicas. La utilización del lenguaje «Python», ampliamente utilizado en el
+mundo «geo» para el desarrollo de herramientas de análisis espacial, es también uno de
+sus grandes aciertos.
 
 ![Captura de pantalla del software SIG de escritorio «QGIS», con el mapa de Argenmap de fondo. Las capas de provincias y gobiernos locales se muestran mediante el estándar OGC WMS. Todas ellas provenientes del IGN Argentina.](/images/fig-4-1.png){#fig-4-1}
 
-Existen alternativas libres válidas como «gvSIG»[^5], de similares características que
-QGIS. También se puede mencionar la herramienta «GeoLibre»[^6], de reciente aparición en
-el ecosistema SIG global con un acelerado ritmo de lanzamientos. Y del mismo
-desarrollador, la pieza de software «RustGIS»[^7] que promete ser una gran herramienta
-geoespacial, moderna y con gran integración con asistentes «IA».
+Existen alternativas libres válidas como «gvSIG»[^c4-5], de similares características
+que QGIS. También se puede mencionar la herramienta «GeoLibre»[^c4-6], de reciente
+aparición en el ecosistema SIG global con un acelerado ritmo de lanzamientos. Y del
+mismo desarrollador, la pieza de software «RustGIS»[^c4-7] que promete ser una gran
+herramienta geoespacial, moderna y con gran integración con asistentes «IA».
 
 ::: {#fig-4-2 layout-ncol=3}
 ![](/images/fig-4-2a.png)
@@ -106,7 +107,7 @@ En las áreas que se ocupan de la gestión de construcciones particulares o priv
 predominante suele ser el diseño asistido por computadora (CAD, como AutoCAD o la
 reciente [Open CAD Studio](https://www.opencadstudio.com/es-ES/)), debido a que los
 planos digitales generalmente se entregan en formatos vectoriales de edición DWG o
-DXF[^8]. Sin embargo, el CAD no es un SIG ni puede constituir la base de datos de una
+DXF[^c4-8]. Sin embargo, el CAD no es un SIG ni puede constituir la base de datos de una
 IDE, aunque puede servir de ayuda en la digitalización de algunas capas que requieren
 precisión extrema.
 
@@ -188,7 +189,7 @@ gestión pública moderna su empleo representa una práctica obsoleta que acarre
 inconvenientes técnicos. Entre sus principales limitaciones destacan la fragmentación
 del dato en múltiples archivos sueltos, la restricción arbitraria a diez caracteres en
 los nombres de los atributos y la habitual corrupción de caracteres especiales en
-idiomas locales[^9], como tildes y eñes.
+idiomas locales[^c4-9], como tildes y eñes.
 
 Para superar estas deficiencias, se recomienda que la administración municipal adopte el
 estándar abierto GeoPackage, que por supuesto es 100% compatible con QGIS, está basado
@@ -236,19 +237,19 @@ ciclo de vida de la información.
 Un aspecto crítico que suele subestimarse en la gestión local es la adopción explícita
 de un «Sistema de Referencia de Coordenadas (SRC)» único, establecido desde las
 normativas que los organismos geográficos del país determinen. Un Marco de Referencia
-Geodésico[^10] es la representación del modelo matemático que define la posición exacta
-de los objetos sobre la superficie terrestre. A efectos prácticos y con la intención de
-no entrar en detalles técnicos diremos que en un municipio, cuando la secretaría de
-Catastro dibuja las parcelas bajo una proyección plana local y el área de Medio Ambiente
-captura puntos con receptores GPS en coordenadas geográficas globales, la falta de una
-transformación homogénea provoca que las capas no coincidan espacialmente, generando
-desplazamientos de decenas de metros entre sistemas. Esto lo saben muy bien los
-profesionales de la Agrimensura, quienes son especialistas en SRC debido a que es
+Geodésico[^c4-10] es la representación del modelo matemático que define la posición
+exacta de los objetos sobre la superficie terrestre. A efectos prácticos y con la
+intención de no entrar en detalles técnicos diremos que en un municipio, cuando la
+secretaría de Catastro dibuja las parcelas bajo una proyección plana local y el área de
+Medio Ambiente captura puntos con receptores GPS en coordenadas geográficas globales, la
+falta de una transformación homogénea provoca que las capas no coincidan espacialmente,
+generando desplazamientos de decenas de metros entre sistemas. Esto lo saben muy bien
+los profesionales de la Agrimensura, quienes son especialistas en SRC debido a que es
 intrínseco a sus labores de campo.
 
 Cualquier estrategia de almacenamiento carece de validez si los datos no están fijados
 en el sistema oficial de coordenadas de la jurisdicción. En el caso argentino, es
-obligatorio adoptar el sistema de referencia geodésico POSGAR 2007[^11], evitando la
+obligatorio adoptar el sistema de referencia geodésico POSGAR 2007[^c4-11], evitando la
 proliferación de capas guardadas en coordenadas locales arbitrarias o en proyecciones
 globales que distorsionan las mediciones locales. Es preciso indicar que los gobiernos
 locales no deben inventar nada estrafalario en estos casos, ya que estos marcos están
@@ -269,7 +270,7 @@ dónde, cómo y por qué de un recurso espacial:
 «Los metadatos espaciales se pueden definir como un conjunto estructurado de información
 que describe y documenta las características, el origen, la calidad, la condición y la
 ubicación de los datos geográficos o servicios de un Sistema de Información
-Geográfica.»[^12]
+Geográfica.»[^c4-12]
 
 Un ejemplo claro sobre la necesidad de conocer los descriptores de los datos espaciales
 sucede cuando la secretaría de obras públicas recibe un archivo digital con el tendido
@@ -285,7 +286,7 @@ la capacidad real del equipo local. Para un municipio que implementa su infraest
 sobre una suite como GeoNode, las herramientas nativas que incluye la plataforma
 satisfacen sobradamente las necesidades de edición, catálogo y búsqueda. Embarcarse en
 la instalación y mantenimiento de un gestor de metadatos independiente y complejo como
-GeoNetwork[^13]
+GeoNetwork[^c4-13]
 
 representa una sofisticación innecesaria en la etapa inicial de una IDE local. La
 integración de este tipo de software particular de metadatos solo se justifica en fases
@@ -399,7 +400,7 @@ en los metadatos de la capa. Documentar en el catálogo de metadatos si una capa
 «Acceso Público», «Uso Interno Municipal» o «Confidencial/Restringido» garantiza que
 cualquier usuario del sistema conozca de inmediato los límites legales de consulta,
 redistribución y custodia de la información territorial. Para la oficina de coordinación
-IDE es de suma importancia solicitar por vía formal[^14] tanto la autorización de
+IDE es de suma importancia solicitar por vía formal[^c4-14] tanto la autorización de
 publicación como des-publicación de una capa de datos que le pertenece.
 
 ### Licencias consolidadas
@@ -417,7 +418,7 @@ nacieron enfocadas en la propiedad intelectual y contenidos creativos, se han co
 en el estándar global de la gestión pública. La opción más abierta es *CC0* (Dominio
 Público), que libera la información de toda restricción legal para su modificación y
 redistribución. Sin embargo, la recomendación mayoritaria para los gobiernos
-locales[^15] es la adopción de Creative Commons Atribución 4.0 Internacional (*CC BY
+locales[^c4-15] es la adopción de Creative Commons Atribución 4.0 Internacional (*CC BY
 4.0*). Este esquema otorga libertad total para compartir, adaptar y explotar los datos,
 incluso con fines comerciales, imponiendo una única condición lógica e institucional:
 reconocer explícitamente la autoría de la fuente municipal e indicar si se introdujeron
@@ -432,7 +433,7 @@ Por otro lado, las licencias [Open Data Commons](https://opendatacommons.org/) f
 diseñadas específicamente para proteger la estructura de las bases de datos. Entre ellas
 sobresalen PDDL (equivalente al Dominio Público), *ODC-BY* (atribución) y la Open
 Database License (*ODbL*). Esta última cobra especial relevancia por ser la licencia que
-rige el proyecto OpenStreetMap (OSM,\ [-@sec-osm]).[^16]
+rige el proyecto OpenStreetMap (OSM,\ [-@sec-osm]).[^c4-16]
 
 **Licencia a medida**
 
@@ -465,11 +466,11 @@ y bajo qué términos legales está autorizado a utilizarla.
 
 La consolidación de una IDE municipal requiere montar la arquitectura servidora que
 permitirá publicar y consumir la información territorial a través de la red. En esta
-instancia, la «pila» o «stack» tecnológico[^17] debe garantizar que los datos guardados
-en repositorios centrales se transformen en servicios web dinámicos, accesibles tanto
-para la gestión municipal como para la ciudadanía. Para que este flujo de información
-ocurra de manera fluída, se recomienda que la arquitectura se articule bajo los
-estándares internacionales fijados por el [Open Geospatial Consortium
+instancia, la «pila» o «stack» tecnológico[^c4-17] debe garantizar que los datos
+guardados en repositorios centrales se transformen en servicios web dinámicos,
+accesibles tanto para la gestión municipal como para la ciudadanía. Para que este flujo
+de información ocurra de manera fluída, se recomienda que la arquitectura se articule
+bajo los estándares internacionales fijados por el [Open Geospatial Consortium
 (OGC)](https://www.ogc.org/). La implementación de estándares OGC constituye uno de los
 pilares de la geomática moderna, ya que anulan posibles aislamientos tecnológicos e
 impiden que el municipio quede cautivo de un proveedor informático específico.
@@ -590,7 +591,7 @@ de estos conocimientos.
 Últimamente ha comenzado a emerger una arquitectura basada en el paradigma de datos
 geoespaciales nativos de la nube (Cloud-Native Geospatial), la cual emplea formatos
 optimizados como [GeoParquet](https://geoparquet.org/) o PMTiles hospedados en
-almacenamiento estático de bajo costo[^18]. Esta opción representa una alternativa
+almacenamiento estático de bajo costo[^c4-18]. Esta opción representa una alternativa
 pragmática para municipios con presupuesto cero y nula (o baja) capacidad técnica, ya
 que elimina la necesidad de mantener servidores activos de bases de datos o de mapas,
 reduciendo el costo operativo a niveles mínimos mientras ofrece una velocidad de lectura
@@ -712,7 +713,7 @@ analizan las capas temáticas producidas por la gestión municipal. Asimismo, ha
 decir que el proyecto gestiona los datos espaciales con normativas y formatos propios,
 tanto desde la catalogación de sus etiquetas como en la forma que se relacionan los
 objetos vectoriales, lo que hace que sea imposible respetar los estándares OGC si no se
-crea una capa de compatibilidad cuidadosamente pensada para tal fin[^19].
+crea una capa de compatibilidad cuidadosamente pensada para tal fin[^c4-19].
 
 ## Tecnologías de recolección de datos
 
@@ -739,7 +740,7 @@ georreferenciados. Por un lado se encuentran las plataformas centradas en formul
 alfanuméricos como [OpenDataKit](https://opendatakit.org/) (ODK) o
 [KoboToolbox](https://www.kobotoolbox.org/), ideales para censos socioeconómicos,
 encuestas de hogares o relevamientos de equipamiento donde predomina la carga de
-atributos condicionales[^20].
+atributos condicionales[^c4-20].
 
 ::: {#fig-4-21 layout-ncol=2}
 ![](/images/fig-4-21a.png)
@@ -753,9 +754,9 @@ Fuente: Capturas de pantalla de ambos sitios web.
 
 Por otro lado, aplicaciones estrictamente geográficas como [QField](https://qfield.org/)
 o [Mergin Maps](https://es.merginmaps.com/) permiten llevar las capas vectoriales
-creadas en QGIS[^21] directamente al terreno, posibilitando la edición de geometrías, el
-ajuste de vértices parcelarios y la actualización de atributos sin perder la estructura
-del proyecto original.
+creadas en QGIS[^c4-21] directamente al terreno, posibilitando la edición de geometrías,
+el ajuste de vértices parcelarios y la actualización de atributos sin perder la
+estructura del proyecto original.
 
 ::: {#fig-4-22 layout-ncol=2}
 ![](/images/fig-4-22a.png)
@@ -796,72 +797,72 @@ adoptar las soluciones maduras que el ecosistema geoespacial libre lleva años
 perfeccionando y testeando, garantizando la compatibilidad nativa con los estándares de
 la infraestructura municipal.
 
-[^1]: Véase [OGC](https://es.wikipedia.org/wiki/Open_Geospatial_Consortium).
+[^c4-1]: Véase [OGC](https://es.wikipedia.org/wiki/Open_Geospatial_Consortium).
 
-[^2]: Véase [QGIS](https://qgis.org/). En el sitio web
+[^c4-2]: Véase [QGIS](https://qgis.org/). En el sitio web
     [archive](https://archive.org/details/introduccion-qgis) se guarda una copia de un
     libro introductorio a los SIG con QGIS de mi autoría.
 
-[^3]: QGIS es gratuito para cualquiera: personas, organizaciones gubernamentales y
+[^c4-3]: QGIS es gratuito para cualquiera: personas, organizaciones gubernamentales y
     empresas.
 
-[^4]: Su licencia es GNU GPL v2. Véase [licence](https://qgis.org/license/).
+[^c4-4]: Su licencia es GNU GPL v2. Véase [licence](https://qgis.org/license/).
 
-[^5]: Véase [gvSIG](https://www.gvsig-services.com/productos/gvsig-desktop).
+[^c4-5]: Véase [gvSIG](https://www.gvsig-services.com/productos/gvsig-desktop).
 
-[^6]: Un SIG nativo para navegadores web. Véase [GeoLibre](https://geolibre.app/).
+[^c4-6]: Un SIG nativo para navegadores web. Véase [GeoLibre](https://geolibre.app/).
 
-[^7]: Diseñada en lenguaje RUST parece ser un SIG robusto. Véase
+[^c4-7]: Diseñada en lenguaje RUST parece ser un SIG robusto. Véase
     [RustGIS](https://rustgis.app/).
 
-[^8]: Véase el artículo de [DWG](https://es.wikipedia.org/wiki/DWG) en Wikipedia para
+[^c4-8]: Véase el artículo de [DWG](https://es.wikipedia.org/wiki/DWG) en Wikipedia para
     entender mejor cómo se define.
 
-[^9]: Entiéndase «Español», pero en general para cualquier otro idioma que no sea el
+[^c4-9]: Entiéndase «Español», pero en general para cualquier otro idioma que no sea el
     «Inglés».
 
-[^10]: Ver [Marcos de referencia geodésicos: el soporte invisible de la precisión en la
-    Argentina](https://www.ign.gob.ar/odc-14-Carbonetti).
+[^c4-10]: Ver [Marcos de referencia geodésicos: el soporte invisible de la precisión en
+    la Argentina](https://www.ign.gob.ar/odc-14-Carbonetti).
 
-[^11]: Véase [disposición
+[^c4-11]: Véase [disposición
     oficial](https://www.ign.gob.ar/NuestrasActividades/Geodesia/Posgar/faq) del IGN
     Argentino.
 
-[^12]: Ver [Perfil de Metadatos en
+[^c4-12]: Ver [Perfil de Metadatos en
     IDERA](https://www.idera.gob.ar/index.php/recursos/perfil-de-metadatos).
 
-[^13]: Véase [GeoNetwork](https://geonetwork-opensource.org/).
+[^c4-13]: Véase [GeoNetwork](https://geonetwork-opensource.org/).
 
-[^14]: Puede ser nota impresa con firma analógica, nota digital con su correspondiente
-    firma, o correo electrónico institucional.
+[^c4-14]: Puede ser nota impresa con firma analógica, nota digital con su
+    correspondiente firma, o correo electrónico institucional.
 
-[^15]: Alineada con las guías oficiales de apertura de datos públicas, al menos en
+[^c4-15]: Alineada con las guías oficiales de apertura de datos públicas, al menos en
     [Argentina](https://www.argentina.gob.ar/paquete-de-apertura/guia-para-la-apertura-de-datos-en-gobiernos-provinciales-y-locales/que-son-los).
 
-[^16]: Al articular la IDE municipal con OSM, el equipo técnico debe prestar especial
+[^c4-16]: Al articular la IDE municipal con OSM, el equipo técnico debe prestar especial
     atención a las reglas de compatibilidad: la naturaleza «viral» y de reciprocidad de
     la ODbL exige que, si el municipio incorpora datos extraídos de OSM a su plataforma
     o aporta capas locales hacia la comunidad global, exista una autorización explícita
     y coherente que evite conflictos de relicenciamiento entre ambas estructuras.
 
-[^17]: Conjunto de lenguajes de programación, frameworks, librerías, bases de datos,
+[^c4-17]: Conjunto de lenguajes de programación, frameworks, librerías, bases de datos,
     servidores y herramientas que se combinan para desarrollar y ejecutar una aplicación
     o sistema informático.
 
-[^18]: En particular, destaca el desarrollo de este tipo de arquitectura a través de
+[^c4-18]: En particular, destaca el desarrollo de este tipo de arquitectura a través de
     iniciativas como [Portolan](https://www.portolan-sdi.org/es).
 
-[^19]: Solo por poner un ejemplo, en OSM el nombre de una calle se almacena como
+[^c4-19]: Solo por poner un ejemplo, en OSM el nombre de una calle se almacena como
     «name:Ovidio Lagos», y para un municipio podría ser «NAM=Ovidio Lagos». La consulta
     de este atributo sobre un objeto se hace mediante una API propia en servidores
     externos como [Overpass](https://overpass-api.de/api/) de forma muy diferente
     respecto a las que se realizan según la OGC a un servicio WFS de un servidor de
     mapas tradicional como GeoServer.
 
-[^20]: Estas aplicaciones respetan el estándar OpenRosa / XForms para la creación de
+[^c4-20]: Estas aplicaciones respetan el estándar OpenRosa / XForms para la creación de
     formularios. Es lo que permite que funcionen las condiciones lógicas (saltos de
     preguntas), las validaciones, las restricciones y los cálculos automáticos dentro de
     las aplicaciones.
 
-[^21]: Otras suites como gvSIG poseen herramientas similares de recolección de datos
+[^c4-21]: Otras suites como gvSIG poseen herramientas similares de recolección de datos
     «geo» para dispositivos móviles.

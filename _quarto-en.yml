@@ -4,6 +4,7 @@ project:
 lang: en-US
 
 book:
+  output-file: "ide-gobiernos-locales"
   title: "Spatial Data Infrastructure for Local Governments"
   subtitle: "A Roadmap for Getting a Municipal SDI off the Ground"
   cover-image-alt: "Book cover: layers of spatial data stacked over a city."
